@@ -1,0 +1,61 @@
+{
+  "id": "f24d8e013ab7",
+  "format": "video_carousel",
+  "story_title": "Meet the new Gemini agent, built to stay steps ahead",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-15/media/gemini-agent-cover.jpg",
+      "pos": "center center",
+      "headline": "Google's new [Gemini agent] runs your errands [for free]"
+    },
+    {
+      "layout": "video",
+      "text": "Each morning it pulls your *inbox and calendar* together, then drafts replies and adds events for you.",
+      "clip": {
+        "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/vega_blog_inline1_261213b_blog.mp4",
+        "start": 8,
+        "seconds": 11
+      }
+    },
+    {
+      "layout": "video",
+      "text": "Hand off *several errands at once*, like calling a pharmacy, while Gemini works in the background.",
+      "clip": {
+        "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/vega_blog_inline2_261212d_blog.mp4",
+        "start": 0,
+        "seconds": 6
+      }
+    },
+    {
+      "layout": "video",
+      "text": "Point your camera in *Gemini Live* and it turns what it sees into Sheets, Docs and Gmail drafts.",
+      "clip": {
+        "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/vega_blog_inline3_261213a_blog.mp4",
+        "start": 3,
+        "seconds": 10
+      }
+    },
+    {
+      "layout": "end"
+    }
+  ],
+  "caption": "Google has launched the new Gemini agent, a free assistant that handles everyday tasks across your apps and the web in one continuous conversation.\n\nAnnounced on December 14 by Josh Woodward, Vice President of Labs, the Gemini app and AI Studio, the agent lives in a new Agent tab in the Gemini app. Quick questions, ongoing plans and background errands all sit in one thread that remembers where you left off, instead of separate chats.\n\nIt is built to be proactive. Each morning you get a tailored rundown of priorities, schedule clashes and key emails, and during the day Gemini only speaks up when something matters, such as an unpaid invoice, a double booking or an urgent reply. It can put deadlines on Google Calendar, stage replies in Gmail, compare prices on the web, sign in through Google Password Manager with your permission, watch for deals and check out with Google Pay, and even call local businesses for quotes or appointments and summarise the call. You confirm important actions like sending messages or making purchases, and background web work runs in isolated virtual machines on Google Cloud.\n\nGemini Live also gets agentic skills powered by the new Gemini 4 Live model, free in more than 70 languages on Android and iOS. You can show it your camera or screen, list several errands in one breath, and it keeps working after you lock your phone.\n\nThe agent is rolling out now at no cost in the United States, Canada, Australia and South Korea on Android, iOS, web, macOS and Windows, with more countries early next year. It puts Google head to head with consumer agents like Meta's Muse.\n\nWould you hand your daily errands to an AI agent? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "Google",
+    "Gemini",
+    "AIAgents",
+    "GeminiAgent"
+  ]
+}
