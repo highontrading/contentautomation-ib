@@ -1,0 +1,16 @@
+{
+  "id": "6144d25bc3fa",
+  "format": "single",
+  "story_title": "OpenAI Wants A Federal Agency To Limit How Powerful AI Can Get",
+  "slides": [
+    {"layout": "cover", "swipe": false, "img": "https://media.zenfs.com/en/newsmax_809/edd103698f06977f9eb22ee1c37642d4.jpg", "pos": "center 25%", "headline": "OpenAI wants a [new US agency] to [limit AI power]"}
+  ],
+  "caption": "OpenAI is asking the United States to create a new federal agency with the power to set limits on what the most powerful AI systems are allowed to do.\n\nThe proposal was first reported by Axios on December 15. Sam Altman presented the idea to world leaders a day earlier on the sidelines of the G20 summit in Doral, Florida, and he and president Greg Brockman are now taking it to Washington to press Congress and the Trump administration.\n\nAccording to Chris Lehane, OpenAI's chief global affairs officer, the agency would set clear limits on the capabilities of frontier AI systems, with safety checkpoints that developers must pass before moving beyond them. It could inspect AI development directly or through independent experts, and companies that fail its standards would have to fix the risks before going further. OpenAI also wants a companion international body so that countries share common safety standards.\n\nLehane described a dual mandate: protecting people from serious harms while making sure people everywhere benefit from AI. In his words, AI should advance only as fast as people can control it.\n\nNo agency exists yet. OpenAI has not given a name, budget, penalties or technical thresholds, and action in Congress is uncertain. In the meantime the company says it will work with California and other states, where Governor Newsom has ordered agencies to prepare emergency shutoff guidelines. Critics warn that costly compliance could favour large labs over startups.\n\nShould one agency decide how powerful AI can get? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Axios", "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"},
+    {"name": "Unite.AI", "url": "https://www.unite.ai/openai-pitches-us-ai-agency-and-companion-international-body/"},
+    {"name": "Newsmax via Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/openai-chiefs-pitch-federal-ai-120617908.html"},
+    {"name": "Dallas Express", "url": "https://dallasexpress.com/national/openai-wants-federal-agency-to-set-limits-on-artificial-intelligence/"}
+  ],
+  "hashtags": ["AI", "OpenAI", "AIRegulation", "AISafety", "SamAltman"]
+}
