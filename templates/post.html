@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- ideabro.ai post templates v3. Black & white branding over real photos and clips. Inter only.
+     Usage: post.html#<base64url JSON>. Keys:
+       layout   cover | video | card | end | reel
+       img      photo (cover/card), path relative to this file or https URL
+       pos      CSS background-position for the photo
+       bw       true = black and white photo
+       headline cover text; wrap key words in [ ] to box them
+       text     card/video sentence; *word* = bold
+       index, total  carousel position dots
+     Video cards: the clip area is left black at VIDEO_Y (see below); compose.py lays the clip over it. -->
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #000; }
+  .card { position: relative; overflow: hidden; background: #000; color: #fff;
+          font-family: "Inter", sans-serif; -webkit-font-smoothing: antialiased; }
+  .photo { position: absolute; inset: 0; background: #111 center/cover no-repeat; }
+  .bw .photo { filter: grayscale(1) contrast(1.06); }
+  .shade { position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 14%, rgba(0,0,0,0) 42%, rgba(0,0,0,.86) 66%, #000 84%); }
+
+  /* small profile-style logo */
+  .av { width: 44px; height: 44px; border-radius: 11px; background: #000; border: 1.5px solid rgba(255,255,255,.4);
+        display: grid; place-items: center; flex: none; }
+  .av img { width: 22px; height: 22px; object-fit: contain; }
+  .brand { position: absolute; left: 60px; top: 56px; display: flex; align-items: center; gap: 13px; z-index: 3;
+           font-weight: 600; font-size: 26px; letter-spacing: -.01em; }
+  .brand i { font-style: normal; font-weight: 400; color: rgba(255,255,255,.55); }
+
+  /* cover headline */
+  .head { position: absolute; left: 60px; right: 60px; bottom: 92px; z-index: 3; }
+  .head h1 { font-family: "Inter Display", "Inter", sans-serif; font-weight: 900; text-transform: uppercase;
+             font-size: 88px; line-height: 1.06; letter-spacing: -.012em; }
+  .box { color: #000; padding: 0 .1em; background: linear-gradient(#fff,#fff) no-repeat 0 56% / 100% 1.0em;
+         box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .swipe { position: absolute; right: 60px; bottom: 44px; z-index: 3; display: flex; align-items: center; gap: 10px;
+           font-size: 22px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.8); }
+
+  /* post header (video / card) */
+  .who { display: flex; align-items: center; gap: 16px; }
+  .who .av { width: 62px; height: 62px; border-radius: 15px; } .who .av img { width: 30px; height: 30px; }
+  .nm { font-weight: 700; font-size: 30px; display: flex; align-items: center; gap: 8px; letter-spacing: -.01em; }
+  .hd { color: #8a8a8a; font-size: 24px; font-weight: 400; }
+  .txt { font-size: 40px; line-height: 1.3; font-weight: 400; letter-spacing: -.012em; margin-top: 26px; white-space: pre-line; }
+  .txt b { font-weight: 700; }
+  .dots { position: absolute; left: 0; right: 0; bottom: 56px; display: flex; gap: 8px; justify-content: center; }
+  .dots i { width: 9px; height: 9px; border-radius: 50%; background: #3a3a3a; }
+  .dots i.on { background: #fff; }
+
+  /* end card */
+  .end { position: absolute; inset: 0; padding: 0 84px; display: flex; flex-direction: column; justify-content: center; }
+  .end .who .av { width: 70px; height: 70px; border-radius: 17px; } .end .who .av img { width: 34px; height: 34px; }
+  .end h2 { font-family: "Inter Display", "Inter", sans-serif; font-weight: 900; text-transform: uppercase; font-size: 84px;
+            line-height: 1.04; letter-spacing: -.025em; margin: 54px 0 46px; }
+  .row { display: flex; align-items: center; gap: 22px; padding: 22px 0; border-top: 1.5px solid #262626; font-size: 34px; letter-spacing: -.01em; }
+  .row:last-of-type { border-bottom: 1.5px solid #262626; }
+  .row span.n { width: 44px; color: #6f6f6f; font-weight: 600; font-size: 26px; font-variant-numeric: tabular-nums; }
+  .cta { margin-top: 50px; background: #fff; color: #000; border-radius: 18px; padding: 30px 34px; display: flex; align-items: center; justify-content: space-between; }
+  .cta b { font-size: 36px; font-weight: 800; letter-spacing: -.015em; display: block; }
+  .cta small { font-size: 26px; color: #555; }
+  .foot { margin-top: 40px; display: flex; gap: 34px; color: #8a8a8a; font-size: 24px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div id="card" class="card"></div>
+<script>
+(function () {
+  const raw = location.hash.slice(1);
+  const d = raw ? JSON.parse(decodeURIComponent(escape(atob(raw.replace(/-/g, '+').replace(/_/g, '/'))))) : {};
+  const L = d.layout || 'cover';
+  const W = 1080, H = d.h || (L === 'reel' ? 1920 : 1350);
+  const card = document.getElementById('card');
+  card.style.width = W + 'px'; card.style.height = H + 'px';
+  if (d.bw) card.classList.add('bw');
+  const esc = s => (s || '').replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  const fmt = s => esc(s).replace(/\[(.+?)\]/g, '<span class="box">$1</span>').replace(/\*(.+?)\*/g, '<b>$1</b>');
+  const badge = '<svg width="28" height="28" viewBox="0 0 24 24"><path fill="#fff" d="M22.5 12.5c0-1.58-.88-2.95-2.18-3.65.15-.45.23-.93.23-1.43 0-2.4-1.9-4.34-4.25-4.34-.53 0-1.03.1-1.5.28C14.1 2.080 13.12 1.5 12 1.5s-2.1.58-2.8 1.860c-.47-.18-.97-.28-1.5-.28-2.35 0-4.25 1.94-4.25 4.34 0 .5.08.98.23 1.43C2.38 9.55 1.5 10.92 1.5 12.5c0 1.5.8 2.8 1.98 3.52-.02.17-.03.35-.03.53 0 2.4 1.9 4.34 4.25 4.34.53 0 1.03-.1 1.5-.28.7 1.28 1.68 1.890 2.8 1.890s2.1-.61 2.8-1.890c.47.18.97.28 1.5.28 2.35 0 4.25-1.94 4.25-4.34 0-.18-.01-.36-.03-.53 1.18-.72 1.98-2.02 1.98-3.520z"/><path fill="#000" d="M10.2 16.2l-3.7-3.7 1.4-1.4 2.3 2.3 5.6-5.6 1.4 1.4z"/></svg>';
+  const av = '<div class="av"><img src="logo-white.png"></div>';
+  const who = `<div class="who">${av}<div><div class="nm">Ideabro AI ${badge}</div><div class="hd">@ideabro.ai</div></div></div>`;
+  const dots = d.total ? `<div class="dots">${Array.from({ length: d.total }, (_, k) => `<i class="${k + 1 === d.index ? 'on' : ''}"></i>`).join('')}</div>` : '';
+  const arrow = '<svg width="34" height="16" viewBox="0 0 34 16"><path d="M0 8h31M24 1l7 7-7 7" stroke="#fff" stroke-width="2.5" fill="none"/></svg>';
+  let html = '';
+
+  if (L === 'cover') {
+    html = `<div class="photo" style="background-image:url('${d.img}');background-position:${d.pos || 'center'}"></div><div class="shade"></div>
+      <div class="brand">${av}<span>ideabro<i>.ai</i></span></div>
+      <div class="head"><h1 style="font-size:${d.size || 88}px">${fmt(d.headline)}</h1></div>
+      ${d.swipe === false ? '' : `<div class="swipe">Swipe ${arrow}</div>`}`;
+  }
+  // video card: header on top, 16:9 clip area at y = 560..1168 (filled by compose.py)
+  if (L === 'video' || L === 'card') {
+    const clipY = d.clipY || 560;
+    html = `<div style="position:absolute;left:64px;right:64px;bottom:${H - clipY + 44}px">${who}<p class="txt">${fmt(d.text)}</p></div>
+      ${L === 'card' && d.img ? `<div class="photo" style="top:${clipY}px;height:608px;bottom:auto;background-image:url('${d.img}');background-position:${d.pos || 'center'}"></div>` : ''}
+      ${dots}`;
+  }
+  if (L === 'end') {
+    const items = d.items || ['AI news the moment it drops', 'New tools you can use today', 'Breakthroughs, explained simply'];
+    html = `<div class="end">${who}
+      <h2>${fmt(d.headline || 'Everything happening in AI. [In one place.]')}</h2>
+      ${items.map((t, k) => `<div class="row"><span class="n">0${k + 1}</span>${esc(t)}</div>`).join('')}
+      <div class="cta"><div><b>${esc(d.cta || 'Join our free AI newsletter')}</b><small>${esc(d.ctaSub || 'Link in bio')}</small></div>
+        <svg width="46" height="22" viewBox="0 0 34 16"><path d="M0 8h31M24 1l7 7-7 7" stroke="#000" stroke-width="2.5" fill="none"/></svg></div>
+      <div class="foot"><span>Follow</span><span>Save</span><span>Share</span></div></div>`;
+  }
+  if (L === 'reel') {
+    const clipY = d.clipY || 660;
+    html = `<div style="position:absolute;left:64px;right:64px;bottom:${H - clipY + 48}px">${who}<p class="txt" style="font-size:46px">${fmt(d.text)}</p></div>`;
+  }
+  card.innerHTML = html;
+})();
+</script>
+</body>
+</html>
