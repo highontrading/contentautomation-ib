@@ -1,0 +1,24 @@
+{
+  "id": "f4be694d489a",
+  "format": "reel",
+  "story_title": "Lyria 4: Evolving music generation into co-production",
+  "slides": [
+    {
+      "layout": "reel",
+      "text": "Google's *Lyria 4* flips one song from Island Pop to R&B to UK Garage while the melody stays.",
+      "clip": {
+        "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/lyria_blog_asset_Genre_flips_16-9.mp4",
+        "start": 0,
+        "seconds": 22,
+        "audio": true
+      }
+    }
+  ],
+  "caption": "Google DeepMind has launched Lyria 4, its newest music model, built to work like a collaborator in the studio instead of a one shot song generator.\n\nAnnounced on December 15, Lyria 4 first maps out a timestamped song plan before it creates a single note: intro, verse, chorus, bridge and outro, along with tempo, instruments, style and lyrics for every section. Because that plan stays structured, you can go back and change one part without breaking the rest.\n\nThat unlocks real editing. You can rewrite the lyrics of one section, swap or re orchestrate individual instrument stems around a vocal, or flip a whole track into a new genre while keeping the melody intact. You can also start from your own sound, such as a drum loop, a guitar riff or a hummed melody, and Lyria 4 builds a full arrangement around it. Songs run from 45 seconds up to five minutes in 48 kHz stereo, and lyrics can be translated into English, Spanish, French, Italian, Portuguese and Japanese.\n\nLyria 4 is rolling out now in Google Flow Music, the Gemini API and Google AI Studio, with an early preview in the Gemini app for eligible Google AI Ultra subscribers and Dream Track in YouTube Shorts. On the paid API tier it costs 0.10 dollars per request, with each editing turn billed separately. Every track carries an invisible SynthID watermark.\n\nThis moves AI music from typing a prompt and hoping, to producing a song step by step.\n\nWould you use Lyria 4 in your own tracks? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Google DeepMind", "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"},
+    {"name": "Gemini API pricing", "url": "https://ai.google.dev/gemini-api/docs/pricing"},
+    {"name": "Unite.AI", "url": "https://www.unite.ai/google-deepmind-launches-lyria-4-with-multi-turn-music-editing/"}
+  ],
+  "hashtags": ["AI", "Google", "Lyria4", "AIMusic", "GoogleDeepMind"]
+}
