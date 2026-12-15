@@ -1,0 +1,19 @@
+{
+  "id": "65e7b41be407",
+  "format": "carousel",
+  "story_title": "Meet Skydive",
+  "slides": [
+    {"layout": "cover", "img": "https://images.ctfassets.net/kftzwdyauwt9/3MKyP6b3ErQd54C3NSTfpJ/c8ba1e0581d800720f29c4b0d610ccce/skydive-steve-and-danny-poster-1920x1080.png?w=1920", "pos": "55% center", "headline": "OpenAI [Skydive] lets ChatGPT use your Mac [17x faster]"},
+    {"layout": "card", "img": "https://images.ctfassets.net/kftzwdyauwt9/5ON8TpNvUDmxxaoyZikbxL/83fc5ad49b8283ebe1a28876ed9550f6/skydive-macos-dock-hover.png?w=1920", "text": "Tell it what you want by *voice or text*, and Skydive *clicks, types and navigates* your apps while you watch."},
+    {"layout": "card", "img": "https://images.ctfassets.net/kftzwdyauwt9/2r47Qqz3Y2rWtlCopWwf0R/498940f954e6c96def5e97af58e3f45d/meet-skydive-filmstrip-desktop-dark.png?w=1920", "text": "No more screenshot loops. The model sees a *live video feed* of your desktop and hears your voice as a stream."},
+    {"layout": "card", "img": "https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=1920", "text": "On OSWorld 2.1 it finished tasks in about *2 minutes instead of 11*, with similar accuracy."},
+    {"layout": "card", "img": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600", "text": "Rolling out now in the ChatGPT Mac app for *Pro* and *Business Premium* users. Windows is coming soon."},
+    {"layout": "end"}
+  ],
+  "caption": "OpenAI has launched Skydive, a new way for ChatGPT to operate your computer that it says is more than 10 times faster than its existing computer use feature.\n\nAnnounced on December 14, Skydive lives in the ChatGPT desktop app for macOS. You tell it what you want by speaking or typing, and it sees your screen, then clicks, types and moves through your apps in real time while you watch, give feedback and change direction. It can also draw annotations and on screen text over your desktop, for example circling where to click while it teaches you a new tool.\n\nThe speed comes from a rebuilt computer use stack powered by the GPT 6 model family. Instead of a slow loop of taking and sending screenshots, Skydive streams a live video feed of the whole desktop and your voice as audio straight into the model. OpenAI reports response times 17 times faster on the Default tier and 26 times faster on the Fastest tier, and on the OSWorld 2.1 benchmark tasks took about 2 minutes instead of 11 at similar accuracy. OpenAI says screen images, video and audio are never stored.\n\nIt is rolling out now to Pro users outside the EEA, the UK and Switzerland, and to Business Premium users globally, with Windows coming soon. Usage draws on existing limits: about 5 hours a week on Pro 100 and 25 hours on Pro 500.\n\nThis is a big step from AI that answers questions to AI that does the work on your own machine.\n\nWould you let an AI drive your computer? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "OpenAI", "url": "https://openai.com/index/meet-skydive"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"}
+  ],
+  "hashtags": ["AI", "OpenAI", "ChatGPT", "Skydive", "AIAgents"]
+}
