@@ -1,0 +1,15 @@
+{
+  "id": "255776c23ff7",
+  "format": "single",
+  "story_title": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+  "slides": [
+    {"layout": "cover", "swipe": false, "img": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?w=1024", "pos": "center center", "headline": "UK orders Meta to keep [rival AI agents] on [WhatsApp]"}
+  ],
+  "caption": "The UK competition regulator has ordered Meta to keep WhatsApp open to rival AI agents while it investigates whether the company is abusing a dominant position.\n\nThe Competition and Markets Authority imposed interim measures on December 14, just five days after it opened a formal investigation under the Competition Act 1998. Meta must now let other AI agents keep operating on WhatsApp on the same terms that applied before the investigation began on December 9.\n\nThe case centres on Muse, the AI agent Meta launched in the UK on November 23 with prominent, direct access inside WhatsApp. Around the same time, Meta moved to restrict or withdraw WhatsApp access for several competing agents. Its policy bars companies from using the WhatsApp Business API to serve general purpose chatbots. The personal assistant Instinct said it would have to stop serving its UK users on WhatsApp after December 14.\n\nCMA chief executive Sarah Cardell said the regulator acted swiftly given what she called Meta's imminent threat to remove rival agents, adding: \"We're concerned that Meta may be preventing consumers from accessing competing AI agents through WhatsApp.\" Failing to comply can cost Meta up to 5 percent of its worldwide turnover, plus daily penalties.\n\nMeta disagrees, saying there is no reason for the CMA to intervene and that its rules apply to all AI assistants, including Muse, which it says does not use the Business API. The CMA stresses it has not yet decided whether the law was broken, and the European Commission has already imposed similar measures in the EU.\n\nShould messaging apps be open to every AI assistant? Share your view in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "UK Competition and Markets Authority", "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"},
+    {"name": "UK Competition and Markets Authority", "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"}
+  ],
+  "hashtags": ["AI", "WhatsApp", "Meta", "AIAgents", "CMA"]
+}
