@@ -1,0 +1,20 @@
+{
+  "id": "8c9df161c6f2",
+  "format": "carousel",
+  "story_title": "Gemini Decision 2: A frontier decision model",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-16/media/gd2-keyart.jpg", "pos": "2% center", "headline": "Google's [Gemini Decision 2] judges anything in [milliseconds]"},
+    {"layout": "card", "img": "posts/2026-12-16/media/gd2-contracts.jpg", "text": "It does not write text. It returns a *score for every option*, like checking *100 contracts* for signatures in under a second."},
+    {"layout": "card", "img": "posts/2026-12-16/media/gd2-callrouter.jpg", "text": "It reads *text, images, audio, video and PDFs*, so it can route a support call straight from the recording."},
+    {"layout": "card", "img": "posts/2026-12-16/media/gd2-highway.jpg", "text": "In one demo it ran *2,330 checks* on a highway video in *9.7 seconds* and found all 10 red cars."},
+    {"layout": "card", "img": "posts/2026-12-16/media/gd2-live.jpg", "text": "It scores *79* on the Artificial Analysis Decision Index, up from 66, for just *$0.10 per million* input tokens."},
+    {"layout": "end"}
+  ],
+  "caption": "Google DeepMind has released Gemini Decision 2, a new kind of model built to make fast judgments instead of writing answers.\n\nAnnounced on December 15, Decision 2 is the second model for the Gemini Decisions API, which launched last month. Rather than generating text word by word, you send it one input, such as a document, image, audio file, video or PDF, along with a set of fixed questions. In a single step it returns a probability score for every option, whether that is a yes or no check, a multiple choice pick or a rubric score.\n\nThe numbers are strong. Google says Decision 2 scores 79 on the Artificial Analysis Decision Index, up 13 points from Decision 1 and tied for first place, with end to end latency of about 120 to 170 milliseconds. It handles up to 256K tokens per request, so it can review long contracts, call transcripts or full agent histories. In Google's demos it flagged 3 unsigned contracts out of 100 in under a second and ran 2,330 checks on a traffic video in 9.7 seconds.\n\nPricing stays at 0.10 dollars per million input tokens with no charge for output, and the shared input is billed once no matter how many questions you ask. It is available now in Google AI Studio, including a free tier, and in public preview in Gemini for business on Google Cloud. YouTube and Google Shopping already use it, and developers have scored more than 30 billion decisions.\n\nThis makes AI judgment cheap enough to run on every call, ticket and file.\n\nWhere would you use a decision model? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"},
+    {"name": "Google AI Studio docs", "url": "https://aistudio.google.com/docs/models/gemini-decision-2"},
+    {"name": "MLQ.ai", "url": "https://mlq.ai/news/google-deepmind-releases-gemini-decision-2-at-120-170ms-latency-scoring-79-on-artificial-analysis-index/"}
+  ],
+  "hashtags": ["AI", "Google", "Gemini", "GoogleDeepMind", "GeminiDecision2"]
+}
