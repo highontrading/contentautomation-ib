@@ -1,0 +1,25 @@
+# Posting plan. Times are IST (UTC+5:30). Each slot is one scheduled Claude run that
+# posts one item. Phase 1 = first two weeks, about 5 a day, so the new account warms up.
+daily_cap: 6          # hard stop per IST day, counted from the live account. Raise to 12 in phase 2.
+facebook: true        # cross-post every item to the Ideabro AI Page
+min_gap_minutes: 90   # a run skips if the last post is newer than this
+
+phase1:
+  - {time: "09:00", format: carousel, note: "biggest overnight story"}
+  - {time: "12:30", format: single}
+  - {time: "16:00", format: video_carousel, note: "fall back to carousel if no official clip"}
+  - {time: "19:30", format: reel, note: "fall back to carousel if no usable clip"}
+  - {time: "22:00", format: single}
+
+# Phase 2, from week 3: 10 a day. Switch the triggers to these slots.
+phase2:
+  - {time: "08:00", format: single}
+  - {time: "09:30", format: carousel}
+  - {time: "11:00", format: single}
+  - {time: "12:30", format: reel}
+  - {time: "14:00", format: carousel}
+  - {time: "15:30", format: single}
+  - {time: "17:00", format: video_carousel}
+  - {time: "18:30", format: reel}
+  - {time: "20:30", format: carousel}
+  - {time: "22:30", format: single}

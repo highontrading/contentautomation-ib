@@ -1,0 +1,57 @@
+# News sources for the collector. weight = how much a story from this source is trusted
+# and boosted when ranking. kind: rss (RSS or Atom), hn, github, youtube, apify_x.
+# Add or remove feeds freely; a feed that fails is skipped and reported, never fatal.
+
+official:
+  weight: 3.0
+  feeds:
+    - {name: OpenAI, url: "https://openai.com/news/rss.xml"}
+    - {name: Google, url: "https://blog.google/technology/ai/rss/"}
+    - {name: Google DeepMind, url: "https://deepmind.google/blog/rss.xml"}
+    - {name: Hugging Face, url: "https://huggingface.co/blog/feed.xml"}
+    - {name: NVIDIA, url: "https://blogs.nvidia.com/feed/"}
+    - {name: Anthropic, kind: html_links, url: "https://www.anthropic.com/news", pattern: "/news/"}
+
+news:
+  weight: 2.0
+  feeds:
+    - {name: TechCrunch, url: "https://techcrunch.com/category/artificial-intelligence/feed/"}
+    - {name: The Verge, url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"}
+    - {name: Ars Technica, url: "https://arstechnica.com/ai/feed/"}
+    - {name: Wired, url: "https://www.wired.com/feed/tag/ai/latest/rss"}
+    - {name: Google News, url: "https://news.google.com/rss/search?q=(OpenAI+OR+Anthropic+OR+Gemini+OR+%22Google+DeepMind%22+OR+Meta+AI+OR+xAI+OR+Mistral+OR+Nvidia)+when:1d&hl=en-US&gl=US&ceid=US:en"}
+    - {name: Google News, url: "https://news.google.com/rss/search?q=%22AI+model%22+OR+%22AI+tool%22+launch+when:1d&hl=en-US&gl=US&ceid=US:en"}
+
+community:
+  weight: 1.5
+  feeds:
+    - {name: Hacker News, kind: rss, url: "https://hnrss.org/newest?points=80&q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini+OR+OpenAI+OR+Anthropic"}
+    - {name: Product Hunt, url: "https://www.producthunt.com/feed?category=artificial-intelligence"}
+    - {name: GitHub, kind: github, query: "topic:llm OR topic:ai-agents OR topic:generative-ai", min_stars: 300, days: 7}
+
+video:
+  weight: 2.5
+  feeds:
+    - {name: OpenAI, kind: youtube, channel_id: UCXZCJLdBC09xxGZ6gcdrc6A}
+    - {name: Google DeepMind, kind: youtube, channel_id: UCP7jMXSY2xbc3KCAE0MHQ-A}
+    - {name: Anthropic, kind: youtube, channel_id: UCrDwWp7EBBv4NwvScIpBDOA}
+    - {name: Google for Developers, kind: youtube, channel_id: UC_x5XG1OV2P6uZZ5FSM9Ttw}
+
+# X (Twitter). Free mirrors such as Nitter are dead and cloud sessions cannot use a
+# signed in browser, so X is read through Apify's tweet scraper when the APIFY_TOKEN
+# secret is set. Without it this group is skipped and the other sources still cover
+# the same launches, usually within the hour.
+x:
+  weight: 2.5
+  feeds:
+    - kind: apify_x
+      name: X
+      actor: "apidojo~tweet-scraper"
+      handles: [OpenAI, AnthropicAI, GoogleDeepMind, GeminiApp, sama, xai, MistralAI, AIatMeta, NVIDIAAI, huggingface, perplexity_ai, cursor_ai, runwayml, pika_labs, midjourney, elevenlabsio]
+      min_likes: 500
+      max_items: 60
+
+# Words that make a story more likely to be big news.
+boost_keywords: [launch, launches, released, release, introduces, unveils, announces, new model, open source, open-source, beta, available, agent, gpt, claude, gemini, grok, llama, sora, veo, nano banana, funding, raises, acquires, billion]
+# Stories matching these are dropped.
+block_keywords: [sponsored, webinar, podcast episode, hiring, job opening, coupon, deal of the day]

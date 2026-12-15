@@ -1,0 +1,4 @@
+requests>=2.31
+PyYAML>=6
+Pillow>=10
+yt-dlp>=2026.12.12
