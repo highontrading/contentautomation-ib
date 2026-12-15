@@ -20,8 +20,9 @@ print a token.
 
 Stop without posting when `ok_to_post` is false: the IST day's `daily_cap` is reached,
 more than 90 of Instagram's 100 API posts per 24 hours are used, or the newest post is
-younger than `min_gap_minutes` (config/schedule.yaml). The slot's format comes from the trigger prompt, or from
-the nearest time in `phase1` of config/schedule.yaml.
+younger than `min_gap_minutes` (config/schedule.yaml). In hourly mode the run also
+stops quietly when nothing new and worth posting turned up since the last post: skipping
+an hour is better than posting a repeat or a weak story.
 
 ## 2. Find the story
 
@@ -62,7 +63,13 @@ The schema is at the top of autopilot/build.py. By format:
 | video_carousel | `cover`, then 2 to 4 `video` slides (clips 5 to 15 s), then `end` |
 | reel | 1 slide: `reel` with a hook line and a clip of 8 to 45 s; set `"audio": true` only for official clips |
 
-If the slot wants video and the story has no usable clip, make a carousel instead.
+**Choosing the format (hourly mode).** Pick what fits the story best: a reel or video
+carousel when there is a strong official clip, a carousel when there are several facts
+or features to explain, a single post for one sharp headline (funding, a quote, a
+number). Then balance the day: read today's formats in data/posted.jsonl and lean
+toward whichever is furthest below its share in `mix` (config/schedule.yaml). Never
+use the same format three times in a row. If a video format has no usable clip, make a
+carousel instead.
 
 Headline (cover): 6 to 12 words, punchy, uppercase is automatic, put the 1 to 3 key
 words in [brackets] so they get the white box. Card text: one or two short sentences,
