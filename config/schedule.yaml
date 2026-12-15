@@ -1,8 +1,17 @@
-# Posting plan. Times are IST (UTC+5:30). Each slot is one scheduled Claude run that
-# posts one item. Phase 1 = first two weeks, about 5 a day, so the new account warms up.
-daily_cap: 6          # hard stop per IST day, counted from the live account. Raise to 12 in phase 2.
+# Posting plan. Times are IST (UTC+5:30). Each scheduled Claude run posts one item.
+# Current mode: hourly, 24/7 (Sir chose this on 15 Dec 2026). The run picks the format that suits the story (see RUNBOOK.md
+# step 4) and keeps the day's mix close to `mix`. The phase1/phase2 slot lists below are
+# kept as alternatives for a lighter schedule.
+mode: hourly
+hours_ist: "00:00-24:00"   # 24/7, one run every hour
+mix:                  # target share of a day's posts
+  carousel: 0.35
+  single: 0.25
+  reel: 0.25
+  video_carousel: 0.15
+daily_cap: 24         # hard stop per IST day, counted from the live account
 facebook: true        # cross-post every item to the Ideabro AI Page
-min_gap_minutes: 90   # a run skips if the last post is newer than this
+min_gap_minutes: 40   # a run skips if the last post is newer than this
 
 phase1:
   - {time: "09:00", format: carousel, note: "biggest overnight story"}
