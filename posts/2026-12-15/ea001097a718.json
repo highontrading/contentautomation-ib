@@ -1,0 +1,35 @@
+{
+  "id": "ea001097a718",
+  "format": "video_carousel",
+  "story_title": "A more helpful creative agent in Google Flow",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-15/media/flow-agent-cover.jpg",
+      "pos": "center center",
+      "headline": "Google Flow's new agent makes [60 second films] from [one chat]"
+    },
+    {
+      "layout": "video",
+      "text": "Describe an idea and the agent writes a *full shot list* you can preview before anything is generated.",
+      "clip": {"src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4", "start": 14, "seconds": 6}
+    },
+    {
+      "layout": "video",
+      "text": "It adds *voiceover and a Lyria soundtrack*, then syncs every cut to the audio timing.",
+      "clip": {"src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4", "start": 22, "seconds": 9}
+    },
+    {
+      "layout": "video",
+      "text": "Fix *one shot* without redoing the rest, then resize the cut for *16:9, 9:16 or 1:1*.",
+      "clip": {"src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4", "start": 31.5, "seconds": 8}
+    },
+    {"layout": "end"}
+  ],
+  "caption": "Google has redesigned the agent inside Google Flow, and it can now plan, generate, score and edit multi shot videos up to 60 seconds long in a single chat thread.\n\nAnnounced on December 15 by Google Labs, the new Flow agent works like a creative partner. You describe an idea in plain language and it builds a complete shot list covering reference visuals, clips, storyline and film style, so you can review and preview every shot before generating the full video. It offers Standard and Deep Thinking modes.\n\nThe agent can ground a project in your own reference images and exact logos, and pull in web research and Google Maps. It writes narration across shots, times the cuts to the voiceover, and adds a continuous background soundtrack made with Lyria. It also creates motion graphics such as animated logos, kinetic text, diagrams, mockups and charts. Targeted edits let you change a title card, swap a single shot or retime the voiceover without rebuilding the whole video, and the finished cut can be exported in 16:9, 9:16 and 1:1.\n\nEarly access is now open for eligible Google AI Ultra subscribers aged 18 and over on desktop web at flow.google.com. Eligible users are enrolled automatically and can switch back to classic Flow in Settings. During the preview, agent planning and code execution carry no extra charge, while generated images and videos use standard Flow credits. A wider rollout is planned for early 2027.\n\nIt is a clear step from generating single clips to producing finished short videos for brands and creators.\n\nWould you let an AI agent direct your next video? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"},
+    {"name": "Let's Data Science", "url": "https://letsdatascience.com/news/google-flow-agent-enters-early-access-for-ai-ultra-subscribe-7ab0d2e2"}
+  ],
+  "hashtags": ["AI", "Google", "GoogleFlow", "AIVideo", "GoogleLabs"]
+}
