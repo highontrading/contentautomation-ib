@@ -18,7 +18,8 @@ print a token.
 
     python -m autopilot today
 
-Stop without posting when `ok_to_post` is false: the IST day's `daily_cap` is reached,
+Stop without posting when `ok_to_post` is false. If it shows `meta_api_error`, Meta is
+blocking the API: report that one line and stop, do not retry. Otherwise it is false when the IST day's `daily_cap` is reached,
 more than 90 of Instagram's 100 API posts per 24 hours are used, or the newest post is
 younger than `min_gap_minutes` (config/schedule.yaml). In hourly mode the run also
 stops quietly when nothing new and worth posting turned up since the last post: skipping

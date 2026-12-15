@@ -92,3 +92,18 @@ def posted_today(tz_offset_minutes=330):
         ts = max(datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z") for m in media)  # pinned posts come first
         last = round((datetime.now(timezone.utc) - ts).total_seconds() / 60)
     return n, last
+
+
+def facebook_paused(hours=3):
+    """After a Facebook failure, skip Facebook for a few hours instead of failing every run.
+    Returns a reason string while paused, else None."""
+    from datetime import timedelta
+    for e in reversed(read_log()):
+        if e.get("facebook_url"):
+            return None
+        if e.get("facebook_error"):
+            t = datetime.fromisoformat(e["posted_at"])
+            if datetime.now(timezone.utc) - t < timedelta(hours=hours):
+                return f"Facebook failed at {e['posted_at'][:16]}Z ({e['facebook_error'][:80]}); retrying after {hours}h"
+            return None
+    return None
