@@ -1,0 +1,14 @@
+{
+  "id": "f20a5738bacd",
+  "format": "single",
+  "story_title": "Gemini's computer use is now free on Mac",
+  "slides": [
+    {"layout": "cover", "swipe": false, "img": "posts/2026-12-16/media/gemini-mac-app.jpg", "pos": "30% center", "headline": "Gemini can now use your Mac [for free]"}
+  ],
+  "caption": "Google has made computer use in the Gemini app for Mac free, so Gemini can now take over repetitive desktop work without a paid plan.\n\nThe update was announced on December 15 in the Gemini app release notes. Computer use first launched last month for Google AI Plus, Pro and Ultra subscribers. It is now rolling out free of charge, in English, to personal Google accounts for users aged 18 and over in the United States, India, Japan and Korea.\n\nGemini works across local files, desktop apps and the web. Google's own examples include pulling specs from a PDF to fill out web forms and compare shipping quotes, batch editing portraits in a photo editor, and checking prices to stage draft resale listings from a folder of photos. Every task runs in its own virtual display, so your screen and cursor stay free. You choose which apps Gemini can access, watch it work live in the chat, stop it with one click, and confirm any sensitive action.\n\nThe same Mac update connects Gemini to Apple Mail, Notes, Reminders, Calendar and Messages for US users, and adds file creation in chat with live Google Docs and Sheets editing and side by side previews. On Windows, the Gemini app gains a floating mini chat on Alt plus G, connected local folders and screen sharing.\n\nWhy it matters: the move lands one day after OpenAI announced Skydive for ChatGPT on Mac, and it turns desktop AI agents from a premium perk into a free feature for anyone with a personal Google account in those four countries, India included.\n\nWould you let an AI agent click around your computer? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Google Gemini release notes", "url": "https://gemini.google/release-notes/"},
+    {"name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"}
+  ],
+  "hashtags": ["AI", "Gemini", "GoogleAI", "AIAgents", "Mac"]
+}
