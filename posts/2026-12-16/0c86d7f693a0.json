@@ -1,0 +1,19 @@
+{
+  "id": "0c86d7f693a0",
+  "format": "carousel",
+  "story_title": "How Gemini 4 is helping scientists accelerate their research",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-16/media/gsci-cover.jpg", "pos": "center 40%", "headline": "Google's [Gemini 4] agents are now speeding up [real science]"},
+    {"layout": "card", "img": "posts/2026-12-16/media/gsci-protein.jpg", "text": "Gemini agents steered *AlphaFold 3* on 15 new CASP17 protein targets, lifting average accuracy from *0.66 to 0.84*."},
+    {"layout": "card", "img": "posts/2026-12-16/media/gsci-enzymes.jpg", "text": "It helped design and lab test *over 800 enzymes*. A third of the Rubisco designs fixed CO2 faster, up to *1.37x*."},
+    {"layout": "card", "img": "posts/2026-12-16/media/gsci-sim.jpg", "text": "It sped up *9 of the 10* most cited open source simulation engines, with *63 pull requests* merged."},
+    {"layout": "end"}
+  ],
+  "caption": "Google DeepMind has published new results showing Gemini 4 agents doing real scientific work, from quantum physics proofs to enzyme design in the lab.\n\nIn a December 15 report, the Google DeepMind Science team described how researchers use Gemini models inside Google Antigravity, the company's AI agent platform. Stanford physicist Patrick Hayden worked with Gemini to build a family of 3D quantum models that resist thermal noise, showing that passive 3D quantum memory is mathematically possible. The proof was formally verified in Lean 4.\n\nOn 15 hard CASP17 protein targets, Gemini agents orchestrating AlphaFold 3 raised the average TM score from 0.66 to 0.84, and doubled the number of predictions scoring 0.90 or higher from 5 to 10. In the lab, the team designed and tested more than 800 enzymes across three reactions. About a third of roughly 300 bacterial Rubisco designs converted CO2 faster than the natural enzyme, up to 1.37 times, though Google says crop gains need much more research.\n\nGemini also sped up 9 of the 10 most cited open source simulation engines, with 63 pull requests merged into packages such as GROMACS, LAMMPS, CP2K and AutoDock Vina. On average, typical workflows took up to 54 percent less time.\n\nA free pilot launched with Gemini 4 in October has onboarded more than 10,000 academic and nonprofit researchers in over 100 countries, with a waitlist still open. All results are reported by Google and are not yet independently replicated.\n\nWhich field should AI agents tackle next? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Google DeepMind", "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"},
+    {"name": "FourWeekMBA", "url": "https://fourweekmba.com/ai-gemini-agents-lift-alphafold-accuracy-27-on-casp17-targets/"},
+    {"name": "Let's Data Science", "url": "https://letsdatascience.com/news/google-deepmind-details-gemini-4-science-case-studies-in-ant-3510c27e"}
+  ],
+  "hashtags": ["AI", "Gemini", "GoogleDeepMind", "AlphaFold", "Science"]
+}
