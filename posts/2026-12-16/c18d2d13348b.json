@@ -1,0 +1,23 @@
+{
+  "id": "c18d2d13348b",
+  "format": "reel",
+  "story_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "slides": [
+    {
+      "layout": "reel",
+      "text": "Google's new *Gemini Live Duplex 1* can *see, listen and talk at the same time*.",
+      "clip": {
+        "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini-live-duplex-1-how-it-works.mp4",
+        "start": 0,
+        "seconds": 32,
+        "audio": true
+      }
+    }
+  ],
+  "caption": "Google has launched Gemini Live Duplex 1, its first AI model that can see, listen and talk at the same time.\n\nGoogle DeepMind announced it on December 16 together with Gemini Live 1, a new production model for voice agents. Both share an upgraded foundation from Gemini 4 Live, with warmer and more expressive voices and real time understanding of your camera and screen.\n\nMost voice assistants still take turns: you speak, you wait, and a quick \"yeah\" cuts them off. Duplex 1 shares the conversation instead. It gives short listening cues like \"mm hmm\" while you talk, keeps going through your reactions, and can interrupt you to catch a mistake or push back in a debate. It weaves your video, your audio and its own speech into one continuous stream, so it keeps watching while it speaks.\n\nThe numbers: Duplex 1 debuts at number one on the Artificial Analysis Speech to Speech Index, with Live 1 at number three. Duplex 1 scores an 88.4% average on Full Duplex Bench v1.5. Live 1 supports more than 70 languages and over 2,000 voices, and lifts Tau Bench 3.0 Voice task completion to 88.0%, up from 79.2%. Duplex 1 is mainly optimized for English.\n\nBoth models are available today in Google AI Studio and through the Live Interactions API, with a 95% discount on cached input tokens. Gemini Live 1 is rolling out in the Gemini mobile app. Every audio stream carries an invisible SynthID watermark.\n\nVoice AI that talks like a person, not a walkie talkie, changes how we will work with assistants.\n\nWould you brainstorm out loud with an AI that interrupts you? Tell us below and follow for daily AI news.",
+  "sources": [
+    {"name": "Google DeepMind", "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"},
+    {"name": "AlphaSignal", "url": "https://alphasignal.ai/news/google-s-gemini-live-duplex-1-tops-voice-ai-charts-with-full-duplex"}
+  ],
+  "hashtags": ["AI", "Google", "Gemini", "VoiceAI", "DeepMind"]
+}
