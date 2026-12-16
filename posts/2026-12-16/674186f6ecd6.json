@@ -1,0 +1,21 @@
+{
+  "id": "674186f6ecd6",
+  "format": "carousel",
+  "story_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-16/media/nemo-dec-cover.jpg", "pos": "center 30%", "headline": "Nvidia's [free decision model] answers in [18 ms]"},
+    {"layout": "card", "img": "posts/2026-12-16/media/nemo-dec-ticket.jpg", "text": "It does not write text. It returns a *probability for every option*, like whether a support ticket is *urgent*."},
+    {"layout": "card", "img": "posts/2026-12-16/media/nemo-dec-speed.jpg", "text": "About *18 milliseconds* per decision on one RTX PRO 6000, the fastest of any model *its size*."},
+    {"layout": "card", "img": "posts/2026-12-16/media/nemo-dec-guard.jpg", "text": "Agents can check an action before they act. Thoughtworks says it caught *59 of 66* hidden prompt injections."},
+    {"layout": "card", "img": "posts/2026-12-16/media/nemo-dec-posttrain.jpg", "text": "Companies can *post train it* on their own data. Writer gained *17 points* on lead scoring."},
+    {"layout": "card", "img": "posts/2026-12-16/media/nemo-dec-family.jpg", "text": "The weights are *free on Hugging Face*, and it runs on OpenRouter, AWS, Google Cloud and Microsoft Foundry."},
+    {"layout": "end"}
+  ],
+  "caption": "Nvidia has released Nemotron 3.5 Decision, its first open weight decision model, built to help AI agents make fast and cheap judgment calls.\n\nAnnounced on December 15, Nemotron 3.5 Decision is an 8 billion parameter model that does not write answers. You give it a state, such as a support ticket or a JSON record, a question and a fixed set of options, and it returns a probability for every option. A fast mode answers several questions about the same input in one pass, and an accurate mode reads the input together with each question.\n\nNvidia says it needs about 18 milliseconds per decision on a single RTX PRO 6000 GPU, the lowest latency of any model between 5 and 10 billion parameters on the Decision Index. In a Thoughtworks banking test it caught 59 of 66 hidden prompt injections, and SAP reports 98.7 percent accuracy on more than 4,000 invoice decisions. Because every answer is a probability, low confidence calls can be passed to a larger model or a person.\n\nThe weights are free on Hugging Face under the OpenMDW license, and the model also runs on OpenRouter, Amazon SageMaker, Google Cloud, Microsoft Foundry, Baseten and Lambda. Companies can post train it on their own data, and early users include CrowdStrike, Docusign, Harvey, SAP, ServiceNow and Writer.\n\nIt puts Nvidia in a fast growing race with Google, Amazon and the startup TypeSafe AI, whose Jev model defined the category this year.\n\nWould you let a small model make decisions for your agents? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "NVIDIA Technical Blog", "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"},
+    {"name": "Hugging Face", "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"}
+  ],
+  "hashtags": ["AI", "Nvidia", "Nemotron", "AIAgents", "OpenSource"]
+}
