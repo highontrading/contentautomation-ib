@@ -1,0 +1,31 @@
+{
+  "id": "dd65b7c97fff",
+  "format": "single",
+  "story_title": "Policy principles embedded evaluators",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-16/media/anthropic-ivo-cover.jpg",
+      "pos": "center center",
+      "headline": "Anthropic wants [outside auditors] embedded inside [frontier AI labs]",
+      "swipe": false
+    }
+  ],
+  "caption": "Anthropic is asking governments to pass laws in 2027 that would place independent safety evaluators inside the companies building the most powerful AI models.\n\nIn a policy paper published on December 15, Anthropic set out seven principles for what it calls embedded evaluation. Independent verification organizations, or IVOs, would work inside frontier AI developers, check whether those companies follow their own safety policies, and reach their own verdict on how much catastrophic risk remains.\n\nThe proposal is narrow by design. IVOs would start with loss of control and automated AI research and development, then add biological weapons, offensive cyber operations and the security of model weights. They would get access roughly equal to internal safety staff, including internal models, compute, documents and staff, with safeguards for sensitive data.\n\nThe rules would cover developers above set thresholds for AI revenue or AI spending, with models trained on more than 10 to the 25th power FLOPs as a starting point. IVO reports would be published without editorial control by the developer, IVOs would be funded and chosen independently, and governments could seek fines or court orders to restrict a dangerous model.\n\nAnthropic says it has already embedded a team from METR, a nonprofit that evaluates frontier models, although it admits those terms do not match every recommendation. It also warns that there are too few qualified evaluators today.\n\nShould AI labs be required to host independent auditors? Share your view in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    },
+    {
+      "name": "Blockchain.News",
+      "url": "https://blockchain.news/news/anthropic-embedded-independent-ai-evaluators"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "Anthropic",
+    "AISafety",
+    "AIPolicy"
+  ]
+}
