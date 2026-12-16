@@ -1,0 +1,23 @@
+{
+  "id": "a08770f47ef2",
+  "format": "reel",
+  "story_title": "Advancing frontier cyber defense with Gemini Titanium",
+  "slides": [
+    {
+      "layout": "reel",
+      "text": "Google's new *Gemini Titanium* found *100+ unknown security flaws* in just 48 hours.",
+      "clip": {
+        "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini-titanium__blog-cover__16-9__hi.mp4",
+        "start": 0,
+        "seconds": 8,
+        "audio": false
+      }
+    }
+  ],
+  "caption": "Google has launched Gemini Titanium, its most capable AI model built specifically for cyber defense.\n\nAnnounced by Google DeepMind on December 16, Titanium is trained for seven jobs: finding vulnerabilities, validating them through exploitation, penetration testing, patching, reverse engineering malware, assisting security operations and red teaming other AI systems.\n\nThe early results are striking. In a 48 hour test, five outside security researchers used it to report more than 100 previously unknown critical vulnerabilities, all now going through responsible disclosure. On Chrome's codebase it found 140 new vulnerabilities, five times more verified bugs than rival models, and wrote better patches in over 97% of cases. Wiz says it went from a first clue to a full cloud access bypass in 15 minutes, after more than 370 earlier agent hours had found nothing critical. Google reports 92.2% on SEC bench Pro and a 0.3% attack success rate on Gray Swan's harder prompt injection test.\n\nTitanium is not a public release. It is available now only to vetted partners through Fairwind Beacon, a new, tightly governed tier for critical infrastructure operators, allied governments and authorized red teams. Partners such as CrowdStrike, Palo Alto Networks, Zscaler and Snowflake have tested it. Google lists API pricing at 6 dollars per million input tokens and 30 dollars per million output tokens.\n\nAs attackers start using AI agents, the race is now about who finds and fixes flaws first.\n\nShould models this powerful stay restricted to vetted defenders? Share your view below and follow for daily AI news.",
+  "sources": [
+    {"name": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"},
+    {"name": "VentureBeat", "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours"}
+  ],
+  "hashtags": ["AI", "Google", "GeminiTitanium", "Cybersecurity", "DeepMind"]
+}
