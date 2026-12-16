@@ -1,0 +1,21 @@
+{
+  "id": "763166448a88",
+  "format": "carousel",
+  "story_title": "Anthropic, OpenAI and Meta jointly expose Russian firm that used AI to recruit troops",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-16/media/skala-cover.jpg", "pos": "center 30%", "headline": "Anthropic, OpenAI and Meta expose an [AI war recruitment] scam"},
+    {"layout": "card", "img": "posts/2026-12-16/media/skala-ad.jpg", "pos": "center 30%", "text": "Ads promised *$15,000 on arrival* and *$2,500 a month* for non combat jobs. Records show recruits were meant for *the front line*."},
+    {"layout": "card", "img": "posts/2026-12-16/media/skala-wallet.jpg", "pos": "center", "text": "Claude helped build the *recruit tracking app*, with a locked balance and a *$1,000 bonus* for every new recruit."},
+    {"layout": "card", "img": "posts/2026-12-16/media/skala-news.jpg", "pos": "center top", "text": "It also wrote recruiter scripts in *three languages* and helped build a network of *fake news sites*."},
+    {"layout": "card", "img": "posts/2026-12-16/media/skala-org.jpg", "pos": "center", "text": "Anthropic traced it to *Skala Technologies*, at least *52 people* in five Moscow offices. The accounts are *banned*."},
+    {"layout": "end"}
+  ],
+  "caption": "Anthropic, OpenAI and Meta have jointly exposed a Moscow firm that used AI tools to lure men from poor countries into the Russian army.\n\nIn reports published on December 15, the three companies describe an operation that posed as a visa and relocation agency, first as OneClickVisa and later as ReloCare. Anthropic assesses with high confidence that it was run by Skala Technologies LLC, a Moscow software company with at least 52 people working from five offices.\n\nJob seekers in Zimbabwe, DR Congo, Ecuador, Eswatini, Botswana and at least ten other countries were offered non combat work with about 15,000 dollars on arrival and around 2,500 dollars a month. Internal records show the lump sum was never meant to be paid in full and recruits were to be sent to the front. Anthropic says Claude was used to build the recruitment CRM and app, draft scripts in English, French and Spanish, plan indirect travel routes and help build fake news sites. It refused requests to forge bank statements and guarantee letters.\n\nBy September, about 190 people had entered the pipeline, at least 61 were processed for visas and at least 15 reached Russia. Anthropic flagged the first account that month and banned at least 12, OpenAI banned the accounts it found, and Meta removed the network from Facebook, Instagram, Threads and WhatsApp.\n\nThe case shows how ordinary looking prompts can add up to serious harm, and why AI labs are now sharing threat signals with each other.\n\nShould AI companies publish more reports like this? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Anthropic", "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"},
+    {"name": "Meta Transparency Center", "url": "https://transparency.meta.com/recent-updates/reporting-deceptive-recruitment-network-across-tech-platforms"},
+    {"name": "Inquisitr", "url": "https://www.inquisitr.com/anthropic-openai-meta-russia-recruitment-scam/"},
+    {"name": "LB.ua, citing Reuters", "url": "https://en.lb.ua/news/2026/12/15/54704_reuters_russian_firm_used_ai.html"}
+  ],
+  "hashtags": ["AI", "Anthropic", "OpenAI", "Meta", "AISafety"]
+}
