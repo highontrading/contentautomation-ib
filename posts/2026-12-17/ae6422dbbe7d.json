@@ -1,0 +1,20 @@
+{
+  "id": "ae6422dbbe7d",
+  "format": "carousel",
+  "story_title": "Anthropic Engages in Creative Financing That Looks Circular",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-17/media/ant17b-cover.jpg", "pos": "center 30%", "headline": "Anthropic wants to borrow [$17 billion] to buy [Nvidia chips]"},
+    {"layout": "card", "img": "posts/2026-12-17/media/ant17b-gb300.jpg", "text": "Anthropic is in early talks to raise about *$17 billion* in debt, all of it to buy *Nvidia chips*."},
+    {"layout": "card", "img": "posts/2026-12-17/media/ant17b-logo.jpg", "text": "*Goldman Sachs, Apollo and Blackstone* are the lenders in talks. The deal could close in the *new year*."},
+    {"layout": "card", "img": "posts/2026-12-17/media/ant17b-rubin.jpg", "text": "It would be the first deal on Nvidia's *$500 billion* financing platform. Nvidia can backstop up to *25%* of each deal."},
+    {"layout": "card", "img": "posts/2026-12-17/media/ant17b-ceos.jpg", "text": "The loop: Nvidia already bought about *$10 billion* of Anthropic shares, and the loan would flow *back to Nvidia*."},
+    {"layout": "end"}
+  ],
+  "caption": "Anthropic is in talks to borrow about 17 billion dollars to buy Nvidia chips, in what would be the first deal on Nvidia's new 500 billion dollar financing platform.\n\nBloomberg reported on December 16 that the Claude maker is in early talks with Goldman Sachs, Apollo Global Management and Blackstone to arrange the debt. Reuters confirmed the talks through a person familiar with the matter and said the deal is likely to be finalised in the new year. The size and structure could still change. Anthropic, Goldman, Apollo and Blackstone declined to comment, and Nvidia did not respond.\n\nNvidia set up the platform in August with Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs and KKR, aiming to bring in more than 500 billion dollars of outside capital for AI infrastructure built on its hardware. Jensen Huang has said Nvidia has the option to backstop up to 25 percent of these deals.\n\nThe money would add to a long list. Apollo and Blackstone already arranged about 35 billion dollars of debt for Google TPUs leased to Anthropic, and in October four banks agreed to provide 63 billion dollars for Broadcom chips and networking. Anthropic's IPO filing lists 895.4 billion dollars in future commitments, almost all for computing.\n\nWhy it matters: Nvidia bought about 10 billion dollars of Anthropic shares in the private placement next to its IPO last month, so the chipmaker is investor, possible guarantor and seller at once. That is exactly the circular financing pattern investors keep worrying about.\n\nSmart way to scale, or a warning sign for the AI boom? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic"},
+    {"name": "Reuters via WHTC", "url": "https://whtc.com/2026/12/16/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports/"},
+    {"name": "The Next Web", "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"}
+  ],
+  "hashtags": ["AI", "Anthropic", "Nvidia", "AIChips", "TechNews"]
+}
