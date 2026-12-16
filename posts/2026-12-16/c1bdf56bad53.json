@@ -1,0 +1,20 @@
+{
+  "id": "c1bdf56bad53",
+  "format": "carousel",
+  "story_title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-16/media/muse-india-cover.jpg", "pos": "8% center", "headline": "Meta's [Muse] AI agent is now live in [India]"},
+    {"layout": "card", "img": "posts/2026-12-16/media/muse-india-chat.jpg", "text": "Muse is open in *India* on iPhone, the web and WhatsApp. It can *fill forms, handle email and shop* for you."},
+    {"layout": "card", "img": "posts/2026-12-16/media/muse-india-phone.jpg", "text": "A basic tier is *free*. Power costs *Rs 1,799* a month and Maximum *Rs 8,999*, close to the US price of $20 and $100."},
+    {"layout": "card", "img": "posts/2026-12-16/media/muse-india-windows.jpg", "text": "Meta also shipped a full *Windows app* for Muse, with optional permission to *use your PC*."},
+    {"layout": "card", "text": "It lands just after WhatsApp *cut off rival agents* like Instinct and Twin. *Android* support comes later."},
+    {"layout": "end"}
+  ],
+  "caption": "Meta has launched Muse, its personal AI agent, in India, WhatsApp's biggest market with more than 500 million users.\n\nThe rollout ends the waitlist that kept Indian users out since Muse debuted in the US in September. It follows earlier expansions to the EU, the UK, Brazil and several Gulf countries. Muse is available now on iPhone, on the web and inside WhatsApp, and Meta says an Android app will follow, which matters in a country where Android holds over 90 percent of smartphones.\n\nMuse acts on your behalf. It runs in its own cloud virtual machine, handles email and schedules, books appointments, fills in forms, sends daily briefings and shops for you, asking for your confirmation before every purchase. It connects to Meta's apps and to Gmail, Drive, GitHub, Canva, Asana, Todoist, Calendly and Spotify. Users must be 18 or older.\n\nPricing in India starts with a free basic tier. Power costs Rs 1,799 a month with 500 million tokens per week, and Maximum costs Rs 8,999 a month with 3 billion tokens per week and a stronger model, in line with the US price of 20 and 100 dollars. Meta is also rolling out a full Windows app for Muse, which can optionally be allowed to use your PC.\n\nThe launch comes just after WhatsApp cut off rival AI agents such as Instinct and Twin under its policy on third party chatbots, while OpenAI's Dots and Anthropic's Claude Duet recently arrived in India for paid users.\n\nWould you pay for an AI agent that works inside WhatsApp? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"},
+    {"name": "Business Upturn", "url": "https://businessupturn.com/technology/meta-brings-its-muse-ai-agent-to-india-starting-on-iphone/"},
+    {"name": "The Verge", "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"}
+  ],
+  "hashtags": ["AI", "Meta", "MuseAI", "AIAgents", "India"]
+}
