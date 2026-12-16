@@ -1,0 +1,16 @@
+{
+  "id": "0b0c1acde105",
+  "format": "single",
+  "story_title": "Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation",
+  "slides": [
+    {"layout": "cover", "swipe": false, "img": "posts/2026-12-16/media/goodfire-team.jpg", "pos": "center 40%", "headline": "OpenAI's AI safety auditor Goodfire raises [$200 million]"}
+  ],
+  "caption": "Goodfire, the AI interpretability lab that OpenAI brought in as one of its embedded safety auditors, has raised 200 million dollars in a Series C round.\n\nGoodfire announced the round on December 15. It was led by NEA, with new investors Battery Ventures, Sound Ventures and Zanbato, and returning backers including Juniper Ventures, B Capital, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures and South Park Commons. Semafor reports the deal values Goodfire at 2.1 billion dollars, up from 1.25 billion when it raised a 150 million dollar Series B in February. Goodfire did not state a valuation itself.\n\nInterpretability means looking inside a model to see how it actually represents ideas and makes decisions, instead of judging it only by its outputs. In Goodfire's words, models are still trained by trial and error. The company says solving interpretability would let teams monitor for unwanted behaviour by reading a model's internal signals, debug misalignment at its source during training, and design models on purpose to match human values.\n\nThe work is already in use. In November OpenAI named Goodfire one of a small group of embedded auditors for its new safety procedures, alongside Apollo Research, METR and Transluce, and Goodfire researchers now work inside the lab studying models during training. The company also partners with safety and alignment teams to debug training runs and test models before release.\n\nWhy it matters: as models get more capable, investors are now paying unicorn prices for tools that explain what those models are doing, not just for the models themselves.\n\nCan we ever fully understand what happens inside an AI model? Share your view in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Goodfire", "url": "https://www.goodfire.com/blog/our-series-c"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"},
+    {"name": "Securities.io", "url": "https://www.securities.io/goodfire-raises-200-million-series-c-to-advance-ai-interpretability/"},
+    {"name": "Data Phoenix", "url": "https://dataphoenix.info/news/goodfire-series-c-financing"}
+  ],
+  "hashtags": ["AI", "Goodfire", "AISafety", "Interpretability", "OpenAI"]
+}
