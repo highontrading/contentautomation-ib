@@ -1,0 +1,15 @@
+{
+  "id": "35773b462ed8",
+  "format": "single",
+  "story_title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-16/media/nvidia-tlp-cover.jpg", "pos": "center center", "headline": "NVIDIA's new open AI reads [your tables] like [a language]", "swipe": false}
+  ],
+  "caption": "NVIDIA has released a free, open model that lets a language model read whole tables of data and make predictions from them.\n\nThe Kumo Labs Tabular Language Predictor, or TLP, was published by NVIDIA on Hugging Face on 15 December, built with researchers from Stanford. It is a 4 billion parameter research model that joins two NVIDIA models: KumoTabular, a foundation model made for rows and columns, and the Nemotron 3 Nano language model.\n\nThe trick is borrowed from vision models. Instead of turning a table into millions of words of text, a small trained projector squeezes the table into a few tokens the language model can understand, the way images are fed to a chatbot. NVIDIA says a 71,000 row table written out as text would take more than 21 million tokens. You also give the model plain text describing the columns and the task, so it can use world knowledge, for example that inactive customers are more likely to leave.\n\nAcross 31 test datasets from TabArena, BeyondArena and STRABLE, TLP scored up to 22 percent higher AUROC than the table model alone and up to 12 percent higher than the language model alone when only a few examples were given. The table model needed 64 to 256 labelled rows to match what TLP did with just 2, and TLP ran about 15 times faster than the language model at the largest input the language model could still handle. It was trained on more than 1 million synthetic examples.\n\nThe weights are free on Hugging Face and the code is on GitHub. It needs a GPU, handles classification with up to 10 classes, and NVIDIA says training data and code are coming soon.\n\nMost business data lives in tables, so this points to AI that predicts churn, risk or demand from a handful of examples.\n\nWould you try it on your own data? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "NVIDIA on Hugging Face", "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"},
+    {"name": "Hugging Face model card", "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"},
+    {"name": "AI.info", "url": "https://ai.info/news/nvidia-kumo-labs-tabular-language-predictor"}
+  ],
+  "hashtags": ["AI", "NVIDIA", "OpenSource", "MachineLearning", "DataScience"]
+}
