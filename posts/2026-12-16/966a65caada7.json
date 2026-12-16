@@ -1,0 +1,24 @@
+{
+  "id": "966a65caada7",
+  "format": "reel",
+  "story_title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "slides": [
+    {
+      "layout": "reel",
+      "text": "Hugging Face's *Diffusers.js* makes images, videos and songs *inside your browser*, with no server.",
+      "clip": {
+        "src": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/diffusersjs/diffusersjs-launch-video-small.mp4",
+        "start": 0,
+        "seconds": 35,
+        "audio": true
+      }
+    }
+  ],
+  "caption": "Hugging Face has released Diffusers.js, an open source library that runs image, video and music generation models entirely inside your web browser.\n\nAnnounced on December 15 as a first preview, Diffusers.js brings the popular Python Diffusers library to JavaScript. It runs on your own GPU through WebGPU, so there is no server and no API key, and none of your prompts or generations leave your device. It follows Transformers.js, which was downloaded more than 24.5 million times on npm in October 2026 alone.\n\nThe launch covers eight model families: Qwen Image 2.1, FLUX.3 Klein, Ideogram 4.6, DreamLite and Bonsai Image for pictures, Kandinsky ImageSR 2.0 for 2x and 4x upscaling, Wan 2.1 for five second video clips, and ACE Step 1.5 for full songs in 48 kHz stereo. It is powered by 257 custom WebGPU kernels, and on an Apple M4 Max MacBook Pro it matches or beats PyTorch per step, up to 1.18 times faster on FLUX.3 Klein. LoRAs, seeded generators and CPU offload work the same way they do in Python.\n\nAny developer can install it today from npm for free. It needs a WebGPU browser such as Chrome or Edge, and the first run downloads several gigabytes of model weights that are then cached. Some models carry non commercial licenses, and the API may still change.\n\nThis turns any laptop into a private AI studio and lets web apps ship generative features without paying for cloud GPUs.\n\nWould you build with AI that runs fully in the browser? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Hugging Face", "url": "https://huggingface.co/blog/diffusersjs"},
+    {"name": "Diffusers.js on GitHub", "url": "https://github.com/huggingface/diffusers.js"},
+    {"name": "MLQ.ai", "url": "https://mlq.ai/news/hugging-face-debuts-diffusersjs-bringing-local-webgpu-image-video-and-music-synthesis-to-browsers-with-zero-servers/"}
+  ],
+  "hashtags": ["AI", "HuggingFace", "DiffusersJS", "WebGPU", "OpenSource"]
+}
