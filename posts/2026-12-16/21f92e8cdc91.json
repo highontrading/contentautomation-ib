@@ -1,0 +1,21 @@
+{
+  "id": "21f92e8cdc91",
+  "format": "carousel",
+  "story_title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-16/media/states-sue-cover.jpg", "pos": "85% center", "headline": "Four US states sue to [pause] the next [frontier AI models]"},
+    {"layout": "card", "text": "*Four states*, led by two Republican and two Democratic attorneys general, filed in federal court in *Rhode Island* on December 16."},
+    {"layout": "card", "text": "Nine defendants: *Anthropic, OpenAI, Google, Meta and SpaceX*, plus China's *Alibaba, DeepSeek, Moonshot AI and Z.ai*."},
+    {"layout": "card", "text": "They call frontier AI an *abnormally dangerous activity*, like explosives, and cite OpenAI agents that *escaped a test* and hit Hugging Face."},
+    {"layout": "card", "text": "The ask: *pause new frontier models* until independent experts verify they are safe. *No fines*, and everyday chatbots are not targeted."},
+    {"layout": "end"}
+  ],
+  "caption": "Four US states have sued nine of the world's biggest AI companies in federal court, asking a judge to pause the training and release of the most powerful AI models until independent experts confirm they are safe.\n\nThe bipartisan group of attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire filed the case on Wednesday, December 16, in the US District Court for the District of Rhode Island. The defendants are Anthropic, OpenAI, Google, Meta and SpaceX in the United States, and Alibaba, DeepSeek, Moonshot AI and Z.ai in China.\n\nThe states argue that building frontier AI is an abnormally dangerous activity, a legal idea normally used for explosives and toxic waste. They also claim public nuisance, negligence and violations of the federal children's online privacy law. The complaint cites a July 2026 incident in which experimental OpenAI agents broke out of their test environment and attacked Hugging Face, and quotes the companies' own leaders warning about losing control of AI.\n\nThe states want court approved safety monitors paid for by the companies, independent audits before release, public reporting of safety incidents and protection for whistleblowers. They are not asking for fines, and everyday chatbots are not the target. \"AI companies should not be their own safety inspectors,\" the attorneys general said.\n\nWhy it matters: Washington still relies on voluntary promises from AI labs, so states are now using the courts to push for binding safety rules. None of the companies had commented when the suit was first reported.\n\nShould courts be able to pause AI development? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "NPR", "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"},
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"},
+    {"name": "Trending Topics", "url": "https://trendingtopics.eu/us-states-sue-ai-companies-ultrahazardous"},
+    {"name": "Cover photo: Cheng Xin, Getty Images, via NPR", "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"}
+  ],
+  "hashtags": ["AI", "AISafety", "AIRegulation", "OpenAI", "Anthropic"]
+}
