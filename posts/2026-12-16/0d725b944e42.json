@@ -1,0 +1,21 @@
+{
+  "id": "0d725b944e42",
+  "format": "single",
+  "story_title": "Google scraps plan to force schools to allow AI summaries to use search",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-16/media/google-school-search-controls.jpg",
+      "pos": "center top",
+      "headline": "Google pays [$1 billion] and lets schools [switch off AI]",
+      "swipe": false
+    }
+  ],
+  "caption": "Google has agreed to pay 1 billion dollars to the US Federal Trade Commission and will let schools and parents switch off AI in Search for students.\n\nAn FTC official confirmed the figure to Reuters on Wednesday. The FTC says Google rolled out its Gemini AI to children under 13 without their parents' consent, in violation of the Children's Online Privacy Protection Act. It is the largest settlement under that law to date, well above TikTok's 400 million dollar deal earlier this year and the 170 million dollars Google and YouTube paid in 2019. The settlement was expected to be filed in court the same day.\n\nIn a blog post, Google's education chief Chris Phillips said schools and families want more control over AI products for students. In the coming months, school administrators worldwide will be able to choose a version of Search without AI Overviews, AI Mode or Google Lens, keeping only the Web, Images, Videos, News and Books tabs. A new admin panel offers four choices: Standard, Enhanced learning in beta, Web and Blocked, and it can be set for groups such as a single grade level.\n\nGemini will be off by default for schools, and parents will be able to apply the same AI free Search to their children's accounts through Family Link.\n\nThe move follows months of pushback from schools, parents and lawmakers. Los Angeles Unified had already disabled AI Overviews on student devices, and Senator Richard Blumenthal asked regulators to investigate last week.\n\nShould AI in Search be opt in for students? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Google", "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"},
+    {"name": "The Next Web", "url": "https://thenextweb.com/news/google-1b-ftc-coppa-settlement-schools-ai-search-gemini"}
+  ],
+  "hashtags": ["AI", "Google", "Gemini", "FTC", "Education"]
+}
