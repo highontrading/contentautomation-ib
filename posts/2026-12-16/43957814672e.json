@@ -1,0 +1,14 @@
+{
+  "id": "43957814672e",
+  "format": "single",
+  "story_title": "Evidence from scaling agents at Anthropic",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-16/media/anthropic-agents-cover.jpg", "pos": "78% center", "headline": "Anthropic now runs [43,000 AI agents] for [5,300 staff]", "swipe": false}
+  ],
+  "caption": "Anthropic says AI agents now outnumber its human employees by about eight to one.\n\nIn a report published on 15 December by the Anthropic Institute, the company says about 43,000 agents were running at the same time on its most used internal agent platform in October, up from about 30,000 in August, while it had about 5,300 employees.\n\nThe numbers show how much of the work has moved to Claude. Agents now write more than 90 percent of the code changes merged at Anthropic, and Claude led 26 percent of its AI research and development work in August, up from under 1 percent in February. The median researcher ran about 10 agents at once at peak in October, up from three in March. In controlled tests, teams of 100 agents reached 95 percent of their final score about 10 times faster than teams of 10.\n\nAnthropic is also clear about the limits. It says counting messages and code almost certainly overstates productivity, one agent team filed 61,435 permission requests in a single day, and agent written code survived a month later about 75 percent of the time versus 85 percent for code written by people. The figures are Anthropic's own and have not been checked by anyone outside the company.\n\nIt is the clearest look yet at what an AI lab run largely by its own models looks like.\n\nWould you trust a team of agents with your work? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Anthropic Institute", "url": "https://www.anthropic.com/institute/scaling-agents"},
+    {"name": "TipRanks", "url": "https://www.tipranks.com/news/anthropic-has-8-ai-agents-for-every-worker-how-thats-changing-its-business"}
+  ],
+  "hashtags": ["AI", "Anthropic", "Claude", "AIAgents", "FutureOfWork"]
+}
