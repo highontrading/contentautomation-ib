@@ -1,0 +1,21 @@
+{
+  "id": "202d35a873e1",
+  "format": "single",
+  "story_title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-16/media/cyera-team.jpg",
+      "pos": "center 30%",
+      "headline": "Cyera raises [$1B] to police [AI agents] at work",
+      "swipe": false
+    }
+  ],
+  "caption": "Cyera has raised 1 billion dollars at a 20 billion dollar valuation to secure companies that are handing real work to AI agents.\n\nThe Series H was announced on December 16 and is led by Cyberstarts, the Israeli fund that wrote Cyera's seed check and is putting in about 365 million dollars. Accel, Blackstone, Coatue, Goldman Sachs Alternatives, Morgan Stanley, Sequoia, Temasek and all existing investors joined. The valuation is up from 12 billion dollars in June and 9 billion in January, and Cyera has now raised about 2.4 billion dollars in 2026 alone.\n\nFounded in 2021 by Yotam Segev, Tamar Bar-Ilan and Yonatan Itai, Cyera started in data security and now sells Cyera Omni, one platform that brings data, identity and business context together. Its Agent Guardian product watches what AI agents do at runtime and decides whether an agent should be allowed to act on a given piece of data. The Oasis Security acquisition added control over non human identities such as bots and service accounts.\n\nThe company says it works with about 40 percent of the Fortune 50, including Paramount, Chipotle and Valvoline. Calcalist reports annual recurring revenue near 300 million dollars in November, roughly double a year earlier. The money will fund research, international expansion and acquisitions, and Tom Schmit joins as president to lead sales.\n\nWhy it matters: as agents get access to company files and systems, controlling what they can touch is becoming one of the biggest budgets in security.\n\nWould you let an AI agent near your company data? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Cyera", "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"},
+    {"name": "Calcalist", "url": "https://www.calcalistech.com/ctechnews/article/r1uhtklzme"}
+  ],
+  "hashtags": ["AI", "Cyera", "AIAgents", "Cybersecurity", "Funding"]
+}
