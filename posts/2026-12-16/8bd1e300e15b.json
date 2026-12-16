@@ -1,0 +1,21 @@
+{
+  "id": "8bd1e300e15b",
+  "format": "single",
+  "story_title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-16/media/openai-beal-paper.jpg",
+      "pos": "center top",
+      "headline": "OpenAI says its AI proved [Beal's conjecture], a [$1M] math problem",
+      "swipe": false
+    }
+  ],
+  "caption": "OpenAI says an unreleased internal AI model has produced a proof of Beal's conjecture, a number theory problem open since 1993 that carries a 1 million dollar prize held by the American Mathematical Society.\n\nThe claim sits in a 45 page manuscript titled \"Beal's conjecture and primes of order three\", added to OpenAI's public math repository on GitHub this week. It is one of four new papers in a family that also claims to settle the Erdos, Mollin and Walsh conjecture that no three consecutive positive integers are all powerful.\n\nBeal's conjecture says that if x to the power i plus y to the power j equals z to the power k, with all three exponents at least 3, then x, y and z must share a prime factor. With equal exponents, the result gives a new proof of Fermat's Last Theorem. The paper bounds possible counterexamples using primes that appear exactly to the third power, built on a framework OpenAI calls arithmetic tensor geometry.\n\nOpenAI also released a Lean formalization, a machine checked version of the proof. MIT mathematician Andrew Sutherland reported that it passed independent checks, but cautioned that whether the proof is what the papers claim \"is a separate question, not settled by these checks.\" OpenAI's own notes say the Lean proof uses a different argument from the paper.\n\nNothing has been peer reviewed yet, and the prize requires journal publication followed by two years of acceptance. If it holds up, it would be one of the strongest results ever credited to an AI system.\n\nWill AI be credited with major proofs in 2027? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "OpenAI Math Repository", "url": "https://github.com/openai/math/tree/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026"},
+    {"name": "TRT World (AFP)", "url": "https://www.trtworld.com/article/3d246d009c85"},
+    {"name": "Quantum Zeitgeist", "url": "https://quantumzeitgeist.com/last-theorem-openai-proves-beal-conjecture/"}
+  ],
+  "hashtags": ["AI", "OpenAI", "Mathematics", "BealsConjecture"]
+}
