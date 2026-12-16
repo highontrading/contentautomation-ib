@@ -1,0 +1,19 @@
+{
+  "id": "ec7a01c578a5",
+  "format": "carousel",
+  "story_title": "Dynamic Weird Machine Programming",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-16/media/dwmp-cover.jpg", "pos": "50% center", "headline": "OpenAI's [GPT-6 Cyber] rewrites a hack [while it runs]"},
+    {"layout": "card", "img": "posts/2026-12-16/media/dwmp-result.jpg", "text": "On a busy NGINX test server, the scripted exploit *stopped every run*. GPT-6 Cyber *reached code execution every run*."},
+    {"layout": "card", "img": "posts/2026-12-16/media/dwmp-agentic.jpg", "text": "OpenAI calls it *dynamic weird machine programming*: the model reads live memory and picks its next move mid attack."},
+    {"layout": "card", "img": "posts/2026-12-16/media/dwmp-roles.jpg", "text": "The flaw, *CVE-2026-123007*, is already fixed in NGINX *1.31.9 and 1.30.7*. Server admins should upgrade now."},
+    {"layout": "end"}
+  ],
+  "caption": "OpenAI says its GPT-6 Cyber model can now adapt a live exploit while it runs, turning an attack that failed into one that worked every time.\n\nIn a December 15 research post, Dave Aitel of OpenAI's technical staff described a technique the company calls dynamic weird machine programming. Instead of following a fixed script, the model watches the target as the attack unfolds, decides what to inspect, reads the results and chooses its next step, using the NGINX source code and a live memory reading primitive.\n\nThe test used CVE-2026-123007, a heap overflow in the HTTP/2 code of NGINX Open Source that Japanese firm Ikotas Labs found with Codex. On a heavily loaded Rocky Linux server, the hardcoded exploit stopped in every run OpenAI observed. GPT-6 Cyber reached code execution in every run under the same conditions, without being told the operating system in advance. OpenAI did not publish trial counts.\n\nThe bug is patched in NGINX 1.31.9 and 1.30.7, and F5 rates it 8.1 on CVSS v3.1. Access to this kind of testing goes through OpenAI's Daybreak Trusted Access program, and a Daybreak for Frontline Defenders fund offers subsidised access to teams that protect essential services.\n\nWhy it matters: bugs once rated hard to exploit may be far more dangerous when an AI can adjust its attack in real time. OpenAI is urging defenders to use AI in vulnerability triage and to patch quickly.\n\nShould security teams treat every AI found bug as critical? Share your view and follow for daily AI news.",
+  "sources": [
+    {"name": "OpenAI", "url": "https://openai.com/index/dynamic-weird-machine-programming/"},
+    {"name": "Unite.AI", "url": "https://www.unite.ai/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime/"},
+    {"name": "DEV Community", "url": "https://dev.to/alifar/openai-says-gpt-6-cyber-adapted-an-nginx-exploit-during-heavy-load-tests-oh6"}
+  ],
+  "hashtags": ["AI", "OpenAI", "GPT6", "CyberSecurity", "NGINX"]
+}
