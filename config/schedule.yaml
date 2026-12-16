@@ -4,11 +4,11 @@
 # kept as alternatives for a lighter schedule.
 mode: hourly
 hours_ist: "00:00-24:00"   # 24/7, one run every hour
-mix:                  # target share of a day's posts
-  carousel: 0.35
-  single: 0.25
-  reel: 0.25
-  video_carousel: 0.15
+mix:                  # target share of a day's posts (Sir asked for more reels, 16 Dec)
+  reel: 0.50
+  carousel: 0.25
+  single: 0.15
+  video_carousel: 0.10
 daily_cap: 24         # hard stop per IST day, counted from the live account
 facebook: true        # cross-post every item to the Ideabro AI Page
 min_gap_minutes: 40   # a run skips if the last post is newer than this

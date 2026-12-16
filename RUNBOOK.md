@@ -62,15 +62,17 @@ The schema is at the top of autopilot/build.py. By format:
 | single | 1 slide: `cover` with `"swipe": false` |
 | carousel | `cover`, then 3 to 5 `card` slides (one fact each), then `end` |
 | video_carousel | `cover`, then 2 to 4 `video` slides (clips 5 to 15 s), then `end` |
-| reel | 1 slide: `reel` with a hook line and a clip of 8 to 45 s; set `"audio": true` only for official clips |
+| reel | 1 slide: `reel`. Either one clip of 8 to 45 s with a hook line, or (most stories) `scenes`: 4 to 7 scenes of 3 to 6 s, each with one short line and a clip or a still image. Stills get a slow zoom, so a reel needs no video source. Set `"audio": true` on a clip only when it is an official clip |
 
-**Choosing the format (hourly mode).** Pick what fits the story best: a reel or video
-carousel when there is a strong official clip, a carousel when there are several facts
+**Choosing the format (hourly mode).** Reels come first: Sir wants more reels, and
+`mix` gives them half of the day. Make a reel unless the story really reads better as
+slides; a scene reel built from official images and screenshots is fine when there is no
+clip. Otherwise pick what fits: a video carousel when there is a strong official clip, a carousel when there are several facts
 or features to explain, a single post for one sharp headline (funding, a quote, a
 number). Then balance the day: read today's formats in data/posted.jsonl and lean
-toward whichever is furthest below its share in `mix` (config/schedule.yaml). Never
-use the same format three times in a row. If a video format has no usable clip, make a
-carousel instead.
+toward whichever is furthest below its share in `mix` (config/schedule.yaml). Two reels
+in a row is fine; never use any other format three times in a row. If a video carousel has no usable clip, make a
+scene reel instead.
 
 Headline (cover): 6 to 12 words, punchy, uppercase is automatic, put the 1 to 3 key
 words in [brackets] so they get the white box. Card text: one or two short sentences,
