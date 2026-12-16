@@ -1,0 +1,36 @@
+{
+  "id": "d6475d506b09",
+  "format": "video_carousel",
+  "story_title": "Advancing the Model Hardware Standard with Arm",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-16/media/mhs-arm-cover.jpg",
+      "pos": "62% center",
+      "headline": "Anthropic and Arm let AI agents [run real machines]"
+    },
+    {
+      "layout": "video",
+      "text": "MHS gives an AI agent *one interface* to many devices, and each device keeps *its own safety limits*.",
+      "clip": {"src": "https://newsroom.arm.com/wp-content/uploads/2026/12/MHS_VO_draft_09.mp4", "start": 12, "seconds": 11}
+    },
+    {
+      "layout": "video",
+      "text": "Arm extends it from single devices to *whole fleets*, down to the chip inside *a temperature sensor*.",
+      "clip": {"src": "https://newsroom.arm.com/wp-content/uploads/2026/12/MHS_VO_draft_09.mp4", "start": 0.5, "seconds": 10}
+    },
+    {
+      "layout": "video",
+      "text": "Universal Robots, AWS, Oracle, Infineon and NXP are already *building it in*.",
+      "clip": {"src": "https://newsroom.arm.com/wp-content/uploads/2026/12/MHS-Header-Opt-1-v3.mp4", "start": 0.7, "seconds": 6.5}
+    },
+    {"layout": "end"}
+  ],
+  "caption": "Anthropic and Arm are teaming up to give AI agents a safe, standard way to operate real machines, from robot arms on a factory floor to the tiny chip inside a temperature sensor.\n\nAnnounced on December 16, Arm has joined Anthropic and HHMI Janelia Research Campus as a leading co developer of the Model Hardware Standard, or MHS. The specification, now in research preview, lets an agent control many different devices through a single interface, while the equipment owner decides which agents may connect and what they can ask for, and every device enforces its own safety limits.\n\nArm contributed its Device Connect technology, which adds a common way to describe what a device can do, a way to discover and coordinate devices across a network, and security controls. That takes MHS from single devices to large fleets, so one agent can coordinate robots and cameras from different manufacturers, and it can even run on low power chips with very little memory.\n\nPartners are already adopting it. Universal Robots has shown agents writing robot programs through MHS with the safety system in control. AWS is adding MHS support to Strands Agents, its open source agent toolkit. Oracle is exploring agents that coordinate robots in data centers and labs, Infineon is making its chips compatible, and NXP is looking at its eIQ AI software.\n\nAnthropic says the three partners are preparing to release MHS as open source, with Arm promising more detail in the first half of 2027. If it works, it could do for physical hardware what MCP did for software tools.\n\nWould you trust an AI agent to run a factory machine? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Anthropic", "url": "https://www.anthropic.com/news/model-hardware-standard-arm"},
+    {"name": "Arm Newsroom", "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard"},
+    {"name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/"}
+  ],
+  "hashtags": ["AI", "Anthropic", "Arm", "PhysicalAI", "Robotics"]
+}
