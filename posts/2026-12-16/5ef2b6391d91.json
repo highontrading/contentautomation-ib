@@ -1,0 +1,14 @@
+{
+  "id": "5ef2b6391d91",
+  "format": "single",
+  "story_title": "Claude now lets you create widgets on iOS and Android",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-16/media/claude-widgets-cover.jpg", "pos": "center top", "headline": "Claude now builds [custom widgets] for your [phone]", "swipe": false}
+  ],
+  "caption": "Anthropic now lets Claude build custom Home Screen widgets for your iPhone, iPad or Android phone, just by describing what you want to see.\n\nThe feature launched in beta this week for Pro, Max and Ultra subscribers. You tell Claude what the widget should show and how it should look, Claude builds it, and you add it to your Home Screen next to your other apps, either from the chat or from the normal widget picker. TechCrunch describes them as mini apps that run on your device without going through an app store.\n\nAnthropic's own examples include a meeting prep widget with notes and a join button, a launch countdown with the tasks still left to finish, a scrollable list of store orders you can ask questions about, and a retro pickleball scoreboard. Each widget can use one app you have connected to Claude, or websites you approve, and it can call Claude itself, for example to summarise what you need to know before a meeting. Claude usually asks for permission before a widget gets access to your data.\n\nWidgets keep updating while the Claude app is closed, usually every 15 to 60 minutes, and pause if you do not open the app for seven days. Building them and their requests to Claude count toward your plan's usage limits. On Android you can also scroll lists, type into a widget and match it to your wallpaper. It needs iOS 26.4 or later, or Android 12 or later. Sharing widgets is not supported yet, and most health and finance connectors are excluded.\n\nGoogle added similar AI built widgets to Android with Gemini in May, so the phone Home Screen is becoming the next battleground for AI assistants.\n\nWhat widget would you ask Claude to build first? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Claude by Anthropic", "url": "https://claude.com/resources/articles/make-widgets"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"}
+  ],
+  "hashtags": ["AI", "Claude", "Anthropic", "Widgets", "AIAgents"]
+}
