@@ -1,0 +1,52 @@
+{
+  "id": "253576cc81af",
+  "format": "carousel",
+  "story_title": "Israeli court bars Meta, WhatsApp from imposing further restrictions on AI agents",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-16/media/wa-icon-phone.jpg",
+      "pos": "45% center",
+      "headline": "Israeli court stops Meta from [blocking AI agents] on [WhatsApp]"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-16/media/wa-instinct.jpg",
+      "pos": "center 40%",
+      "text": "After a Meta policy change, the AI assistant *Instinct* was cut off from WhatsApp in Israel on *December 14*."
+    },
+    {
+      "layout": "card",
+      "text": "The judge barred Meta from *disconnecting AI agents*, *raising fees* or imposing *worse terms* in Israel."
+    },
+    {
+      "layout": "card",
+      "text": "The order *does not undo* blocks already in place. Meta must reply by *December 21*, with a hearing on *December 24*."
+    },
+    {
+      "layout": "end"
+    }
+  ],
+  "caption": "An Israeli court has ordered Meta to stop tightening the rules for rival AI agents on WhatsApp, the latest regulator led move against the company's restrictions on third party chatbots.\n\nOn Wednesday, December 16, Judge Dana Cohen Lekach of the Competition Tribunal in Jerusalem granted a temporary injunction requested by the Israel Competition Authority, which filed an urgent petition on Sunday against Meta, WhatsApp and Facebook Israel. The ruling was issued before Meta presented its arguments.\n\nThe case followed a change in Meta's WhatsApp policy that cut off Instinct, an AI personal assistant that lets people complete tasks by chatting, from operating on WhatsApp in Israel as of December 14. The order covers every AI agent on WhatsApp in Israel, not only Instinct. Meta may not disconnect agents, interfere with their connection, raise usage fees or impose less favourable terms. The judge cited Sections 29 and 29A of Israel's Economic Competition Law, which cover a monopoly's unreasonable refusal to supply and abuse of a dominant position.\n\nThe order does not explicitly require Meta to reverse restrictions already in effect, so it is unclear whether blocked services will return. It is also not a final finding that Meta broke the law. Meta and WhatsApp must respond by Monday, December 21, and a hearing is set for Thursday, December 24.\n\nWhy it matters: messaging apps are becoming the front door for AI assistants. Britain's competition regulator and the European Commission have already pushed Meta to keep access open for competing AI providers.\n\nShould platform owners be allowed to decide which AI assistants live inside their apps? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "Ynetnews",
+      "url": "https://www.ynetnews.com/tech-and-digital/article/bkx07pkw7e"
+    },
+    {
+      "name": "The Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/article-918405"
+    },
+    {
+      "name": "Cover photo: Wikimedia Commons, CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Whatsapp_app_icon_on_smartphone_screen_(perspective_render)_(49897226177).jpg"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "Meta",
+    "WhatsApp",
+    "AIAgents",
+    "Antitrust"
+  ]
+}
