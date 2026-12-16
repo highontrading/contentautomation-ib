@@ -1,0 +1,58 @@
+{
+  "id": "9275ebe2ac62",
+  "format": "carousel",
+  "story_title": "You can talk to Muse on Meta’s AI smart glasses now",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-17/media/muse-glasses-cover.jpg",
+      "pos": "center 30%",
+      "headline": "Meta's [Muse] agent now lives inside your [smart glasses]"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-17/media/muse-glasses-clubmaster.jpg",
+      "pos": "center 35%",
+      "text": "Muse is rolling out as a *beta in the US* on six Ray-Ban, Oakley and Meta glasses."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-17/media/muse-glasses-studio.jpg",
+      "pos": "center 40%",
+      "text": "Give your agent a *name you choose* and call it hands free, or just say *Hey Muse*."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-17/media/muse-glasses-vanguard.jpg",
+      "pos": "center 45%",
+      "text": "Live AI, autocapture, navigation and some music and calling features are *not supported yet*."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-17/media/muse-glasses-product.jpg",
+      "pos": "center 50%",
+      "text": "Muse is *free with a weekly limit* shared across glasses, app and web. Paid plans add more."
+    },
+    {
+      "layout": "end"
+    }
+  ],
+  "caption": "Meta has started rolling out Muse, its personal AI agent, on its AI smart glasses in the United States as a beta.\n\nWith the beta, owners can make Muse the assistant on their glasses in place of Meta AI, hand off tasks hands free and ask about what is in front of them using the camera. Meta's examples include setting a reminder for a sale you spot while shopping, asking for the next step of a travel itinerary you gave Muse, and adding an event from a flyer to your calendar. Tasks carry across devices, so a document edited from your glasses can be checked on your phone.\n\nYou can give your agent a name of your own and wake it with that name, or say Hey Meta or Hey Muse. Custom names and Hey Muse do not work on every model yet. The supported glasses are Meta Glasses, Ray-Ban Meta Gen 3 and Gen 2, Ray-Ban Meta Audio, Oakley Meta HSTN and Oakley Meta Vanguard. You need both the Meta AI app and the Muse app.\n\nThe beta starts with a focused set of features. Live AI, autocapture, navigation and some music, calling and messaging features are not supported yet, and only one assistant can be active at a time, so you can switch back to Meta AI in the glasses settings. Muse is free with a weekly usage limit shared across glasses, the app and the web, with paid plans for more.\n\nWhy it matters: Meta is moving its agent from chat apps onto your face, where it can see what you see. The Verge found the current model fine for simple tasks but easily confused by complex requests.\n\nWould you let an AI agent run tasks from your glasses? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "Meta",
+      "url": "https://www.meta.com/help/ai-glasses/1391796469223757/"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "Meta",
+    "Muse",
+    "SmartGlasses",
+    "RayBanMeta"
+  ]
+}
