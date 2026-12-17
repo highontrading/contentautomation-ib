@@ -1,0 +1,30 @@
+{
+  "id": "5ad090a99ae2",
+  "format": "video_carousel",
+  "story_title": "Introducing Gemini Live Duplex 1",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-17/media/gemini-duplex-cover.jpg",
+      "pos": "center 30%",
+      "headline": "Google's new Gemini can [listen and talk] at [the same time]"
+    },
+    {
+      "layout": "video",
+      "text": "Gemini Live Duplex 1 keeps *watching your camera* while it speaks, and *catches a visual mistake* mid sentence.",
+      "clip": {"src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini-live-duplex-1-how-it-works.mp4", "start": 0.5, "seconds": 13}
+    },
+    {
+      "layout": "video",
+      "text": "Your video, your voice and its voice run as *one continuous stream*, so you can *cut in and redirect* any time.",
+      "clip": {"src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini-live-duplex-1-how-it-works.mp4", "start": 16, "seconds": 13.5}
+    },
+    {"layout": "end"}
+  ],
+  "caption": "Google has released Gemini Live Duplex 1, its first AI model that can see, listen and talk at the same time, ending the stiff take turns style of voice assistants.\n\nAnnounced on December 16 by Google DeepMind, it launched alongside Gemini Live 1, an upgraded production model for voice agents. Both are built on the Gemini 4 Live foundation, with warmer voices, real time video and screen understanding, and more than 2,000 voices.\n\nDuplex 1 weaves your camera feed, your audio and its own speech into a single continuous stream. It offers quick cues like \"mm hmm\" while you talk, lets you interrupt without breaking its train of thought, and can jump in to catch a mistake or push back in a debate. Google says it debuts at number one on the Artificial Analysis Speech to Speech Index, scores 88.4 percent on Full Duplex Bench v1.5, and has a median time to first audio of about 0.6 seconds.\n\nDevelopers can try it today in Google AI Studio and the Live Interactions API as a beta, optimized for English. Gemini Live 1 is generally available in over 70 languages, costs 3 dollars per million audio input tokens and 12 dollars per million audio output tokens, gets a 95 percent discount on cached input, and is rolling out in Gemini Live in the Gemini app. All audio carries a SynthID watermark.\n\nThis is a big step toward AI that feels like a real conversation partner rather than a walkie talkie.\n\nWould you rather talk to an AI that interrupts you, or one that waits? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"},
+    {"name": "Unite.AI", "url": "https://www.unite.ai/google-launches-gemini-live-duplex-1-for-real-time-ai-conversation/"}
+  ],
+  "hashtags": ["AI", "Google", "Gemini", "VoiceAI", "GoogleDeepMind"]
+}
