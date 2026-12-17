@@ -1,0 +1,36 @@
+{
+ "id": "46b9f3270f04",
+ "format": "single",
+ "story_title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b22fafe-1797454590.jpg",
+   "pos": "center 40%",
+   "headline": "Google pays a record [$1 billion] over [Gemini] and kids",
+   "swipe": false
+  }
+ ],
+ "caption": "Google has agreed to pay 1 billion dollars to settle a Federal Trade Commission case over children's privacy, the largest penalty ever under the US children's online privacy law.\n\nThe FTC says Google turned on Gemini by default for children under 13 without first getting consent from parents and schools. Its 49 page complaint also accuses Google of breaking the rules on collecting data from young users.\n\nThe settlement also reverses a recent Google policy. In November, Google said K12 student accounts would lose access to Search if a school switched off AI features. Now administrators will be able to choose a web search mode with no AI Overviews, no AI Mode and no Lens, but with regular web, image, video and news results. Parents can apply the same setting at home through Family Link and turn off Gemini for their children. Google says the controls arrive in the coming months.\n\nChristopher Mufarrige, director of the FTC Bureau of Consumer Protection, said: \"Parents, not technology companies, get to decide when and how their children interact with powerful new technologies.\" About 150 million students and teachers use Google Classroom. The money goes to the US Treasury, not to families, and the deal still has to be filed in court.\n\nWhy it matters: this is the clearest signal yet that regulators will punish AI features switched on for kids by default.\n\nShould AI be opt in for every student? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "CBS News",
+   "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/"
+  },
+  {
+   "name": "Fortune",
+   "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Google",
+  "Gemini",
+  "FTC",
+  "EdTech"
+ ]
+}
