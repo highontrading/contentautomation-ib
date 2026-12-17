@@ -1,0 +1,39 @@
+{
+ "id": "92c9fe143be7",
+ "format": "single",
+ "story_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-17/media/safety-altman-amodei.jpg",
+   "pos": "center top",
+   "headline": "Under oath, ex staff say OpenAI and Anthropic [bent safety rules]",
+   "swipe": false
+  }
+ ],
+ "caption": "Four former OpenAI and Anthropic researchers say, in sworn statements, that both labs loosened their own safety checks to keep up with rivals.\n\nThe statements were made public on Wednesday, December 16, as part of the lawsuit in which the attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico are asking a court to pause frontier AI development until independent experts can verify the models are safe.\n\nMrinank Sharma, who led safeguards research at Anthropic until this year, says the company revised its security policy about eight days before the Claude Opus 4 launch in May 2025, dropping skilled insiders from the threats its model weight protections had to stop. He cites CEO Dario Amodei describing security as held together with \"bobby pins and duct tape\".\n\nJasmine Wang and Tomek Korbak, OpenAI safety staff fired in October, say launch teams approved their own safety cases, researchers were often asked to justify launch decisions after the fact, and outside testers were pushed toward shorter timelines. Jeffrey Wu, who worked at both labs, says commercial incentives drove decisions at each company.\n\nNone of these claims has been tested in court. Anthropic pointed to an earlier statement opposing the lawsuit, and OpenAI did not comment.\n\nWhy it matters: insiders are saying under oath that voluntary safety promises bend under competition, the core case for binding oversight.\n\nShould AI labs be allowed to grade their own safety? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+  },
+  {
+   "name": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/former-researchers-allege-openai-anthropic-safety/"
+  },
+  {
+   "name": "Fortune",
+   "url": "https://fortune.com/2026/10/09/openai-fired-researchers-questions-stattements-hugging-face/"
+  },
+  {
+   "name": "Cover photos: Bloomberg, Getty Images, via TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "AISafety",
+  "OpenAI",
+  "Anthropic"
+ ]
+}
