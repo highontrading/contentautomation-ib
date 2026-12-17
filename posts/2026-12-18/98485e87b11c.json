@@ -1,0 +1,18 @@
+{
+  "id": "98485e87b11c",
+  "format": "video_carousel",
+  "story_title": "Introducing Claude Conjectures",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-18/media/conjectures-cover.jpg", "pos": "center top", "headline": "Anthropic offers [$100 million] to test Claude's [biology discoveries]"},
+    {"layout": "video", "text": "Claude agents scanned public *DNA and protein data* and found *tens of thousands* of candidate discoveries.", "clip": {"src": "https://assets.claude.com/bd2a75836a9e9a06b51d3211b7e1274263f6725e.mp4", "start": 0, "seconds": 10}},
+    {"layout": "video", "text": "The first *several hundred* are now in an *open catalog*, each with its evidence and a suggested experiment.", "clip": {"src": "https://assets.claude.com/bd2a75836a9e9a06b51d3211b7e1274263f6725e.mp4", "start": 10, "seconds": 10}},
+    {"layout": "video", "text": "Each accepted lab gets *$120,000 in cash* plus *$100,000 in Claude credits* to test one.", "clip": {"src": "https://assets.claude.com/bd2a75836a9e9a06b51d3211b7e1274263f6725e.mp4", "start": 20, "seconds": 10}},
+    {"layout": "end"}
+  ],
+  "caption": "Anthropic has published an open catalog of AI generated biology discoveries and is offering up to $100 million in grants to scientists who test them.\n\nThe program, called Claude Conjectures, launched on 17 December. Over the past two months, Anthropic's molecular biology team ran teams of Claude agents across public genomics and protein structure data. The agents produced tens of thousands of candidate discoveries, and the first several hundred are now listed at conjectures.claude.com.\n\nAnthropic calls them conjectures because each one is backed by strong evidence but has not yet been confirmed by experiment. Every entry states the claim, the evidence, why it could matter and the research that would test it. Agents critiqued the leads, checked them against the literature and tried to reproduce the analysis, then Anthropic scientists refined the best ones. Examples include a genetic code read eight letters at a time, an overlooked gene active in the human brain and a new family of smell receptors in sharks. Anthropic says its own lab has found preliminary evidence for four of them.\n\nEach accepted project gets $120,000 in cash plus $100,000 in Claude credits. Applicants need an academic or nonprofit affiliation and access to Claude Enterprise or a Team plan. Applications are open now with no fixed deadline, and review starts in the first week of January. Labs own their results and are asked to share them, null results included, within six months.\n\nWhy it matters: this is a large, public bet that AI can generate hypotheses worth testing, while the proof stays with human experiments. Not every scientist is comfortable with AI setting research priorities, so the lab results will be the real test.\n\nWould you trust an AI generated hypothesis enough to test it? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Anthropic", "url": "https://www.anthropic.com/conjectures"},
+    {"name": "WIRED", "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"}
+  ],
+  "hashtags": ["AI", "Anthropic", "Claude", "Biology", "AIforScience"]
+}
