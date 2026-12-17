@@ -1,0 +1,18 @@
+{
+  "id": "ed5ba5242edb",
+  "format": "carousel",
+  "story_title": "Google launches Titanium, its first dedicated frontier cyber model",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-17/media/titanium-cover.jpg", "pos": "center 50%", "headline": "Google's new AI hunts [security bugs] for a living"},
+    {"layout": "card", "img": "posts/2026-12-17/media/titanium-table.jpg", "text": "*Gemini Titanium* is Google DeepMind's first model built only for *cyber defense*, covering seven security jobs."},
+    {"layout": "card", "img": "posts/2026-12-17/media/titanium-exploit.jpg", "text": "On Chrome exploit tests it scored *63.5%*. The best GPT model managed *40.4%*."},
+    {"layout": "card", "img": "posts/2026-12-17/media/titanium-shield.jpg", "text": "Five researchers used it for 48 hours and reported *more than 100 zero days* in critical systems."},
+    {"layout": "end"}
+  ],
+  "caption": "Google DeepMind has launched Gemini Titanium, its first frontier model built specifically for cybersecurity, and it is only available to vetted defenders.\n\nThe model was announced on December 16 by Raluca Ada Popa, Distinguished Research Scientist at Google DeepMind. Titanium is designed for seven jobs: vulnerability discovery, exploitation, penetration testing, patching, malware reverse engineering, security operations assistance and AI red teaming.\n\nThe numbers Google shared are striking. Titanium scores 92.2 percent on SEC bench Pro, 99.2 percent on SRE Bench for reverse engineering, and turns 63.5 percent of Chrome test cases into working code execution exploits, against 40.4 percent for GPT 6.2 Astra. Chrome's security team says it found five times more verified vulnerabilities than rival models, including 140 previously unknown bugs. In a 48 hour trial, five security researchers used it to report more than 100 zero days in critical systems, all now going through responsible disclosure.\n\nAccess runs through Fairwind Beacon, a new tightly vetted tier for critical infrastructure operators, allied governments and authorized red teams. Partners include CrowdStrike, Palo Alto Networks, Zscaler, Fortinet and SentinelOne. API pricing is 6 dollars per million input tokens and 30 dollars per million output tokens, with wider access planned but not dated.\n\nWhy it matters: AI that can find and exploit flaws this fast changes the race between attackers and defenders, which is why Google is keeping it behind strict vetting.\n\nShould models this powerful stay locked to approved partners? Share your view below and follow for daily AI news.",
+  "sources": [
+    {"name": "Google Blog", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"}
+  ],
+  "hashtags": ["AI", "GoogleDeepMind", "Gemini", "Cybersecurity", "TechNews"]
+}

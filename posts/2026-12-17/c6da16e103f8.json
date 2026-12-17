@@ -1,0 +1,56 @@
+{
+  "id": "c6da16e103f8",
+  "format": "carousel",
+  "story_title": "Physical Intelligence launches new model after raising $1.5 billion in new round",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-17/media/pi1-cover.jpg",
+      "pos": "center 50%",
+      "headline": "Physical Intelligence raises [$1.5 billion] for smarter [robot brains]"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-17/media/pi1-kitchen.jpg",
+      "pos": "center 50%",
+      "text": "Its new model *π1* lets robots unpack groceries, cook and follow long, complex instructions."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-17/media/pi1-solder.jpg",
+      "pos": "center 50%",
+      "text": "Robots now work on their own for nearly *7 minutes*, up from *39 seconds* eight months ago."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-17/media/pi1-tool.jpg",
+      "pos": "center 50%",
+      "text": "The round, led by *Avenir and Lux Capital*, values the startup at *$20.6 billion*."
+    },
+    {
+      "layout": "end"
+    }
+  ],
+  "caption": "Physical Intelligence, the startup building AI brains for real world robots, has raised 1.5 billion dollars and launched π1, its most capable robot model yet.\n\nThe San Francisco company announced both on December 16. Reuters reported that the round was led by existing backers Avenir and Lux Capital at a valuation of 20.6 billion dollars, up from 5.6 billion in November 2025. Physical Intelligence had already raised about 2 billion dollars from investors including Jeff Bezos, Thrive Capital and CapitalG, so total funding now passes 3.5 billion dollars.\n\nπ1 is an 8 billion parameter model the company calls action native: robot actions are learned together with images, video and language during training, instead of being added later. It keeps a plan and a memory, picks its own subgoals and recovers from mistakes. In company tests across more than 300 instructions and over 10,000 trials, its task horizon reached 6 minutes and 53 seconds, against 39 seconds for the π0.7 model from eight months earlier. Demos include unpacking groceries, cooking, making espresso and assembling wire harnesses.\n\nThe model is available to commercial partners through an API beta, with early access by application. Physical Intelligence builds software rather than robots, and it also ran π1 on robots it had never seen in training. All results so far are reported by the company.\n\nWhy it matters: robot brains that work for minutes instead of seconds are what turn lab demos into real household and factory work.\n\nWould you trust a robot to cook your dinner? Tell us below and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
+    },
+    {
+      "name": "Reuters via IUX24",
+      "url": "https://www.iux24.com/news/physical-intelligence-raises-1-5-billion-dollars-and-unveils-pi-1-robotics-model-20261216/"
+    },
+    {
+      "name": "Unite.AI",
+      "url": "https://unite.ai/physical-intelligence-raises-more-than-1-5b-at-20-6b-valuation"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "PhysicalIntelligence",
+    "Robotics",
+    "Startups",
+    "TechNews"
+  ]
+}
