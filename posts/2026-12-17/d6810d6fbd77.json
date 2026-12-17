@@ -3,18 +3,54 @@
   "format": "carousel",
   "story_title": "Photoshop and Lightroom will let you disable generative AI",
   "slides": [
-    {"layout": "cover", "img": "posts/2026-12-17/media/adobe-genai-pref.jpg", "pos": "center center", "headline": "Adobe adds one switch to [turn off generative AI] in Photoshop"},
-    {"layout": "card", "img": "posts/2026-12-17/media/adobe-genai-setting.jpg", "text": "A new setting, *Enable generative AI features*, sits in the Generative AI menu in Settings. Untick it and the tools are *greyed out*."},
-    {"layout": "card", "text": "It switches off *Generative Fill, Generative Remove and Generative Expand*. Non generative tools like *subject selection and Masking* still work."},
-    {"layout": "card", "text": "Live now in *Photoshop 28.1*, *Lightroom Classic 16.1* and *Lightroom 10.1*. Illustrator and InDesign follow in *January*, Premiere and After Effects in *spring*."},
-    {"layout": "card", "text": "Next: *per feature* controls and *admin settings* for companies. Adobe says *a third* of Lightroom users already use generative AI."},
-    {"layout": "end"}
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-17/media/adobe-blog-prefs-cover.jpg",
+      "pos": "36% center",
+      "headline": "Adobe adds one switch to [turn off generative AI] in Photoshop"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-17/media/adobe-blog-lead-169.jpg",
+      "text": "A new checkbox, *Enable generative AI features*, sits in Preferences. Untick it and the generative tools become *unavailable*."
+    },
+    {
+      "layout": "card",
+      "text": "It switches off *Generative Fill and Generative Expand* in Photoshop and *Generative Remove* in Lightroom. *Select Subject and Masking* still work.",
+      "img": "posts/2026-12-17/media/adobe-blog-prefs.jpg"
+    },
+    {
+      "layout": "card",
+      "text": "Live now in *Photoshop 28.1*, *Lightroom Classic 16.1* and *Lightroom 10.1*. Illustrator and InDesign follow in *January*, Premiere and After Effects in *spring*."
+    },
+    {
+      "layout": "card",
+      "text": "Next: *per feature* controls and *admin settings* for companies. Adobe says *a third* of Lightroom users already use generative AI."
+    },
+    {
+      "layout": "end"
+    }
   ],
-  "caption": "Adobe is adding a single setting that turns off every generative AI feature in Photoshop and Lightroom, after requests from professional photographers.\n\nThe new option is called Enable generative AI features and lives in the Generative AI menu inside each app's Settings. When a user unticks it, Generative Fill, Generative Remove and Generative Expand are disabled and shown greyed out. Tools that use AI without generating new pixels, such as subject selection and Masking, keep working.\n\nThe switch is available now in Photoshop 28.1 on desktop and web, Lightroom Classic 16.1, and Lightroom 10.1 on desktop and web. Adobe says Illustrator and InDesign will get it in January, with Premiere and After Effects following in the spring. It arrives through the regular app updates.\n\nAdobe also plans clearer names for features that use generative AI, better signals when a feature is turned off, control over individual features instead of one blanket switch, and admin controls for enterprise teams.\n\nWhy it matters: photographers worry that clients and news outlets cannot trust images that may contain generated pixels, and The New York Times recently advised its freelance photographers not to update Photoshop. At the same time Adobe says a third of Lightroom users rely on generative tools and Generative Fill is one of the five most used Photoshop features, so the company is trying to keep both groups.\n\nWould you turn generative AI off in your editing apps? Tell us in the comments and follow for daily AI news.",
+  "caption": "Adobe is adding a single setting that turns off every generative AI feature in Photoshop and Lightroom, after months of requests from professional photographers and creatives.\n\nThe new checkbox is called Enable generative AI features and lives in the Generative AI section of Preferences. It is on by default. When a user unticks it, features powered by generative models, such as Generative Fill and Generative Expand in Photoshop and Generative Remove in Lightroom, become unavailable. In Photoshop they stay visible but greyed out. Tools that use traditional machine learning instead of generation, such as Select Subject and Masking, keep working.\n\nThe switch requires Photoshop 28.1, Lightroom Classic 16.1 or Lightroom 10.1. Adobe says Illustrator and InDesign will get it in January, with Premiere and After Effects following in the spring. It does not strip existing Content Credentials from files and does not affect third party plugins.\n\nAdobe also plans clearer names for features that use generative AI, a consistent look when they are turned off, control over individual features instead of one blanket switch, and admin controls for enterprise teams.\n\nWhy it matters: photographers worry that clients and news outlets will not trust images that may contain generated pixels, and The New York Times recently advised its freelance photographers not to update Photoshop. At the same time Adobe says a third of Lightroom users rely on generative tools and Generative Fill is one of the five most used Photoshop features, so the company is trying to serve both groups.\n\nWould you turn generative AI off in your editing apps? Tell us in the comments and follow for daily AI news.",
   "sources": [
-    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"},
-    {"name": "The Verge", "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"},
-    {"name": "Screenshots: Adobe, via TechCrunch", "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"}
+    {
+      "name": "Adobe",
+      "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    },
+    {
+      "name": "PetaPixel",
+      "url": "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/"
+    }
   ],
-  "hashtags": ["AI", "Adobe", "Photoshop", "Lightroom", "GenerativeAI"]
+  "hashtags": [
+    "AI",
+    "Adobe",
+    "Photoshop",
+    "Lightroom",
+    "GenerativeAI"
+  ]
 }
