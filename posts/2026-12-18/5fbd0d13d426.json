@@ -1,0 +1,23 @@
+{
+  "id": "5fbd0d13d426",
+  "format": "reel",
+  "story_title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "slides": [
+    {
+      "layout": "reel",
+      "text": "The *Google Finance app* is now on *iPhone*, with an AI that answers your money questions.",
+      "clip": {
+        "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Finance_iOSApp_1920x1080_HMJi0zz.mp4",
+        "start": 0,
+        "seconds": 23
+      }
+    }
+  ],
+  "caption": "Google has launched its dedicated Google Finance app on iPhone, worldwide, six months after the app first arrived on Android.\n\nGoogle announced the iOS release on December 17 in a post by Barine Tee, a principal engineer on Google Search. The app is a free download on the App Store and needs iOS 26 or later.\n\nThe Markets tab brings real time prices, breaking news, custom watchlists and interactive charts. A feature called key moments uses AI to flag market events and unusual price or volume moves, so you can see why a stock jumped or fell.\n\nPortfolios sync between the app and the web. They show your holdings in one place, along with asset allocation, sector breakdowns, concentration risk and daily moves.\n\nThe Research section lets you ask any financial question, compare stocks or get context on your own portfolio, and the AI answers with links to the web sources it used. You can also follow live and replayed earnings calls with transcripts, key highlights and AI insights on the results.\n\nGoogle's support page notes that the AI can make mistakes and advises checking the data and talking to a licensed financial advisor before acting on it. Even so, this puts an AI research assistant for investors in the pocket of every iPhone owner for free, and goes well beyond what Apple's own Stocks app offers.\n\nWould you trust an AI to explain your portfolio? Tell us below and follow for daily AI news.",
+  "sources": [
+    {"name": "Google", "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"},
+    {"name": "Android Authority", "url": "https://www.androidauthority.com/google-finance-ios-app-3747869/"},
+    {"name": "iClarified", "url": "https://www.iclarified.com/104583/google-finance-launches-worldwide-on-iphone"}
+  ],
+  "hashtags": ["AI", "Google", "GoogleFinance", "iPhone", "FinTech"]
+}
