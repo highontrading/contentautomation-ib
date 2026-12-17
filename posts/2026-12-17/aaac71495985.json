@@ -1,0 +1,42 @@
+{
+  "id": "aaac71495985",
+  "format": "reel",
+  "story_title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+  "slides": [
+    {
+      "layout": "reel",
+      "text": "Meta's new *Muse Video 2* can *edit a whole video* from one plain sentence.",
+      "clip": {
+        "src": "https://0qmoa2fpnrum45fg.public.blob.vercel-storage.com/muse-video-image-2/videos/showcase-s-odyssey-v1.mp4",
+        "start": 0,
+        "seconds": 20
+      }
+    }
+  ],
+  "caption": "Meta has released Muse Video 2 and Muse Image 2, its most capable media generation models so far, and they are now rolling out inside the Muse app.\n\nBoth models come from Meta Superintelligence Labs. Mark Zuckerberg announced the update on December 16, calling it a big step for longer, multi turn generation and editing. Meta pitches Muse as a creative studio for small businesses making ads and for creators making everyday content.\n\nMuse Video 2 makes clips with sound from text, reference images, video and audio. Each clip runs 4 to 30 seconds at 720p, in six aspect ratios from wide 21:9 to vertical 9:16. It keeps characters, products and style consistent across shots, can continue a clip from its last frame to build a longer story, and can edit an existing video by changing its look, camera, motion or sound with a plain language request. In Meta's demo clip above, the top half shows a scene and the bottom half shows the same scene after an edit.\n\nMuse Image 2 improves realism, factual accuracy for things like infographics, and character consistency, with edits that change only what you ask for.\n\nDevelopers can use both through the Meta Model API, where Muse Video 2 costs $0.08 per second and Muse Image 2 costs $0.01 per image, and through Muse Code plans from $5 to $200 a month. Partners include fal, Higgsfield and Runway, with Adobe Firefly coming soon.\n\nThis puts Meta directly against Google, OpenAI and Runway in AI video, with the edge of shipping it straight into apps used by billions.\n\nWould you use AI to edit your own videos? Tell us below and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "Meta AI Developers",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2"
+    },
+    {
+      "name": "Meta Muse Video 2 model page",
+      "url": "https://dev.meta.ai/models/muse-video"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    },
+    {
+      "name": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "Meta",
+    "MuseVideo2",
+    "AIVideo",
+    "GenerativeAI"
+  ]
+}
