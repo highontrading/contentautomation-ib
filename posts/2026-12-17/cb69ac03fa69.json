@@ -1,0 +1,36 @@
+{
+ "id": "cb69ac03fa69",
+ "format": "single",
+ "story_title": "Indian Army gets first homegrown military AI model, built to work offline",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-17/media/pratham-launch.jpg",
+   "pos": "74% center",
+   "headline": "Indian Army gets its first homegrown [AI model] that runs [offline]",
+   "swipe": false
+  }
+ ],
+ "caption": "The Indian Army now has its own large language model built in India and designed to work with no internet connection.\n\nThe model is called PRATHAM and it was developed by Neuralix AI, a Bengaluru based startup. President Droupadi Murmu inaugurated it at the Army chief's At Home reception in New Delhi marking Vijay Diwas.\n\nHere is how it works. PRATHAM is a 10 billion parameter Mixture of Experts model that Neuralix says was trained from scratch by its team in India. It was developed, trained and deployed entirely in an air gapped environment, so the data, the computing power and the model itself stay on Army infrastructure and never touch an outside cloud. It knows Army doctrine and procedures, and helps officers summarise intelligence and plan operations.\n\nPRATHAM runs inside EKAM, the Army's sovereign AI platform launched by Defence Minister Rajnath Singh in November 2025, which has more than 3,000 users. The Rs 50 crore project was funded equally by the Ministry of Defence and Neuralix under the iDEX ADITI 2.0 scheme. Neuralix claims it matches or beats models three to ten times its size on Army tasks, but it has not yet published the test results.\n\nWhy it matters: militaries cannot send secret data to commercial chatbots. A sovereign model that runs offline keeps sensitive information inside the country and reduces reliance on foreign technology.\n\nShould every country build its own military AI? Share your view in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "ThePrint",
+   "url": "https://theprint.in/defence/pratham-indian-army-gets-its-own-ai-model-trained-on-military-data-designed-to-work-without-internet/3128432/"
+  },
+  {
+   "name": "Business Today",
+   "url": "https://www.businesstoday.in/technology/news/story/india-builds-its-first-homegrown-military-ai-model-for-army-keeps-foreign-technology-out-573980-2026-12-17"
+  },
+  {
+   "name": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/tech/explained-what-is-pratham-llm-indias-first-sovereign-military-ai-model-built-to-analyse-intelligence-support-army-commanders"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "IndianArmy",
+  "SovereignAI",
+  "MakeInIndia",
+  "DefenceTech"
+ ]
+}
