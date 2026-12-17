@@ -1,0 +1,42 @@
+{
+  "id": "5ade34164691",
+  "format": "carousel",
+  "story_title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-17/media/meta-dc-exterior.jpg",
+      "pos": "70% center",
+      "headline": "Meta may miss its own [2.1 gigawatt] AI data center target"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-17/media/meta-dc-construction.jpg",
+      "text": "Meta's goal: *2.1 gigawatts* of new computing capacity by the end of 2026. A mid October review showed an *847 megawatt* gap, about *40%*."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-17/media/meta-dc-kuna.jpg",
+      "text": "*659 megawatts* were held up by *last minute equipment changes*, *late purchase orders* and supplier delays."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-17/media/meta-dc-temple-fiber.jpg",
+      "text": "Meta opened a *war room*, holds *daily project meetings* and brings parts of sites online *before they are finished*."
+    },
+    {
+      "layout": "card",
+      "text": "Infrastructure VP *Dave Brown* says Meta hit the *vast majority* of its goal and is not *massively short* on capacity. One source puts the gap near *300 megawatts* now."
+    },
+    {
+      "layout": "end"
+    }
+  ],
+  "caption": "Meta is on track to miss its own target for new AI data center capacity this year, according to internal documents seen by WIRED.\n\nIn September, Meta set a goal of bringing 2.1 gigawatts of new computing capacity online by the end of 2026. A weekly review in mid October showed the company at risk of falling short by 847 megawatts, roughly 40 percent of the target. One source says the expected gap has since narrowed to about 300 megawatts.\n\nThe internal presentation covered about 30 data centers Meta is building or upgrading, including sites in Alabama, Ohio, Texas and Wyoming. It said 659 megawatts were held up by a blocker, mostly last minute design and equipment specification changes, late purchase orders and supplier delays. Meta responded by setting up a war room, holding daily meetings on individual projects and bringing parts of facilities online before they are complete.\n\nDave Brown, Meta's vice president of infrastructure, who joined in July after 19 years at Amazon Web Services, told WIRED that Meta reached the vast majority of a very aggressive goal, met its internal computing needs for the year and is not massively short on any capacity. The report also describes leadership changes that have unsettled some infrastructure staff.\n\nWhy it matters: Meta has started selling access to its flagship AI model as a cloud service and has talked about renting server capacity to other companies, so every missing megawatt limits what it can train and sell. Its giant Prometheus site in Ohio and Hyperion site in Louisiana remain top priorities.\n\nCan anyone build AI data centers fast enough? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "WIRED", "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"},
+    {"name": "Archyde", "url": "https://www.archyde.com/meta-risks-missing-internal-data-center-capacity-target-for-2026/"},
+    {"name": "Meta Data Centers (photos)", "url": "https://datacenters.atmeta.com/"}
+  ],
+  "hashtags": ["AI", "Meta", "DataCenters", "AIInfrastructure"]
+}
