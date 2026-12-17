@@ -1,0 +1,23 @@
+{
+ "id": "467d139f4cfa",
+ "format": "single",
+ "story_title": "Replit acquires Cline, the open source AI coding agent, in its largest acquisition",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-17/media/replit-cline-team.jpg",
+   "pos": "center 35%",
+   "headline": "Replit buys open source coding agent [Cline] in its [biggest deal]",
+   "swipe": false
+  }
+ ],
+ "caption": "Replit has acquired Cline, the open source AI coding agent, in what it calls its largest acquisition to date.\n\nReplit announced the deal on December 16 in San Francisco. It is the company's fourth acquisition, and the entire Cline team joins Replit immediately. Cline was founded in 2024 by Saoud Rizwan and was backed by Emergence Capital and Pace Capital.\n\nNeither company disclosed a price. The Information reports the deal was paid in Replit stock and came in not far from Cline's most recent valuation of about 110 million dollars, citing one person familiar with it.\n\nCline is an agent harness that lets developers pick their own model, proprietary or open weight, and run it from the command line, VS Code, JetBrains or a desktop app, including on company servers. It has more than 15 million downloads and over 100,000 daily active users, with teams at Samsung, SAP and Oracle among them. In an internal Terminal Bench 2.1 test, harness changes alone lifted an open weight model from 77.5 percent to 88.8 percent.\n\nReplit says Cline stays open source under the Apache 2.0 license. President Michele Catasta said: \"With Cline, we can help more enterprises deploy AI agents securely across their businesses.\"\n\nWhy it matters: Replit, with over 60 million users, now pairs its cloud platform with an on premises agent that enterprises can point at any model.\n\nWould you trust an open source agent with your company's code? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Replit", "url": "https://replit.com/news/replit-acquires-cline"},
+  {"name": "The Information", "url": "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee"},
+  {"name": "The Defiant", "url": "https://thedefiant.io/frontier/ai/replit-buys-cline-the-open-source-ai-coding-agent"},
+  {"name": "AI Weekly", "url": "https://aiweekly.co/alerts/replit-acquires-open-source-coding-rival-cline-in-stock-deal-near-110m-valuation"},
+  {"name": "Cover photo: Replit", "url": "https://replit.com/news/replit-acquires-cline"}
+ ],
+ "hashtags": ["AI", "Replit", "Cline", "AICoding", "OpenSource"]
+}
