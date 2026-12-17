@@ -1,0 +1,52 @@
+{
+  "id": "1b7f2b467b5d",
+  "format": "carousel",
+  "story_title": "Claude will now let you trigger tasks and write emails by voice",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-18/media/claude-live-translation.jpg",
+      "pos": "center 30%",
+      "headline": "Claude now [works], writes and [translates] when you talk"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-18/media/claude-voice-tasks.jpg",
+      "text": "Voice mode can now take a *task*, like making *slides* or updating a *spreadsheet*, while you keep talking."
+    },
+    {
+      "layout": "card",
+      "text": "New *quick write* lets you hold a shortcut and dictate into *almost any app* on Mac, Windows or Linux."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-18/media/claude-live-translation.jpg",
+      "text": "*Live translation* lets two people share one phone while Claude *translates out loud* for both."
+    },
+    {
+      "layout": "card",
+      "text": "Dictation now works in *60 languages*, up from 23, and voice mode in *50*, up from 15."
+    },
+    {
+      "layout": "end"
+    }
+  ],
+  "caption": "Anthropic has turned Claude into a voice first work assistant, letting you hand it real tasks, write in other apps and translate conversations just by speaking.\n\nThe biggest change is in voice mode. It used to be mostly for conversation, but you can now give Claude a task, such as making a presentation, writing a document or updating a spreadsheet, and keep talking while it works. Anthropic's example: ask it to find your notes from the last few customer calls and make you some slides. This is available on Pro, Max, Ultra and Team plans.\n\nQuick write, launching in beta in the Claude desktop app for Mac, Windows and Linux, lets you click into an email or chat, hold a keyboard shortcut and talk. The text appears right there, cleaned up, so a line like let's meet at 3, actually make it 4 becomes let's meet at 4. A second shortcut asks Claude to draft or rewrite text for you. It is on Free, Pro, Max and Ultra, not yet on Team or Enterprise, and does not work in terminals or password fields.\n\nLive translation, in beta on iPhone and Android for Pro, Max and Ultra, lets two people share one phone while Claude translates out loud. Dictation now covers 60 languages, up from 23, and voice mode 50, up from 15.\n\nAnthropic says quick write only listens while the shortcut is held, takes no screenshots, and does not store audio.\n\nWhy it matters: talking is faster than typing, and this puts Claude in direct competition with dictation apps and rival voice assistants.\n\nWould you rather talk to your AI or type? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "Claude by Anthropic",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "Claude",
+    "Anthropic",
+    "VoiceAI",
+    "Productivity"
+  ]
+}
