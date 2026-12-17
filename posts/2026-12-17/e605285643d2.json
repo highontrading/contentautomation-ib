@@ -1,0 +1,50 @@
+{
+  "id": "e605285643d2",
+  "format": "carousel",
+  "story_title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-17/media/anthropic-mercor-cover.jpg",
+      "pos": "center center",
+      "headline": "Anthropic pauses work with [Mercor] after a major [cyberattack]"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-17/media/reuters-ai-cybersecurity.jpg",
+      "text": "Mercor, valued at *$20 billion*, pays *human experts* to write training data for AI labs. A cyberattack hit it in *late November*."
+    },
+    {
+      "layout": "card",
+      "text": "*Google* also paused its work with Mercor and *OpenAI* may have been affected. *Meta* stopped after an *earlier breach* and has not returned."
+    },
+    {
+      "layout": "card",
+      "text": "Anthropic says there is *no evidence* its models or customer data were touched. This is Mercor's *second major attack* of 2026."
+    },
+    {
+      "layout": "end"
+    }
+  ],
+  "caption": "Anthropic has suspended its work with Mercor, the AI training data startup valued at 20 billion dollars, after a major cyberattack, according to a Forbes report cited by Reuters.\n\nMercor, founded in 2023, builds training datasets for AI models using paid human experts in fields such as computer science, health care and law. Its customers include several of the biggest AI labs, which makes it one of the most sensitive suppliers in the industry.\n\nAccording to the reports, the attack hit in late November. The first signs appeared on November 30, when Mercor contractors began posting that they could not log in to its platforms. Google, one of Mercor's largest clients, also paused its work with the startup, and OpenAI may have been affected. Meta suspended its work after an earlier breach and has not resumed it.\n\nAn Anthropic spokesperson said there is no evidence that its models or customer data were accessed or affected, but declined to comment on Mercor's current status. Mercor has not said how the attack happened or whether any data was taken.\n\nIf confirmed, this would be Mercor's second major cyberattack of 2026, after a March incident tied to tainted versions of LiteLLM, a widely used open source tool that was modified to steal login credentials.\n\nWhy it matters: AI labs depend on outside vendors for the expert written data that shapes their models, so a breach at one supplier can put the work of several competitors at risk at the same time.\n\nShould AI labs bring their training data work in house? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "Reuters",
+      "url": "https://wtvbam.com/2026/12/16/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-reports/"
+    },
+    {
+      "name": "Stock Analysis",
+      "url": "https://stockanalysis.com/news/anthropic-pauses-mercor-work-after-hack/"
+    },
+    {
+      "name": "Inshorts",
+      "url": "https://inshorts.com/en/news/anthropic-pauses-work-with-ai-startup-mercor-following-cyberattack-1797491370095"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "Anthropic",
+    "Mercor",
+    "Cybersecurity"
+  ]
+}
