@@ -1,0 +1,22 @@
+{
+ "id": "1bcd92cb5368",
+ "format": "single",
+ "story_title": "Meta bringing AI token budgets in January to rein in costs, the Information reports",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-17/media/meta-hq-sign.jpg",
+   "pos": "center center",
+   "headline": "Meta puts its staff on [monthly AI token budgets]",
+   "swipe": false
+  }
+ ],
+ "caption": "Meta will start giving its employees monthly AI token budgets in January, putting a hard limit on how much AI each person can use at work.\n\nThe plan was first reported by The Information, which reviewed an internal memo sent on December 16 by Chief Technology Officer Andrew Bosworth and Vice President of Engineering Pedro Canahuati. Reuters and other outlets followed the report. Meta has not publicly commented.\n\nHere is how it works. Full time staff are sorted into five job tracks: engineering, product and design, hardware, data and research, and general business. Everyone in the same track gets the same monthly allowance, no matter which team they sit on. When a personal budget runs out, staff can draw on larger pools held by divisions such as Instagram and Reality Labs. Unused tokens roll over to the next month, capped at half of the previous allowance, and the limits will be reviewed every month. Contractors and automated AI agents are covered too.\n\nAn internal dashboard called AI Insights will show each person their own budget and what is left in the team pool. The exact allowances have not been set yet, and the memo says token use will not count in performance reviews.\n\nWhy it matters: Meta spent this year pushing staff to use AI every day, and some employees even raced each other on an internal token leaderboard. Now the bill has caught up. Tesla and Salesforce have already capped employee AI spending, and Meta joining them shows that even the richest AI companies are starting to ration compute.\n\nShould companies cap how much AI their people can use? Share your view in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "The Information (original report)"},
+  {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/ai/articles/meta-reportedly-plans-set-monthly-000300407.html"},
+  {"name": "Digit", "url": "https://www.digit.in/news/general/meta-wants-to-limit-ai-usage-for-employees-will-put-usage-cap-from-next-month-here-is-why.html"},
+  {"name": "Cover photo: Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg"}
+ ],
+ "hashtags": ["AI", "Meta", "AITokens", "FutureOfWork"]
+}
