@@ -1,0 +1,21 @@
+{
+  "id": "156ac83d6530",
+  "format": "single",
+  "story_title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-18/media/helium-og.png",
+      "pos": "center center",
+      "headline": "[Gemini Helium] is Google's new and [faster AI model]",
+      "swipe": false
+    }
+  ],
+  "caption": "Google has released Gemini Helium, a new fast model that replaces Gemini Hydrogen just over a month after Hydrogen launched.\n\nThe model was announced on December 18 by Koray Kavukcuoglu, Chief AI Architect at Google and SVP of Google DeepMind. Google is also dropping the generation number from its model names, so Helium is simply Gemini Helium rather than Gemini 4 Helium.\n\nHelium is built for high volume work, parallel subagents and everyday tasks. Google says it matches Hydrogen's best intelligence score at its default thinking level while using over 40 percent fewer output tokens. Coding turns finish up to 2 times faster, estimated live coding costs drop 20 to 30 percent, and long context reasoning on GraphWalks jumps from 58.5 to 86.8 percent. On the Artificial Analysis Intelligence Index it scores 55, up from 50, and an average agent task costs about 1.25 dollars versus 2.42 for Hydrogen.\n\nIt keeps a 1 million token context window and the same price: 1.50 dollars per million input tokens and 7.50 dollars per million output tokens. A new minimal thinking level is available for latency sensitive work.\n\nHelium is rolling out now in the Gemini app, where it is the default model for the new Gemini agent, and in the Gemini API, Google AI Studio and Google Antigravity. AI Mode in Search and Workspace apps follow for AI Pro and Ultra subscribers.\n\nWhy it matters: Google is now shipping a new model every few weeks, and the race is shifting toward speed and cost per task.\n\nWould you switch your apps to Helium? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"},
+    {"name": "9to5Google", "url": "https://9to5google.com/2026/12/18/gemini-helium/"},
+    {"name": "Ars Technica", "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"}
+  ],
+  "hashtags": ["AI", "Google", "Gemini", "GeminiHelium"]
+}
