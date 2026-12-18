@@ -1,0 +1,21 @@
+{
+  "id": "23d907fbd061",
+  "format": "reel",
+  "story_title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+  "slides": [
+    {
+      "layout": "reel",
+      "text": "Meta's new open model *Muse Glimmer 1.5* writes whole apps and games *on your own computer*.",
+      "clip": {"src": "https://scontent.xx.fbcdn.net/mci_ab/uap/rsm/?ab_b=m&ab_page=rsm&ab_entry=muse-glimmer-1-5%2Fbrick-breaker-2d%2Fv3%2Fvideo.mp4", "start": 0, "seconds": 33},
+      "audio": false
+    }
+  ],
+  "caption": "Meta has released Muse Glimmer 1.5, a free open model that does serious coding and agent work while running entirely on your own Mac or PC.\n\nThe model comes from Meta Superintelligence Labs and was published on December 18. It keeps the same 30 billion parameter design as Muse Glimmer 1.0, which launched in August, but Meta retrained it and the jump in skill is large. It reads text, images and video, writes text, and lets you choose how hard it thinks, from low up to xhigh.\n\nThe headline number is coding. On the DeepSWE 1.1 benchmark it scores 74.1, up from 4.4 for Glimmer 1.0 and ahead of 63.0 for Qwen4 35B A3B. Artificial Analysis rates it 31 on its Intelligence Index 5.1, the highest of any open weights model under 50 billion parameters. Meta also cut the hallucination rate sharply, from 84 percent to 34 percent on Artificial Analysis tests.\n\nIt is built for ordinary hardware. Compressed INT4 and NVFP4 versions need about 22 GB, so a single RTX 4090 or RTX 5090 or a 32 GB Apple Silicon Mac can run it, with a context of up to one million tokens. Meta reports up to 271.8 tokens per second on an RTX 5090 and 55.6 on an M5 Max.\n\nThe weights are free under the Apache 2.0 license on Hugging Face and dev.meta.ai, along with muse inference, a new open source engine that starts a local server for your apps in three commands. It also works with llama.cpp, vLLM and SGLang.\n\nWhy it matters: a capable coding agent that works offline means your code and data never leave your machine. Most benchmark figures come from Meta and Artificial Analysis, so independent tests will tell the full story.\n\nWould you run a coding AI on your own laptop? Tell us below and follow for daily AI news.",
+  "sources": [
+    {"name": "Meta Superintelligence Labs", "url": "https://research.meta.ai/blog/muse-glimmer-1-5"},
+    {"name": "Hugging Face model card", "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"},
+    {"name": "TestingCatalog", "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/"},
+    {"name": "Artificial Analysis", "url": "https://x.com/ArtificialAnlys/status/2134039172801605859"}
+  ],
+  "hashtags": ["AI", "Meta", "MuseGlimmer", "OpenSource", "AICoding"]
+}
