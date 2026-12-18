@@ -1,0 +1,53 @@
+{
+  "id": "31b0d23d9382",
+  "format": "carousel",
+  "story_title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-18/media/gptlive-cover.jpg",
+      "pos": "center 30%",
+      "headline": "ChatGPT Voice now [sees] what [you see]"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-18/media/gptlive-screenshare.jpg",
+      "pos": "center",
+      "text": "ChatGPT Voice can now *watch your camera or your screen* while it listens and talks, all at the same time."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-18/media/gptlive-duplex.jpg",
+      "pos": "center",
+      "text": "GPT-Live-1.2 keeps talking with you and hands hard questions to *GPT-6.3* to *search and reason* in the background."
+    },
+    {
+      "layout": "card",
+      "text": "It is the new default voice for *Plus, Pro, Business and Enterprise*. Free and Go users get the lighter *GPT-Live-1.2 Quip*."
+    },
+    {
+      "layout": "card",
+      "text": "OpenAI also added *15 new voices*, for *41 voices across 11 languages*, and opened live video to developers in the *API*."
+    },
+    {
+      "layout": "end"
+    }
+  ],
+  "caption": "ChatGPT Voice can now see what you see. OpenAI has released GPT-Live-1.2, a voice model that watches your camera or your shared screen while it listens and talks back in real time.\n\nOpenAI announced the model on December 18 and calls it its smartest and most natural sounding voice model yet. The key change is what OpenAI calls full-duplex video: the model takes in your speech and video frames continuously, so it can speak, listen and look at once instead of waiting for its turn. It decides on its own when to answer and when to pass a harder question to GPT-6.3, which searches and reasons in the background while the conversation keeps going.\n\nOpenAI says GPT-Live-1.2 tied or beat every model it tested on 4 of 5 video benchmarks and beat every model on 4 of 5 voice benchmarks. OpenAI is open about the limits: it can miss quick movements, misread small print, or think you finished a step you skipped.\n\nGPT-Live-1.2 is now the default voice for ChatGPT Plus, Pro, Business and Enterprise, with live camera video and screen sharing on iOS and Android. Free and Go users get a lighter model, GPT-Live-1.2 Quip. OpenAI added 15 new voices, for 41 across 11 languages, and the model is in the API with live video for developers. It also powers voice in Codex and calls with your Dot.\n\nWhy it matters: an assistant that can look at a broken router or a page of text while you talk to it is far closer to a real helper than one that only hears you.\n\nWhat would you point your camera at first? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "OpenAI",
+    "ChatGPT",
+    "GPTLive"
+  ]
+}
