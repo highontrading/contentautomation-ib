@@ -1,0 +1,20 @@
+{
+  "id": "a6fa8ea7e3a9",
+  "format": "carousel",
+  "story_title": "Access your dot on Apple Watch",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-18/media/dots-watch-face.jpg", "pos": "center 40%", "headline": "ChatGPT's [Dots] are now live on your [Apple Watch]"},
+    {"layout": "card", "img": "posts/2026-12-18/media/dots-watch-trio.jpg", "pos": "center", "text": "OpenAI has released the *first ChatGPT app for Apple Watch*, built around your *Dot*, its personal AI agent."},
+    {"layout": "card", "img": "posts/2026-12-18/media/dots-wrist.jpg", "pos": "center", "text": "Read your Dot's messages, *type or dictate a reply*, or start a *voice call* right from your wrist."},
+    {"layout": "card", "text": "On iPhone, ChatGPT and Dots can now use *Reminders, Home, Contacts and Alarms*. On Mac, your Dot can sit in the *menu bar*."},
+    {"layout": "card", "text": "It needs *watchOS 26* or later and is open to *Plus, Pro and Business* users aged 18 and over, worldwide."},
+    {"layout": "end"}
+  ],
+  "caption": "ChatGPT has arrived on the Apple Watch, and it is built around Dots, the personal AI agents OpenAI launched earlier this year.\n\nOpenAI added the Apple Watch app on December 17, its first ChatGPT app for the wrist. Instead of a full chat window, the watch is a direct line to your Dot: you can see the messages it sends you, type or dictate a reply, or start a voice call with it inside the app. You can also add shortcuts to your watch face, so your Dot is one tap away. In OpenAI's own demo, a Dot named Croissant reports a door code it found in Slack.\n\nThe update reaches other Apple devices too. On iPhone, both ChatGPT and your Dot can now add items to Reminders, switch lights in the Home app, update a contact and set alarms. On Mac, you can pin your Dot to the menu bar from its profile in the ChatGPT app.\n\nTo use the watch app you need an active Dot, watchOS 26 or later and the latest ChatGPT app on the paired iPhone. It is available worldwide to Plus, Pro and Business users aged 18 and over, but not to Enterprise, Edu or Healthcare workspaces, or any workspace that requires single sign on. Free users do not get Dots.\n\nWhy it matters: OpenAI first showed Dots at DevDay in September as proactive agents that handle routine tasks. Putting them on the wrist, beside Siri, turns ChatGPT into an assistant you talk to all day rather than an app you open.\n\nWould you talk to an AI agent on your watch? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "OpenAI ChatGPT release notes", "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"},
+    {"name": "9to5Mac", "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/"},
+    {"name": "Engadget", "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/"}
+  ],
+  "hashtags": ["AI", "OpenAI", "ChatGPT", "AppleWatch", "AIAgents"]
+}
