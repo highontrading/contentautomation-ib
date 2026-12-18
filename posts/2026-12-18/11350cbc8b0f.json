@@ -1,0 +1,21 @@
+{
+  "id": "11350cbc8b0f",
+  "format": "carousel",
+  "story_title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China's",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-18/media/mistral5-cover.jpg", "pos": "12% 50%", "headline": "Mistral's new [open AI models] take aim at [China]"},
+    {"layout": "card", "img": "posts/2026-12-18/media/mistral5-0.jpg", "text": "*Mistral 5 Nano* and *Mistral 5 Flash* are open weight models, pretrained together with *NVIDIA*."},
+    {"layout": "card", "img": "posts/2026-12-18/media/mistral5-1.jpg", "text": "Flash solved *77.2%* of 200 real Mistral coding tasks. Its last flagship, Large 4, managed *60.5%*."},
+    {"layout": "card", "img": "posts/2026-12-18/media/mistral5-2.jpg", "text": "On a knowledge work test, Flash scores *58.8%*, close to Gemini 4 Neon at *59.6%*."},
+    {"layout": "card", "img": "posts/2026-12-18/media/mistral5-3.jpg", "text": "Flash costs *$0.21* per million input tokens, and Nano runs on *a single H100* GPU."},
+    {"layout": "end"}
+  ],
+  "caption": "Mistral has released Mistral 5, two new open weight AI models built to beat China's open models on cost and quality.\n\nThe French lab announced Mistral 5 Nano and Mistral 5 Flash on 17 December as previews. Both were pretrained jointly with NVIDIA through the Nemotron Coalition, with Mistral handling the post training. Mistral calls the family the NemoChonks.\n\nBoth are mixture of experts models with a one million token context window and text plus image input. Flash has 422 billion parameters, with 24 billion active for each request, and runs on eight H100s, four H200s or two B200s. Nano has 95 billion parameters with 6.7 billion active and fits on a single H100. On 200 real coding tasks from its own codebase, Flash passed 77.2 percent, against 60.5 percent for Mistral Large 4. On the Artificial Analysis Intelligence Index, Flash scores 40.4, just behind DeepSeek V4.1 Flash at 40.6.\n\nThe weights are on Hugging Face under a modified MIT licence that is free for most users, with limits for big hosters and large companies. On Mistral's API, Flash costs 0.21 dollars per million input tokens and 0.60 dollars per million output tokens, and Nano costs half that. Both are also in Mistral Vibe for paid users.\n\nThis matters because Chinese labs like DeepSeek and Moonshot have led open models for most of the year. Mistral is betting that smaller, cheaper models from Europe can win companies that want to run AI on their own servers.\n\nWould you switch to an open model at this price? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Mistral AI", "url": "https://mistral.ai/news/mistral-5"},
+    {"name": "Hugging Face, Mistral 5 Flash model card", "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"},
+    {"name": "The Next Web", "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"}
+  ],
+  "hashtags": ["AI", "MistralAI", "OpenSource", "NVIDIA", "LLM"]
+}
