@@ -1,0 +1,35 @@
+{
+  "id": "6ce10190ca0c",
+  "format": "single",
+  "story_title": "Introducing Perplexity for Engineering",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-19/media/pplx-eng-hero.jpg",
+      "pos": "center top",
+      "headline": "Perplexity's new coding agent [swaps AI models] [mid task]",
+      "swipe": false
+    }
+  ],
+  "caption": "Perplexity has launched Perplexity for Engineering, a coding agent that can switch between AI models from different companies in the middle of a task.\n\nAnnounced on December 17, the agent runs in the Perplexity Mac app and the Perplexity CLI. Every task lives in one shared harness called Code Mode that holds the files, tools, instructions and history, so an engineer can move from one frontier model to another without losing context, or pair two models so one writes the code and the other reviews it.\n\nConnected Devices links a laptop, a workstation or a remote Linux or GPU server, and can import existing SSH settings. Persistent agents called Teammates keep working after the laptop closes, report progress through Perplexity or Slack, and ask for approval before any consequential action. Work can be followed from the web, Slack, iOS and Android.\n\nOn the independent Coding Agent Index v2.1 from Artificial Analysis, the Perplexity CLI scored 60.2, just ahead of GitHub Copilot Fusion at 60.1, using Gemini 4 Carbon to write code and Claude Opus 5.5 to review it. Perplexity also says its own tests show costs 28 percent below Claude Code and 21 percent below Codex.\n\nIt is available now for Pro and Max subscribers on macOS and Linux. Windows, browser and enterprise versions are coming soon, and Claude Code or Codex users can bring over their chats, skills and MCP servers.\n\nWhy it matters: developers no longer have to commit to one AI lab to get the best coding results.\n\nWould you switch your coding agent for this? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+    },
+    {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/perplexity-for-engineering-coding-agent-claude-code-codex"
+    },
+    {
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "Perplexity",
+    "CodingAgent",
+    "AIForDevelopers"
+  ]
+}
