@@ -1,0 +1,21 @@
+{
+  "id": "a9cb90948363",
+  "format": "carousel",
+  "story_title": "Programmers Not Replaced by AI Yet: Anthropic's New Report Exposes Hidden Job Market Undercurrent",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-18/media/econ-index-cover.jpg", "pos": "center 60%", "headline": "AI is boosting [productivity] but not costing [jobs] yet"},
+    {"layout": "card", "img": "posts/2026-12-18/media/econ-index-0.jpg", "text": "Industries most exposed to AI are pulling ahead, adding an estimated *0.3 to 1 point* of US productivity growth a year since 2025."},
+    {"layout": "card", "img": "posts/2026-12-18/media/econ-index-1.jpg", "text": "Yet AI has *not visibly affected* unemployment or wages. US unemployment sits at *4.0%*."},
+    {"layout": "card", "img": "posts/2026-12-18/media/econ-index-2.jpg", "text": "In the most exposed jobs, the share saying AI lifts their productivity *a lot* rose from *73% to 84%*."},
+    {"layout": "card", "img": "posts/2026-12-18/media/econ-index-3.jpg", "text": "The share of their tasks people say AI could do alone jumped from *36% to 44%* in six months."},
+    {"layout": "card", "text": "One early warning: computing enrollment at four year colleges is down *just under 20%* from its 2024 peak."},
+    {"layout": "end"}
+  ],
+  "caption": "Anthropic's latest economic report finds that AI is already making the most exposed industries more productive, but it has not yet pushed up unemployment or held down wages.\n\nThe report, called Undercurrents, is the December 2026 edition of the Anthropic Economic Index, published on December 15 by the company's economics team. It groups industries and jobs by how often Claude is used for their tasks, then compares them using US government data on output, hours, jobs, pay and unemployment, plus a survey of Claude users that linked about 17,650 people to their actual usage.\n\nThe headline number: across 63 industries, the more AI exposed ones are growing labor productivity faster, and Anthropic gives a cautious estimate that AI has added 0.3 to 1 percentage point a year to US productivity growth since 2025. At the same time, unemployment is 4.0 percent and the gap between exposed and other workers has held steady.\n\nWorkers feel the change. Among people in the most exposed jobs, the share who say AI raises their productivity a lot or enormously rose from 73 percent in April to 84 percent in October. The share of their tasks people believe AI could do entirely on its own rose from 36 to 44 percent. Slower hiring was reported by 34 percent of exposed workers, against 25 percent of others.\n\nWhy it matters: the undercurrent is in the pipeline. Computing enrollment at four year colleges is down just under 20 percent from its 2024 peak, and Anthropic says its method cannot yet measure the effect on first time workers.\n\nDo you think AI will change hiring before it changes jobs? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Anthropic", "url": "https://www.anthropic.com/research/economic-index-december-2026-report"},
+    {"name": "GIGAZINE", "url": "https://gigazine.net/gsc_news/en/20261216-anthropic-economic-index-december-2026"},
+    {"name": "36Kr", "url": "https://eu.36kr.com/en/p/4117068910086400"}
+  ],
+  "hashtags": ["AI", "Anthropic", "Claude", "FutureOfWork", "Jobs"]
+}
