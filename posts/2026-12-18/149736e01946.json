@@ -1,0 +1,51 @@
+{
+  "id": "149736e01946",
+  "format": "carousel",
+  "story_title": "Market beyond your means: ChatGPT for Marketing",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-18/media/mkt-apps-cover.jpg",
+      "pos": "center 20%",
+      "headline": "OpenAI turns ChatGPT into your [marketing team]"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-18/media/mkt-research.jpg",
+      "pos": "center",
+      "text": "The new *Marketing plugin* compares customer interviews with public reviews and *links every finding to its source*."
+    },
+    {
+      "layout": "card",
+      "text": "It connects to *48 apps*, from *Canva, Figma and Adobe* to *HubSpot, Mailchimp and Shopify*, plus video tools like *Runway and Suno*."
+    },
+    {
+      "layout": "card",
+      "text": "Teams store their *guides, templates and past campaigns* in a marketing Space so every draft *stays on brand*."
+    },
+    {
+      "layout": "card",
+      "text": "Taboola says building a campaign went from *one to two hours* to *under ten minutes*."
+    },
+    {
+      "layout": "end"
+    }
+  ],
+  "caption": "OpenAI has turned ChatGPT into a marketing workspace. The company launched ChatGPT for Marketing on December 18, built around a new Marketing plugin that links ChatGPT to the tools marketing teams already use.\n\nThe plugin connects to 48 partner apps across six stages of a campaign. Teams gather brand assets from Airtable, Dropbox, Notion and Slack, research audiences with Ahrefs, Semrush and Brandwatch, plan briefs in Asana and monday.com, design in Adobe Creative Cloud, Canva and Figma, make video and audio with Runway, HeyGen, Kling AI and Suno, and run channels through HubSpot, Mailchimp, Salesforce Marketing Cloud and Shopify.\n\nSetup takes five steps. You install the plugin, connect your tools, build a brand identity in a marketing Space, point ChatGPT to your guides, templates and past campaigns, then choose what it should remember. In research, it compares customer interviews with public reviews and links every finding to its source.\n\nTaboola says building a campaign used to take one to two hours and now takes under ten minutes. OpenAI says availability varies by plan, region and workspace settings.\n\nWhy it matters: OpenAI is chasing the same work teams pay agencies and software stacks for, and it targets what one marketer told CMSWire is the real bottleneck: coordination, not writing.\n\nWould you let AI plan your next campaign? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
+      "name": "CMSWire",
+      "url": "https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "OpenAI",
+    "ChatGPT",
+    "Marketing"
+  ]
+}
