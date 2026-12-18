@@ -1,0 +1,18 @@
+{
+  "id": "3da94ff0babc",
+  "format": "video_carousel",
+  "story_title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-19/media/granite-switch-cover.jpg", "pos": "20% center", "headline": "IBM's small Granite model now [fact checks] [bigger AI agents]"},
+    {"layout": "video", "text": "Granite Switch packs small *expert adapters* into one *8B model* that any AI agent can call as tools.", "clip": {"src": "https://cdn-uploads.huggingface.co/production/uploads/6484ca4d5ff9a3d2ee52a83b/e70LenxqE59IcxxpJ7JNN.mp4", "start": 4, "seconds": 9}},
+    {"layout": "video", "text": "In IBM's test, Claude Opus asked a *clarifying question* in *67 of 78* ambiguous chats, up from 31 on its own.", "clip": {"src": "https://cdn-uploads.huggingface.co/production/uploads/6484ca4d5ff9a3d2ee52a83b/e70LenxqE59IcxxpJ7JNN.mp4", "start": 24, "seconds": 12}},
+    {"layout": "video", "text": "It checks each sentence for *hallucinations* and adds *citations* before the answer goes out.", "clip": {"src": "https://cdn-uploads.huggingface.co/production/uploads/6484ca4d5ff9a3d2ee52a83b/e70LenxqE59IcxxpJ7JNN.mp4", "start": 60, "seconds": 12}},
+    {"layout": "end"}
+  ],
+  "caption": "IBM has released Granite Switch 4.1.2, an update that lets a small open Granite model act as a fact checking helper for much larger AI agents, including closed frontier models.\n\nGranite Switch is IBM's modular approach to building models: small adapters, each trained for one job, are combined into a single checkpoint without retraining the base model. Version 4.1.2, published on Hugging Face on 17 December, retrains the Decision adapter for Granite 4.1 8B and 30B. IBM says the 30B version improved from 53.8 to 67.6 on the Jev Decision Index, and the 8B version from 48.2 to 64.4.\n\nThe release also ships four agent functions as an MCP server: query clarification, answerability checks, hallucination detection and citation generation. Any model with tool calling can use them. In IBM's demo, an agent built on Claude Opus calls Granite Switch during its work, and on a benchmark of 507 hard multi turn conversations it asked a clarifying question in 67 of 78 ambiguous cases, compared with 31 on its own.\n\nIBM also tested it inside AskIBM, its internal assistant used by more than 250,000 employees. Three adapters on one GPU handled a full routing turn in 3.65 seconds at the median, against 8.5 seconds for the current Claude Sonnet 5 routing call, and matched Claude's decision 85 percent of the time on 1,000 unseen turns.\n\nWhy it matters: big models do the thinking while a cheap, fast model handles checking and routing. These figures come from IBM's own tests, so independent results will matter.\n\nWould you let a small model fact check your AI agent? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "IBM Granite on Hugging Face", "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"},
+    {"name": "TokenPost", "url": "https://www.tokenpost.com/news/technology/77681"}
+  ],
+  "hashtags": ["AI", "IBM", "GraniteSwitch", "AIAgents", "OpenSource"]
+}
