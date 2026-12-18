@@ -1,0 +1,32 @@
+{
+  "id": "2f117a9d1ef2",
+  "format": "single",
+  "story_title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "work/media/transluce-scorecard.jpg",
+      "pos": "center top",
+      "headline": "Safety testers are [locked out] of the chatbots [you use]",
+      "swipe": false
+    }
+  ],
+  "caption": "Independent safety researchers say they cannot properly test the AI chatbots that more than a billion people use every day, and a new report spells out exactly why.\n\nThe report, titled Locked Out, comes from Transluce, a nonprofit AI research lab. Its team surveyed 12 consumer chatbot and companion apps between August and October 2026: ChatGPT, Claude, Gemini, Copilot, Grok, DeepSeek, Meta AI, Snap's My AI, Character.AI, Talkie, PolyBuzz and Ash. Together these apps reach over one billion daily users. Its scorecard, pictured, rates every app against seven conditions for independent testing, and almost none are met.\n\nThe findings are blunt. All 12 providers restrict automated access in their terms of service, and all 12 prohibit testing that tries to draw out harmful content. OpenAI's policy bars unsolicited safety testing. Every web app uses anti bot checks such as CAPTCHA, Character.AI asks for a face scan for age verification, and nearly all of them limit or ban multiple accounts, sometimes by device or IP address.\n\nThat leaves testers with two choices: break the rules, or run small manual tests that are too limited to measure real risks such as mental health crises, addiction or the replacement of human relationships. Conrad Stosz, Transluce's head of governance, told TechCrunch that new features such as large context windows and personal data integration create \"new risk vectors being opened up that we are not able to effectively test.\"\n\nTransluce is asking AI companies for a legal and technical safe harbor for good faith evaluators, including allowlisted accounts, no usage limits, stable product snapshots and an accredited evaluator registry.\n\nWhy it matters: today the public relies almost entirely on the companies grading their own homework, even as chatbots move into schools and homes.\n\nShould AI apps be open to independent safety testing? Share your view below and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "Transluce",
+      "url": "https://transluce.org/barriers"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "AISafety",
+    "ChatGPT",
+    "Claude",
+    "Transluce"
+  ]
+}
