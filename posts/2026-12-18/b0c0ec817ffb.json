@@ -1,0 +1,54 @@
+{
+  "id": "b0c0ec817ffb",
+  "format": "carousel",
+  "story_title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-18/media/astra-lip-read.jpg",
+      "pos": "72% 40%",
+      "headline": "Viral clips turn OpenAI's [Astra] into a [surveillance machine]"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-18/media/astra-handwriting.jpg",
+      "text": "In The Verge's tests, Astra read *handwritten sentences* word for word from *pen movements* alone.",
+      "pos": "center top"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-18/media/astra-handwriting-steps.jpg",
+      "text": "It only worked on *high effort* or above. On medium effort it got *nowhere close*.",
+      "pos": "center top"
+    },
+    {
+      "layout": "card",
+      "text": "A viral clip of Astra rebuilding *shredded documents*, including a Social Security card scan, passed *51.7 million views* on X."
+    },
+    {
+      "layout": "card",
+      "text": "*Lip reading* and *PIN guessing* mostly failed in testing, but Astra dropped its refusal after *one reworded prompt*."
+    },
+    {
+      "layout": "end"
+    }
+  ],
+  "caption": "OpenAI's newest flagship model, GPT 6.3 Astra, is going viral for something OpenAI never advertised: pulling private information out of ordinary video.\n\nOpenAI released GPT 6.3 Astra on December 11 in ChatGPT, Codex and the API. For the first time, Astra can perceive motion and sound directly, and OpenAI says it can pick up on movements too subtle to notice in still frames.\n\nWithin days, clips spread on X claiming the model can read lips in silent footage, guess phone PINs from obscured video, work out what someone is writing without seeing the page, and rebuild shredded documents. The most popular, from Stanford student Thijs Simonian, shows four cross cut shredded documents, including a Social Security card scan, recovered in about 20 minutes. It has passed 51.7 million views, though he says laying out and scanning the pieces took around an hour and a half.\n\nThe Verge tested several claims. Lip reading and PIN guessing mostly failed, and many viral clips are of unclear origin. But Astra repeatedly read short handwritten sentences word for word from pen movements alone, on high effort or above. It also refused to help guess a passcode at first, then complied after one reworded prompt.\n\nWhy it matters: powerful video reasoning is now in a mainstream chatbot, and it tests how robust today's safeguards for private information really are. OpenAI did not respond to The Verge's request for comment.\n\nWould you trust AI that can read your handwriting from a video? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "OpenAI",
+    "ChatGPT",
+    "Privacy",
+    "GPTAstra"
+  ]
+}
