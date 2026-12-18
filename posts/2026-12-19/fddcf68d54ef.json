@@ -1,0 +1,66 @@
+{
+  "id": "fddcf68d54ef",
+  "format": "carousel",
+  "story_title": "Introducing EmbeddingGemma for Biomedicine",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-19/media/egbio-cover.jpg",
+      "pos": "center",
+      "headline": "Google's new open AI model [searches medical data] [offline]"
+    },
+    {
+      "layout": "card",
+      "text": "One model turns *medical images, clinical notes and single cell gene data* into one shared search space.",
+      "img": "posts/2026-12-19/media/egbio-scans.jpg",
+      "pos": "center"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-19/media/egbio-table.jpg",
+      "pos": "center",
+      "text": "Google says it wins *32 of 33* biomedical benchmarks and beats MedSigLIP on *26 of 27* tasks."
+    },
+    {
+      "layout": "card",
+      "text": "The text model has just *270M parameters*, and compressed versions run on a phone in *under 200 MB*.",
+      "img": "posts/2026-12-19/media/egbio-cells.jpg",
+      "pos": "center"
+    },
+    {
+      "layout": "card",
+      "text": "Paired with *MedGemma 2*, it found records that pushed accuracy to *95%* on a patient record test.",
+      "img": "posts/2026-12-19/media/egbio-notes.jpg",
+      "pos": "center"
+    },
+    {
+      "layout": "end"
+    }
+  ],
+  "caption": "Google DeepMind has released EmbeddingGemma for Biomedicine, a small open model that lets hospitals and health developers search medical images, clinical notes and gene data privately, even with no internet connection.\n\nAnnounced on December 17, the model maps chest X rays, skin and eye images, pathology slides, clinical text, FHIR health records and single cell gene expression profiles into one shared 768 dimensional embedding space. That means a doctor's question in plain text can pull up similar images, past cases or guideline sections in a single search.\n\nIt is built on the Gemma 4 architecture. The text model has 270 million parameters and needs about 550 MB, while text plus images uses 440 million parameters and about 880 MB. Compressed versions for phones start under 200 MB, and the context window of 8,192 tokens fits a full radiology report or a four view mammogram in one pass.\n\nGoogle says it beats specialist baselines on 32 of 33 biomedical benchmarks, including 26 of 27 against MedSigLIP, a model almost twice its size. Paired with MedGemma 2, its top five retrieved records lifted accuracy to 95.0 percent on a synthetic patient record test, close to the 97.4 percent ceiling.\n\nThe model is available now on Hugging Face, Kaggle and Google Cloud under Google's Health AI Developer Foundations terms. Crane AI Labs in Uganda is building on it so frontline health workers can search clinical guidelines and referral notes offline.\n\nWhy it matters: sensitive patient data can stay on hospital servers instead of the cloud.\n\nWould you trust an offline AI with medical records? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    },
+    {
+      "name": "Hugging Face model card",
+      "url": "https://huggingface.co/google/embeddinggemma-biomed"
+    },
+    {
+      "name": "R&D World",
+      "url": "https://www.rdworldonline.com/google-embeddinggemma-biomedicine-medgemma-2-retrieval/"
+    },
+    {
+      "name": "DEV Community",
+      "url": "https://dev.to/paullovelace/embeddinggemma-for-biomedicine-is-live-270m-text-model-under-200-mb-on-device-32-of-33-benchmarks-4ndo"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "Google",
+    "Gemma",
+    "HealthTech",
+    "OpenSource"
+  ]
+}
