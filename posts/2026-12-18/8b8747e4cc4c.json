@@ -1,0 +1,20 @@
+{
+ "id": "8b8747e4cc4c",
+ "format": "single",
+ "story_title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-18/media/8b8747e4cc4c-cover.jpg",
+   "pos": "center 30%",
+   "headline": "Mira Murati's [Thinking Machines] AI now talks and listens [at once]",
+   "swipe": false
+  }
+ ],
+ "caption": "Thinking Machines Lab, the AI startup led by former OpenAI CTO Mira Murati, has opened a limited preview of Inkling Interaction, its first real time voice and video model that anyone can try.\n\nUnlike turn based assistants, Inkling Interaction is always on. It listens, watches your camera or shared screen and talks at the same time, and it decides from context when to jump in and when to stay quiet. When a task needs more work, it forks separate branches that search, build or call tools in the background, then merges the results back into the conversation without pausing.\n\nThe model belongs to the Inkling 2 family, with about 410 billion total parameters and 11.6 billion active, up from 276 billion in the research preview shown in May. On the independent Artificial Analysis Speech to Speech Index it scores 86.9 on its own and 87.4 with a backend reasoning model, slightly ahead of Gemini 4 Live at 86.6, and it starts answering in about half a second.\n\nA free playground is open to users in the United States, with sessions of up to six minutes and up to 15 sessions a day. Developers can join a waitlist for the Interaction API, which is starting with design partners such as Brilliant and Abridge. No pricing has been announced.\n\nWhy it matters: AI assistants are moving from chat windows to live conversation, and Thinking Machines now has a product to show while it reportedly raises money at a valuation near 40 billion dollars.\n\nWould you talk to an AI that can interrupt you? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Thinking Machines Lab", "url": "https://thinkingmachines.ai/news/inkling-interaction/"},
+  {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"}
+ ],
+ "hashtags": ["AI", "ThinkingMachines", "MiraMurati", "VoiceAI", "InklingInteraction"]
+}
