@@ -1,0 +1,21 @@
+{
+  "id": "73f6652a633f",
+  "format": "reel",
+  "story_title": "Alibaba's AI model service revenue run rate tops CNY30 billion on HappyWan launch",
+  "slides": [
+    {
+      "layout": "reel",
+      "text": "Alibaba's AI models now earn at a *30 billion yuan* yearly pace, lifted by its *HappyWan* video model.",
+      "clip": {"src": "https://cloud.video.taobao.com/vod/PEFb47DkTJbdW-UkzjHQ9UorvRRQGsIoattaVmYMN1o.mp4", "start": 2, "seconds": 18},
+      "audio": true
+    }
+  ],
+  "caption": "Alibaba says the business that sells access to its AI models is now running at more than 30 billion yuan a year, about 4.2 billion dollars, three months ahead of its own target.\n\nThe company disclosed on December 17 that annualized recurring revenue for its model as a service business, mostly companies paying for API calls to Alibaba's own models, has passed 30 billion yuan. Alibaba had set that goal for the end of its fiscal year in March 2027. The run rate stood at 8 billion yuan when it was first disclosed in May and 16 billion yuan in August.\n\nAlibaba credits HappyWan, the video model it launched on December 8. Daily revenue from its video models rose 250 percent within a week, and more than 40 creator platforms in China and abroad, including Runway, CapCut, Picsart and OpenArt, added the model on launch day.\n\nHappyWan builds on Alibaba's Wan and HappyHorse models. It generates continuous clips of up to 45 seconds in a single pass, takes up to 70 reference images, videos or audio files to keep characters and settings consistent, outputs 480p, 720p or 1080p, and handles dialogue in dozens of languages. It is available on Model Studio, Qwen Cloud and happywan.com, with API pricing reported from 0.3 yuan per second of video.\n\nWhy it matters: this is one of the clearest signs yet that AI video is turning into real cloud revenue. Note that it is a run rate, not booked revenue, and Alibaba's quarterly filings report AI income in a different way.\n\nWill AI video become the biggest money maker in AI? Tell us below and follow for daily AI news.",
+  "sources": [
+    {"name": "Alizila (Alibaba)", "url": "https://www.alizila.com/alibabas-new-video-model-can-generate-up-to-50-longer-outputs/"},
+    {"name": "Wallstreetcn via Longbridge", "url": "https://longbridge.com/en/news/309028662"},
+    {"name": "GuruFocus", "url": "https://www.gurufocus.com/news/9261514/baba-stock-alibabas-happywan-ai-video-model-lifts-maas-arr-above-42b"},
+    {"name": "Digitimes", "url": "https://www.digitimes.com/news/a20261218VL202/alibaba-revenue-launch-qwen-2027.html"}
+  ],
+  "hashtags": ["AI", "Alibaba", "HappyWan", "AIVideo", "TechNews"]
+}
