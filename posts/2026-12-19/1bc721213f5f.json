@@ -1,0 +1,21 @@
+{
+  "id": "1bc721213f5f",
+  "format": "single",
+  "story_title": "Newsweek sues OpenAI over use of articles to train AI models",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-19/media/altman-dealbook.jpg",
+      "pos": "35% center",
+      "headline": "Newsweek sues OpenAI on behalf of the [whole news industry]",
+      "swipe": false
+    }
+  ],
+  "caption": "Newsweek has filed the first copyright class action against OpenAI on behalf of the news industry, and it wants more than money.\n\nThe proposed class action, Newsweek LLC v. OpenAI, was filed on December 17 in federal court in Manhattan by the law firm Cohen Milstein. Newsweek is the lead plaintiff for a class that could include newspapers, magazines, periodicals and certain academic publishers. Publishers that already license their content to OpenAI are excluded, and Newsweek estimates that hundreds, if not thousands, of others could qualify.\n\nThe complaint says OpenAI copied tens of thousands of articles to train the models behind ChatGPT, using its own WebText dataset and the third party Common Crawl dataset, while ignoring copyright notices, terms of service and paywalls. It seeks up to 150,000 dollars per work for willful infringement and asks the court to order the destruction of any AI models and training datasets that contain the copied work.\n\nEditor in chief Jennifer H. Cunningham said OpenAI's use \"poses an existential threat to not only Newsweek\" but the wider news industry. OpenAI told TheWrap that its models \"are trained on publicly available data and grounded in fair use.\" A day earlier, The Post and Courier and dozens of local publishers filed a separate suit against OpenAI and Microsoft.\n\nWhy it matters: a class action lets smaller publishers that could never afford to sue alone join one case, which could put far more pressure on how AI companies pay for training data.\n\nShould AI companies pay publishers for training data? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Cohen Milstein", "url": "https://www.cohenmilstein.com/newsweek-files-first-in-the-nation-copyright-class-action-against-openai/"},
+    {"name": "TheWrap", "url": "https://www.thewrap.com/industry-news/public-policy-legal/newsweek-sues-openai-copyright-class-action-publishers/"},
+    {"name": "Washington Examiner", "url": "https://www.washingtonexaminer.com/news/justice/4838537/newsweek-copyright-lawsuit-openai-news-industry/"}
+  ],
+  "hashtags": ["AI", "OpenAI", "Newsweek", "Copyright"]
+}
