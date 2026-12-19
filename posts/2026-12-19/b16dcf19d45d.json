@@ -1,0 +1,20 @@
+{
+  "id": "b16dcf19d45d",
+  "format": "video_carousel",
+  "story_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-19/media/google-2026-robot.jpg", "pos": "38% center", "headline": "Google's biggest AI moves of 2026, from [robots] to [space]"},
+    {"layout": "video", "text": "*Gemini Robotics 2.5* made robots more *dexterous, reliable and safe* at everyday tasks.", "clip": {"src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/EbwX8wbbl_1QxNHO/Gemini-robotics-2-5__header__16x9_2.webm", "start": 0, "seconds": 10}},
+    {"layout": "video", "text": "*Genie 4* builds interactive worlds in *real time*, with music, ambient sound and dialogue.", "clip": {"src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/U2fgq2F4J18EL3hC/wm_genie4_demo_dragon_flight_UI_with_disclaimer_16x9_final.webm", "start": 2, "seconds": 10}},
+    {"layout": "video", "text": "The open model *CellGemma* predicts how *cells react to drugs* to speed up cancer research.", "clip": {"src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_dark_1080p_blog.mp4", "start": 0, "seconds": 8}},
+    {"layout": "video", "text": "A prototype satellite with *four Google TPUs* sent the *first AI response from space*.", "clip": {"src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/SM_RAH3524_Social_Package_V2.mp4", "start": 7, "seconds": 12}},
+    {"layout": "end"}
+  ],
+  "caption": "Google has published its 2026 year in review, a long list of the research it says pushed AI into the agentic era, from new Gemini models to robots, world simulators and a computer in orbit.\n\nThe post, written by James Manyika, Koray Kavukcuoglu and Demis Hassabis, opens with models. Gemini Helium joins the Argon, Carbon, Neon and Hydrogen models, and Gemini Titanium, a frontier cybersecurity model, is rolling out to select partners. Gemini Robotics 2.5 improved robot dexterity, reliability and safety, while Genie 4 generates interactive worlds in real time with music, ambient sound and dialogue.\n\nIn science, Google and academic partners mapped the complete male fruit fly brain, more than 166,000 neurons and the largest cellular brain map to date. AlphaGenome predicted the effect of all 9 billion possible single letter changes in the human genome, and the open model CellGemma predicts how cells react to drugs to speed up cancer research.\n\nIn health, a study with Imperial College London and the NHS found AI detected 25 percent of interval cancers previously missed in mammograms of 125,000 women. Project Suncatcher launched a prototype satellite with four TPUs that sent the first TPU generated AI response from space.\n\nWhy it matters: these are Google's own claims, but they show AI moving from chat windows into labs, hospitals and machines.\n\nWhich of these breakthroughs matters most to you? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Google", "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"},
+    {"name": "Google DeepMind, Genie 4", "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"},
+    {"name": "Z Media", "url": "https://zmedia.co/news/googles-2026-review-frames-the-year-around-agents-specialized-chips/"}
+  ],
+  "hashtags": ["AI", "Google", "GoogleDeepMind", "Gemini", "Robotics"]
+}
