@@ -1,0 +1,22 @@
+{
+  "id": "f9dc7593f8c6",
+  "format": "single",
+  "story_title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-19/media/meta-richland-parish.jpg",
+      "pos": "45% center",
+      "headline": "Louisiana approves [7 gas plants] for Meta's [AI data center]",
+      "swipe": false
+    }
+  ],
+  "caption": "Louisiana regulators have approved seven new gas power plants to run Meta's giant AI data center, and the decision is the first real test of a new federal law on who pays for AI's power.\n\nOn December 16, the Louisiana Public Service Commission voted 4 to 1 to approve Entergy Louisiana's Project Evest, a 16 billion dollar package built around seven gas plants with about 5.3 gigawatts of capacity, three battery projects, a new substation and new transmission lines. It will serve Meta's Hyperion campus in Richland Parish, planned at about 5 gigawatts and 50 billion dollars of investment.\n\nMeta's subsidiary Evest signed a 20 year contract with a minimum bill that applies even if it uses no power at all, and Meta is contributing over 4 billion dollars toward lines and substations. Entergy says residential customers should gain about 100 dollars a year.\n\nThe Bipartisan American Affordability and Jobs Act, signed earlier this month, requires large computing loads to pay for the infrastructure built for them. The Sierra Club asked to reopen the case under that law. The motion failed, and the commission said the deal is consistent with it.\n\nCommissioner Davante Lewis voted no, pointing to 3.85 billion dollars of possible stranded costs after the contract ends. A Baton Rouge judge declined to pause the approval, and more legal fights are expected.\n\nWhy it matters: as the first big approval under the new law, this ruling and the court cases that follow could shape how future AI data center power deals are judged across the US.\n\nShould Big Tech carry the full cost of AI power? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Utility Dive", "url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/"},
+    {"name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"},
+    {"name": "WWNO", "url": "https://www.wwno.org/economy/2026-12-16/louisiana-psc-approves-7-new-gas-plants-to-power-metas-hyperion-data-center-in-4-1-vote"},
+    {"name": "Meta Data Centers", "url": "https://datacenters.atmeta.com/richland-parish-data-center/"}
+  ],
+  "hashtags": ["AI", "Meta", "DataCenters", "Energy"]
+}
