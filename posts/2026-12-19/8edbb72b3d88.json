@@ -1,0 +1,19 @@
+{
+  "id": "8edbb72b3d88",
+  "format": "carousel",
+  "story_title": "Anthropic CEO Says Mythos Could Have \u201cCrushed\u201d AI Rivals, but Safety Concerns Kept It Off the Market",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-19/media/amodei-mythos.jpg", "pos": "center", "headline": "Anthropic's CEO says Mythos could have [crushed] its [rivals]"},
+    {"layout": "card", "img": "posts/2026-12-19/media/glasswing.jpg", "pos": "center", "text": "Mythos finds software flaws better than all but the *most skilled humans*, so Anthropic kept it *gated*."},
+    {"layout": "card", "img": "posts/2026-12-19/media/amodei-mythos.jpg", "pos": "center 30%", "text": "Amodei: it would have been *minting money* and could have *crushed our competitors*. They chose not to."},
+    {"layout": "card", "img": "posts/2026-12-19/media/anthropic-render.jpg", "pos": "center", "text": "Access stays with vetted partners and *verified security pros*, with *no date* for a wider launch."},
+    {"layout": "end"}
+  ],
+  "caption": "Anthropic CEO Dario Amodei says the company could have crushed its competitors with Claude Mythos, and chose not to.\n\nSpeaking with technology journalist Cleo Abram in an interview published on December 17, Amodei said of the model: \"That thing would have been minting money, and we could have crushed our competitors with it. We chose not to.\" He added that Anthropic chose not to release it widely, or chose to delay doing so, and that the decision was about safety rather than a shortage of computing power.\n\nMythos Preview was unveiled on April 7 through Project Glasswing. Anthropic says it can beat all but the most skilled humans at finding and exploiting software vulnerabilities, and that it has already found thousands of high severity flaws, including bugs in every major operating system and web browser, such as a 27 year old flaw in OpenBSD.\n\nInstead of a public launch, access went to partners such as AWS, Apple, Google, Microsoft, NVIDIA, CrowdStrike and the Linux Foundation, plus more than 40 other organizations, backed by up to 100 million dollars in usage credits and 4 million dollars in donations to open source security groups. In October, Anthropic widened access through its Cyber Verification Program for vetted security professionals.\n\nWhy it matters: it is rare for an AI lab to say openly that it held back its strongest model and gave up revenue on purpose. Amodei made no promise to lift the restrictions.\n\nShould labs hold back models this powerful? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Anthropic, Project Glasswing", "url": "https://www.anthropic.com/glasswing"},
+    {"name": "Tech Times", "url": "https://www.techtimes.co.uk/anthropic-mythos-ai-release-cybersecurity-risks-1811286"},
+    {"name": "OfficeChai", "url": "https://officechai.com/ai/we-couldve-crushed-our-competition-by-releasing-mythos-commercially-and-using-it-to-mint-money-anthropic-ceo-dario-amodei/"}
+  ],
+  "hashtags": ["AI", "Anthropic", "Claude", "Cybersecurity", "AISafety"]
+}
