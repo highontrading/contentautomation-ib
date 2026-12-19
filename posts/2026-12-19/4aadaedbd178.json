@@ -1,0 +1,57 @@
+{
+  "id": "4aadaedbd178",
+  "format": "carousel",
+  "story_title": "Expanding our safeguards on AI research",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-19/media/ant-safeguards-cover.jpg",
+      "pos": "center",
+      "headline": "Anthropic's next Claude will refuse [AI pretraining research]"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-19/media/claude-app-phone.jpg",
+      "pos": "center",
+      "text": "Starting with the *next Opus model*, Claude will refuse research on *LLM pretraining* at every model size."
+    },
+    {
+      "layout": "card",
+      "text": "Blocked topics include *pretraining data*, *tokenizers*, *model architectures*, *optimizers* and *scaling*."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-19/media/ant-safeguards-fig1.jpg",
+      "pos": "center",
+      "text": "Anthropic says Fable 5.2, trained to be slower at AI research, stayed *as honest* and *within noise* on hallucination."
+    },
+    {
+      "layout": "card",
+      "text": "It also delayed its next big pretraining run by *at least six weeks* and backs *60 to 90 day* waiting periods in law."
+    },
+    {
+      "layout": "end"
+    }
+  ],
+  "caption": "Anthropic will block Claude from helping anyone research how to pretrain large language models, starting with its next Opus model.\n\nIn a December 18 post, Anthropic cofounder and Responsible Scaling Officer Sam McCandlish said the company is expanding its safeguards on using Claude for AI research. The new blocks cover pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes. Ordinary coding and machine learning work on other kinds of models, such as financial models, recommendation systems and fraud detection, is not targeted.\n\nThe blocks apply to all users by default and are visible when they trigger. In the Claude apps, blocked requests fall back automatically to an earlier Claude model, and API developers can opt in to the same fallback. Anthropic admits some legitimate work will be caught. Since Claude Fable 5.2, it has also changed how public models are trained so they improve more slowly at AI research, and says Fable 5.2 stayed at least as honest and within noise on hallucination and general coding.\n\nAnthropic also delayed its next major pretraining run by at least six weeks, is testing a 14 day wait before using new frontier models for capabilities research, and supports laws with waiting periods of perhaps 60 to 90 days. It argues that efficiency ideas spread through papers, leaks and job moves and cannot be recalled once public.\n\nIt is a rare case of an AI lab deliberately holding back its own public model in its own field, and it will change what AI researchers and startups can build with Claude.\n\nShould AI labs slow down their own models like this? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "name": "Reuters via AOL",
+      "url": "https://www.aol.com/articles/anthropic-expands-claude-safeguards-block-020104000.html"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "Anthropic",
+    "Claude",
+    "AISafety"
+  ]
+}
