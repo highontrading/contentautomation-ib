@@ -1,0 +1,20 @@
+{
+  "id": "c521006bdae9",
+  "format": "carousel",
+  "story_title": "Anthropic releases Rattle, a Rust-like language built to prove AI-written code is correct",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-19/media/rattle-room.jpg", "pos": "center", "headline": "Anthropic's new [coding language] proves AI code is [correct]"},
+    {"layout": "card", "img": "posts/2026-12-19/media/rattle-desk-fast.jpg", "pos": "center", "text": "Rattle is a *Rust like* language where every function carries a contract that has to be *proved*."},
+    {"layout": "card", "img": "posts/2026-12-19/media/rattle-stairs-fast.jpg", "pos": "center", "text": "The proofs go all the way down to the *machine code bytes* an x86 processor actually runs."},
+    {"layout": "card", "img": "posts/2026-12-19/media/rattle-decomp.jpg", "pos": "center", "text": "Its verified zlib decompresses files about *1.5x as fast* as libdeflate in early tests."},
+    {"layout": "card", "img": "posts/2026-12-19/media/rattle-town-fast.jpg", "pos": "center", "text": "This scene came from a *verified ray tracer* written in Rattle, proved from physics down to *threads*."},
+    {"layout": "end"}
+  ],
+  "caption": "Anthropic has open sourced Rattle, a new programming language designed to prove that code written by AI actually does what it is supposed to do.\n\nRattle was published on GitHub on December 17 as a research preview under the Apache 2.0 license. Anthropic describes it as a Rust like, dependently typed language for building fast, general purpose software with strong correctness guarantees and a small trusted codebase.\n\nHere is how it works. Developers attach requires and ensures contracts to each function, written in AnTT, a new proof assistant that ships with the project. The compiler turns those contracts into proof obligations and then lowers the program through verified backends, each of which must prove it keeps the program's meaning, right down to the bytes running on a formal model of x86 processors and Linux.\n\nThe demos are serious. A verified zlib decompresses files about 1.5 times as fast as libdeflate in a preliminary benchmark. A verified ray tracer is proved from physics to floating point, SIMD and threads. AnTT also holds a translation of nearly all of Lean's Mathlib, more than 230,000 theorems, and Linux, GCC, Python and Doom all run on the x86 model.\n\nThere are clear limits. Rattle supports only 64 bit x86 Linux without glibc, is not maintained, has not been security audited, and Anthropic says it should not be used in production.\n\nWhy it matters: as models write more of the world's software, Anthropic argues that formal proofs will be critical for keeping that software correct and secure.\n\nWould you trust AI written code if it came with a proof? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Anthropic on GitHub", "url": "https://github.com/anthropics/rattle"},
+    {"name": "Analytics India Magazine", "url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code"},
+    {"name": "OfficeChai", "url": "https://officechai.com/ai/anthropic-releases-rattle-a-rust-like-language-built-to-prove-ai-written-code-is-correct/"}
+  ],
+  "hashtags": ["AI", "Anthropic", "Claude", "OpenSource", "Programming"]
+}
