@@ -1,0 +1,14 @@
+{
+  "id": "289afb2f11e0",
+  "format": "single",
+  "story_title": "Battle of the bots: SpaceX's Grok Bot wins early AI agent ranking over Meta's Muse",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-19/media/ai-agents-benchmark.jpg", "pos": "center top", "headline": "Grok Bot wins a test of [six AI agents], Siri comes [last]", "swipe": false}
+  ],
+  "caption": "SpaceX's Grok Bot has come out on top in one of the first head to head tests of AI agents that act for you on your phone, while Apple's Siri finished last.\n\nThe new Deepwater Agent Benchmark comes from Deepwater Asset Management, the firm run by Gene Munster and Brian Baker. It tested six agents: Grok Bot, Instinct, Meta's Muse, Google's Gemini Spark, Poke and Siri. Each one got 38 real tasks across eight categories, three prompts per task, for 684 attempts in total, all on the same iPhone 15 Pro linked to the same Gmail and Google Calendar accounts.\n\nGrok Bot passed 93 percent of its tasks. Instinct scored 87 percent, Muse 86 percent and Poke 74 percent, with Gemini fifth and Siri last at 48 percent. Grok's lead came from real world actions: it completed 8 of 9 purchases with real cards at stores like Target, Walmart and DoorDash, and passed all nine live phone calls using its own AI. Muse won the everyday tasks category and kept every follow up over a 24 hour window.\n\nThe gap on simple work is now small. Deepwater says everyday digital tasks are largely mastered, and the top three finished within about seven points. The hard part is commerce: Amazon blocks agents, CAPTCHAs get in the way and checkout rules slow purchases down. Deepwater estimates 30 to 40 million people already use AI agents daily.\n\nFor Apple, the verdict is blunt: Siri is not yet an agent.\n\nWhich agent would you trust with your card? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Deepwater Asset Management", "url": "https://genemunster.com/introducing-the-deepwater-agent-benchmark-we-tested-muse-grok-bot-siri-and-others/"},
+    {"name": "Seeking Alpha", "url": "https://seekingalpha.com/news/4684846-battle-of-the-bots-spacexs-grok-bot-wins-early-ai-agent-ranking-over-metas-muse"}
+  ],
+  "hashtags": ["AI", "AIAgents", "Grok", "MetaAI", "Siri"]
+}
