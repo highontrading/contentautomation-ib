@@ -1,0 +1,21 @@
+{
+  "id": "61fea0495474",
+  "format": "carousel",
+  "story_title": "How we built Intelligent UI in ChatGPT",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-19/media/iui-cover.jpg", "pos": "left top", "headline": "How ChatGPT [designs a new interface] for [each answer]"},
+    {"layout": "card", "img": "posts/2026-12-19/media/iui-weather.jpg", "pos": "center top", "text": "Old prebuilt cards could not even put *two cities' weather* side by side. Now ChatGPT *builds the comparison* itself."},
+    {"layout": "card", "img": "posts/2026-12-19/media/iui-code.jpg", "pos": "center", "text": "The model writes *Markdown, JSX and JavaScript*, and a server compiler turns it into a *live program*."},
+    {"layout": "card", "img": "posts/2026-12-19/media/iui-watch.jpg", "pos": "center top", "text": "On phones the parts render as *native views*, so diagrams and simulators feel *built into the app*."},
+    {"layout": "card", "img": "posts/2026-12-19/media/iui-stream.jpg", "pos": "center", "text": "Answers *stream in*, and you can use the controls *before the reply is finished*."},
+    {"layout": "card", "img": "posts/2026-12-19/media/iui-sandbox.jpg", "pos": "center", "text": "Model written code runs in a *sandbox* with *no direct network access*."},
+    {"layout": "end"}
+  ],
+  "caption": "OpenAI has published a detailed engineering look at Intelligent UI, the system that lets ChatGPT answer with an interface designed for your question instead of a wall of text.\n\nIntelligent UI launched with GPT 6 in October. In a December 18 post, OpenAI engineers Andrew Chen and Ethan Kay explain why the old formats fell short: Markdown was limited to text, inline HTML was slow to generate and could crash mobile apps when several WebViews were open, and prebuilt answer cards broke on small changes, such as comparing the weather in two cities.\n\nThe new format is MDX like. The model composes each answer from low level components written in JSX, with JavaScript and React style state for interactivity. A server compiler turns the response into a program while it streams, a client runtime executes it, and the mobile apps draw the components as native views. Controls can be used before the answer has finished.\n\nSafety and cost got serious attention. Model written code runs in a sandbox with a limited API and no direct network access, and OpenAI says automated red teaming made it one of its most tested codebases. Early load tests showed server CPU use more than doubling, and Codex agents helped cut that extra cost to a low single digit percentage before launch.\n\nWhy it matters: instead of designers building every screen in advance, the model now designs the interface for each task, which OpenAI calls a first step toward an interface to AGI.\n\nHas ChatGPT built a chart or a tool for you yet? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "OpenAI", "url": "https://openai.com/index/how-we-built-intelligent-ui"},
+    {"name": "OpenAI, GPT 6 launch", "url": "https://openai.com/index/gpt-6-for-everyone/"},
+    {"name": "AlphaSignal", "url": "https://alphasignal.ai/news/openai-s-intelligent-ui-turns-chatgpt-answers-into-live-interactive-apps"}
+  ],
+  "hashtags": ["AI", "OpenAI", "ChatGPT", "GPT6", "UXDesign"]
+}
