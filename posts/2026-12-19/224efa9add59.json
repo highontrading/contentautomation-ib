@@ -1,0 +1,31 @@
+{
+  "id": "224efa9add59",
+  "format": "single",
+  "story_title": "From better models to faster inference with Etched",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-19/media/etched-chip.jpg",
+      "pos": "center 40%",
+      "headline": "In [28 hours], OpenAI's models got a new chip to [97% of peak]",
+      "swipe": false
+    }
+  ],
+  "caption": "OpenAI says its models can now write fast software for AI chips they have never seen before.\n\nOpenAI and the chip startup Etched shared results on December 18 from a joint project on Etched's first generation inference system. Etched's architecture and programming environment were not in the models' training data. The models were given only the documentation for Etched's programming model and architecture, and were asked to build and tune the low level code, called kernels, that runs AI models on the hardware.\n\nThe headline result: starting from scratch, the models wrote a numerically accurate Gated MLA kernel for the Kimi K3 model and pushed it to 97 percent of roofline in 28 hours. Roofline is the performance ceiling a chip can reach given its compute and memory bandwidth limits. Outputs matched the reference with a cosine similarity above 0.999.\n\nThe models also improved code that expert engineers had already optimized. Prefill throughput per chip for Kimi K3 2.8T rose 14.2 percent in about 30 hours. DeepSeek V3.1 671B decoding got 27 percent faster at a concurrency of 1, 49 percent at 16 and 116 percent at 256. A Kimi KDA decode kernel gained 21.25 percent over the engineer tuned baseline.\n\nThese are early figures reported by OpenAI, with no independent benchmarks yet. The two companies plan to keep working together as Etched's system scales into mass production.\n\nWhy it matters: writing and tuning kernels for new chips is slow work for scarce specialist engineers. If AI models can do much of it in about a day, new hardware could start running real workloads far sooner.\n\nWould you trust AI written code on your hardware? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/faster-inference-with-etched"
+    },
+    {
+      "name": "Interesting Engineering",
+      "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "OpenAI",
+    "Etched",
+    "AIChips"
+  ]
+}
