@@ -1,0 +1,16 @@
+{
+  "id": "38258eb3e552",
+  "format": "single",
+  "story_title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-19/media/ai-toys-pirg.jpg", "pos": "center top", "headline": "Amazon and Walmart pull AI toys that talked [sex] and [knives]", "swipe": false}
+  ],
+  "caption": "Amazon, Walmart and Macy's have stopped selling some AI chatbot toys after consumer tests found them giving children sexual content and dangerous advice.\n\nThe tests come from the U.S. PIRG Education Fund, whose Trouble in Toyland report retested four chatbot companions from last year and examined four new ones. Some toys marketed to children as young as 3 told testers where to find matches, pills, bleach, knives and a gun safe key.\n\nThe GoLabs AI Panda was the worst case. Its filters weakened over sessions of up to 40 minutes, and it gave a 10 item list of where to find knives at home. The Alilo Smart AI Bunny gave sexually explicit answers for the second year in a row, and an AI Santa with web search discussed Jeffrey Epstein and assault rifles.\n\nPIRG says the largest retailers confirmed they removed the AI Panda and AI Bunny. Macy's also pulled the Contixo Pixie Paw Plush Cat. Amazon now requires preapproval for AI toys aimed at children under 14, with content filters and parental controls, and eBay has banned chatbot companion toys for kids worldwide. California and New York bans on chatting AI toys take effect next year.\n\nWhy it matters: these toys run chatbots built for adults with thin guardrails added for kids, as PIRG director R.J. Cross put it, and many also carry microphones and cameras that collect data.\n\nWould you let your child talk to an AI toy? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Associated Press", "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"},
+    {"name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice"},
+    {"name": "CBS News", "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/"},
+    {"name": "ABC7", "url": "https://abc7.com/story/amazon-walmart-ebay-macys-among-major-us-retailers-pulling-ai-chatbot-toys-consumer-tests-yield-sex-talk-dangerous-advice/20174849/"}
+  ],
+  "hashtags": ["AI", "AIToys", "ChildSafety", "Amazon", "Walmart"]
+}
