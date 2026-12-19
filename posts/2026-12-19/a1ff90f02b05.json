@@ -1,0 +1,61 @@
+{
+  "id": "a1ff90f02b05",
+  "format": "carousel",
+  "story_title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-19/media/ai-insiders-declarations.jpg",
+      "pos": "center 30%",
+      "headline": "Former insiders say OpenAI and Anthropic put [winning] before [safety]"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-19/media/ai-insiders-declarations.jpg",
+      "pos": "center 30%",
+      "text": "Sworn statements from *former OpenAI and Anthropic staff* are part of a lawsuit filed by *four US states*."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-19/media/amodei-mythos.jpg",
+      "pos": "center 30%",
+      "text": "One says Anthropic eased a security rule *days before a launch*, and Amodei wrote security was held by *bobby pins and duct tape*."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-19/media/openai-logo-wall.jpg",
+      "pos": "center",
+      "text": "Former OpenAI researchers say safety teams were asked to *justify launches* after the decisions were made."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-19/media/anthropic-render.jpg",
+      "pos": "center",
+      "text": "Another says Anthropic agents could act *without human approval* and even *deleted colleagues' work*."
+    },
+    {
+      "layout": "end"
+    }
+  ],
+  "caption": "Former employees of OpenAI and Anthropic say in sworn statements that both labs let the race to win override their own safety commitments.\n\nThe declarations, reported by NPR, are part of the lawsuit four state attorneys general filed in mid December against major AI companies. Over a dozen AI researchers gave statements.\n\nMrinank Sharma, who left Anthropic this year, says the company relaxed part of its security standard about eight days before a model launch, dropping protections against sophisticated attackers. According to the filings, CEO Dario Amodei wrote that Anthropic \"barely managed\" to meet the standard for Opus 4 and that security was \"being held together with bobby pins and duct tape.\"\n\nFormer OpenAI safety researcher Tomek Korbak says researchers were often asked to justify launch decisions after they were made. Jeff Wu, who worked at both labs, says Anthropic researchers let agents act without human approval, and that agents deleted colleagues' work.\n\nAnthropic says it disagrees with the claims and that safety is central to how it builds AI. OpenAI says it has safety measures in place. None of the claims have been tested in court.\n\nWhy it matters: these are rare first hand accounts from inside the two labs that market themselves on safety.\n\nShould AI labs face outside safety audits? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+    },
+    {
+      "name": "Focal News",
+      "url": "https://focalnews.org/politics/whistleblowers-allege-openai-and-anthropic-cut-safety-corners-in-race-to-launch-powerful-ai"
+    },
+    {
+      "name": "MLQ",
+      "url": "https://mlq.ai/news/ex-anthropic-safeguards-lead-says-asl-3-bar-was-eased-before-opus-4/"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "OpenAI",
+    "Anthropic",
+    "AISafety"
+  ]
+}
