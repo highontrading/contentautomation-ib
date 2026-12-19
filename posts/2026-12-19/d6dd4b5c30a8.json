@@ -1,0 +1,21 @@
+{
+  "id": "d6dd4b5c30a8",
+  "format": "carousel",
+  "story_title": "ChatGPT's Skydive voice control is now on Windows",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-19/media/skydive-windows.jpg", "pos": "center 30%", "headline": "ChatGPT [Skydive] can now drive your [Windows PC]"},
+    {"layout": "card", "img": "posts/2026-12-19/media/skydive-filmstrip-light.png", "pos": "center", "text": "Skydive, OpenAI's voice controlled computer agent, is now in the *ChatGPT desktop app for Windows*, four days after its Mac launch."},
+    {"layout": "card", "img": "https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=1920", "pos": "center", "text": "Say what you want and it *clicks, types and navigates* your apps, watching a *live video feed* of your screen."},
+    {"layout": "card", "text": "Holiday trial: *Plus* and *Business Standard* users get up to *60 free minutes a week* until *January 2*."},
+    {"layout": "card", "text": "Full access stays with *Pro* and *Business Premium*. Only *Pro 500* gets the Fastest speed tier."},
+    {"layout": "end"}
+  ],
+  "caption": "OpenAI has brought Skydive, its voice controlled computer agent, to Windows, and for the holidays it is letting cheaper ChatGPT plans try it for free.\n\nOn December 18, OpenAI updated its Skydive announcement to say the feature is now available in the ChatGPT desktop app for Windows. Skydive first launched in the ChatGPT app for macOS on December 14, with Windows promised soon. Pavan Davuluri, who leads Windows at Microsoft, welcomed the launch on X.\n\nSkydive lets you tell ChatGPT what you want by voice or text, then watches your screen and clicks, types and moves through your apps in real time while you guide it. Instead of the slow loop of sending screenshots, it streams a live video feed of your desktop and your voice straight into the model. OpenAI says this makes responses up to 17 times faster than its older computer use feature, and that screen images and audio are not stored.\n\nFull access is included in the Pro 100, Pro 200 and Pro 500 plans outside the EEA, the UK and Switzerland, and in Business Premium seats everywhere. Until January 2, 2027 at 10 a.m. Pacific time, Plus users outside those regions and Business Standard seats get up to 60 free minutes a week at Default speed. Usage is shared with ChatGPT Work and Codex, and only Pro 500 gets the Fastest tier.\n\nWindows runs on most of the world's desktops, so this puts a hands free AI operator in front of far more people than a Mac only launch could.\n\nWill you try Skydive on your PC? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "OpenAI", "url": "https://openai.com/index/meet-skydive"},
+    {"name": "ChatGPT on X", "url": "https://x.com/ChatGPT/status/2134029835479499198"},
+    {"name": "Digital Trends", "url": "https://www.digitaltrends.com/computing/chatgpt-skydive-has-landed-on-windows-and-chatgpt-plus-users-are-also-getting-a-brief-taste-for-free/"},
+    {"name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"}
+  ],
+  "hashtags": ["AI", "OpenAI", "ChatGPT", "Skydive", "Windows"]
+}
