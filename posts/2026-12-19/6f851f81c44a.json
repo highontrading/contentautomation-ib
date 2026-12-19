@@ -1,0 +1,20 @@
+{
+  "id": "6f851f81c44a",
+  "format": "carousel",
+  "story_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-19/media/google-app-icon.jpg", "pos": "45% center", "headline": "EFF wants a button to [turn off AI] in [Google Search]"},
+    {"layout": "card", "img": "posts/2026-12-19/media/google-app-icon.jpg", "pos": "center", "text": "Google just agreed to let *schools* switch off AI in Search. The EFF says *everyone* should get that choice."},
+    {"layout": "card", "img": "posts/2026-12-19/media/just-the-links.jpg", "pos": "center", "text": "Until then it offers *Just the Links*, a free extension that hides *AI Overviews* on Google and Bing."},
+    {"layout": "card", "text": "It works in *Chrome, Firefox, Safari, Edge, Brave and Vivaldi*, plus Firefox for Android and Safari on iPhone."},
+    {"layout": "card", "text": "The EFF's ask: an AI off switch that needs *no login*, *no install* and keeps the rest of Search intact."},
+    {"layout": "end"}
+  ],
+  "caption": "The Electronic Frontier Foundation is asking Google to give every user a simple way to turn off AI in Search, and it has released a free extension that does it in the meantime.\n\nThe push follows Google's 1 billion dollar settlement with the US Federal Trade Commission this week. As part of that deal, Google said it will let schools use a version of Search without its AI features. The FTC had said Google deceptively and unfairly built Gemini features into Search with no way to switch them off. In a December 17 post, the EFF argues that if schools can get that option, so can everyone else, noting that Google had previously said AI and Search were too deeply integrated to separate.\n\nThe EFF lists four demands. The setting should work and stay on without logging in, it should not require installing anything, it should be granular so that useful tools like the calculator and map previews remain, and developers should be able to set it on a user's behalf through a URL parameter.\n\nAs a stopgap, the EFF points people to Just the Links, a free extension that loads Google and Bing results without AI Overviews by adding a search parameter to the page address. It runs on Chrome, Firefox, Safari, Edge, Brave and Vivaldi on desktop, and on Firefox for Android and Safari on iOS. The EFF says it collects no data, and schools and libraries can deploy it on managed devices.\n\nDuckDuckGo and Brave Search already let users disable AI answers. Pressure is now on Google, which controls most of the world's searches, to do the same.\n\nWould you turn off AI answers in Google if you could? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Electronic Frontier Foundation", "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search"},
+    {"name": "EFF, Just the Links", "url": "https://www.eff.org/pages/just-links"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"}
+  ],
+  "hashtags": ["AI", "Google", "GoogleSearch", "EFF", "AIOverviews"]
+}
