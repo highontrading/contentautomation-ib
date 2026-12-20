@@ -1,0 +1,43 @@
+{
+  "id": "bc91a62df2ec",
+  "format": "single",
+  "story_title": "FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-20/media/faa-smart-lax-tower.jpg",
+      "pos": "48% center",
+      "headline": "Whistleblower says the FAA's [AI air traffic tool] puts [flyers at risk]",
+      "swipe": false
+    }
+  ],
+  "caption": "An FAA insider has told Congress that the agency's new AI routing system puts the flying public at risk.\n\nMichael Rejent, a 20 year air traffic control veteran, sent an 11 page whistleblower disclosure through the Government Accountability Project. It targets SMART, short for Strategic Management of Airspace, Routes and Trajectories, an AI tool built by Air Space Intelligence under a 12 year contract worth nearly 876 million dollars.\n\nSMART reads about 200 data streams, from schedules to weather, and suggests routes to cut delays. It went live around Washington in September and reached all 22 FAA centers about 50 days later.\n\nRejent says the hasty rollout has left controllers confused and frustrated. He describes SMART suggesting a route that ignored an active weather advisory, and controllers being told to follow its routes after rejecting them during severe weather. His filing warns that the system poses a substantial and specific danger to public safety.\n\nTransportation Secretary Sean Duffy says humans remain in control and that the FAA will never outsource air traffic control to a computer. He says SMART has now guided 900 flights, saving 12 minutes and 97 gallons of fuel per trip on average.\n\nWhy it matters: this is one of the first big tests of AI inside a critical public safety system.\n\nShould AI help run the skies? Share your view in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "Government Accountability Project",
+      "url": "https://whistleblower.org/press/whistleblower-discloses-faa-public-safety-concerns/"
+    },
+    {
+      "name": "NPR via KPBS",
+      "url": "https://www.kpbs.org/news/national/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk"
+    },
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/"
+    },
+    {
+      "name": "FedScoop",
+      "url": "https://fedscoop.com/faa-whistleblower-smart-ai-platform-safety-risks-disclosure/"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "FAA",
+    "AviationSafety",
+    "AirTrafficControl"
+  ]
+}
