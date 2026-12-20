@@ -1,0 +1,39 @@
+{
+ "id": "e559706e3cab",
+ "format": "single",
+ "story_title": "Broadcom agrees to backstop most funding for OpenAI's custom AI chip rollout",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-20/media/jal-cover.jpg",
+   "pos": "center top",
+   "headline": "Broadcom will backstop the [billions] behind OpenAI's [own chip]",
+   "swipe": false
+  }
+ ],
+ "caption": "Broadcom has agreed to stand behind most of the money OpenAI needs to roll out its first custom AI chip, according to the Financial Times.\n\nThe FT reported on December 20 that putting OpenAI's Jalapeño chip into data centers will take tens of billions of dollars of financing, and that Broadcom has agreed to backstop most of it, citing people familiar with the matter. Terms are not public and neither company has confirmed it.\n\nThe same report says lenders are getting tougher. In chip backed financings, some have asked for loan terms as short as three years instead of the usual five, and private capital firms want the debt fully repaid before the related lease runs out. The FT says OpenAI is on course to lose about 45 billion dollars this year.\n\nJalapeño was unveiled on June 24 as OpenAI's first Intelligence Processor, a chip built for running large language models. First deployments are planned for late 2026. It is the first step of a deal announced in October 2025 to deploy 10 gigawatts of OpenAI designed accelerators by the end of 2029.\n\nWhy it matters: Broadcom already backstops a 63 billion dollar rack financing for Anthropic, with up to about 43 billion dollars at risk. Chipmakers are now putting their own balance sheets behind the AI labs that buy their chips.\n\nIs this smart business or a growing risk? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/"
+  },
+  {
+   "name": "Financial Times via HuggingNews",
+   "url": "https://huggingnews.com/ai/openai-lenders-push-for-3-year-loan-terms-down-from-typical-5-a761c036"
+  },
+  {
+   "name": "Global Eye 24",
+   "url": "https://globaleye24.com/news/openai-faces-harsher-lender-demands-as-ai-financing-tightens-6247"
+  },
+  {
+   "name": "TIKR",
+   "url": "https://www.tikr.com/blog/broadcom-sinks-5-5-as-its-43-billion-anthropic-backstop-meets-an-intel-led-chip-rout"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "OpenAI",
+  "Broadcom",
+  "AIChips"
+ ]
+}
