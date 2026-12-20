@@ -1,0 +1,21 @@
+{
+  "id": "8ec2c7d51706",
+  "format": "single",
+  "story_title": "Former AI Safety Researcher Hospitalized, Ending 26-Day Hunger Strike at Anthropic HQ",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-20/media/anthropic-hq-howard-st.jpg",
+      "pos": "45% center",
+      "headline": "Hunger striker outside [Anthropic] ends a [26 day fast] in hospital",
+      "swipe": false
+    }
+  ],
+  "caption": "A hunger strike outside Anthropic's San Francisco headquarters has ended in hospital after 26 days without food.\n\nElliot Callender, a 22 year old former AI safety researcher, had protested for nearly four weeks outside the company's Howard Street offices since late November. On Friday, December 18, he paused the strike and went to hospital for cardiology and endocrinology care after an EKG showed what organisers called a worsening trend.\n\nThe activist group Stop the AI Race, which issued the press release, says he lost 28 pounds during the fast and that his body made the decision for him. People at his side described him as visibly weakened and at times too weak to sit upright. At least six supporters fasted beside him for a day or more.\n\nHis demand was specific: that Anthropic stop building AI that helps improve itself, a practice known as recursive self improvement, and that it warn users about the risks. Several AI labs, Anthropic included, have acknowledged that this approach could make it harder for humans to keep control of the technology. Anthropic has not publicly responded to the protest.\n\nWhy it matters: it is the second hunger strike at Anthropic's door in just over a year, and it lands in the same week that a senior Google DeepMind researcher quit over safety fears.\n\nIs protest like this the right way to slow the AI race? Share your view in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "KTVU FOX 2", "url": "https://www.ktvu.com/news/ai-safety-advocate-hospitalized-after-26-day-hunger-strike"},
+    {"name": "SFist", "url": "https://sfist.com/2026/12/19/former-ai-safety-researcher-hospitalized-ending-26-day-hunger-strike-at-anthropic-hq/"},
+    {"name": "Startup Fortune", "url": "https://startupfortune.com/hunger-striker-outside-anthropics-san-francisco-office-ends-25-day-fast-over-ai-safety/"}
+  ],
+  "hashtags": ["AI", "Anthropic", "AISafety", "Claude"]
+}
