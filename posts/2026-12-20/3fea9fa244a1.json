@@ -1,0 +1,52 @@
+{
+ "id": "3fea9fa244a1",
+ "format": "carousel",
+ "story_title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-20/media/chicane-hero.jpg",
+   "pos": "center center",
+   "headline": "This free tool feeds AI hackers [fake data] to [slow them down]"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-20/media/chicane-flow.jpg",
+   "text": "*Chicane* sits in front of a website and sends suspicious requests to a *decoy* instead of the real app."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-20/media/chicane-confirm.jpg",
+   "text": "In a lab test an AI agent got *5 success messages* for 5 edits. The real app received *none*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-20/media/chicane-traffic.jpg",
+   "text": "Over a week it checked *177,019 live requests* and added just *0.1 ms* at the median."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "A security startup has released a free tool that fights AI hacking agents by feeding them convincing fake data.\n\nManifold Security open sourced Chicane on December 17 under the Apache 2.0 license. Its CTO and cofounder Oleksandr Yaremchuk says the goal is simple: Chicane slows attackers down by giving their agents convincing decoys to explore.\n\nChicane runs as a reverse proxy in front of a website or API, on its own or with Envoy, NGINX or Traefik. Every request is checked against YAML rules. When one matches, Chicane answers with fictional pages and records, fakes a successful edit that never reaches the real app, or hands out a unique fake key that can later be traced back to the session that saw it. Teams roll it out in three modes: observe, shadow and verify.\n\nIn Manifold's lab, the open source Strix pentest agent running Claude Mythos 5.2 sent 27 requests to the test site with decoys on, down from 4,707. With GLM 5.3 the count fell from 288 to 120. In seven days of live traffic it checked 177,019 requests, logged 701 decoy hits and added 0.1 ms of median latency.\n\nThese are vendor numbers from single pairs of runs, and Manifold does not claim Chicane stops attacks, only that it slows them and reveals what attackers want. It is a layer on top of normal security, not a replacement.\n\nWhy it matters: as AI agents make hacking faster and cheaper, defenders are starting to turn the same speed against them.\n\nWould you put decoys in front of your own site? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Manifold Security",
+   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy"
+  },
+  {
+   "name": "explainx.ai",
+   "url": "https://explainx.ai/blog/manifold-chicane-open-source-decoy-proxy-ai-attacks-claimed-vs-verified-december-2026"
+  },
+  {
+   "name": "ai.info",
+   "url": "https://ai.info/news/manifold-chicane-open-source-ai-attack-decoy"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "CyberSecurity",
+  "OpenSource",
+  "AIAgents"
+ ]
+}
