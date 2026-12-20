@@ -1,0 +1,41 @@
+{
+  "id": "78042e271acb",
+  "format": "carousel",
+  "story_title": "Meta study finds AI agents set 388 math records but stall on classic problems",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-20/media/math-cover.jpg",
+      "pos": "center top",
+      "headline": "Meta study: AI agents set [388 math records] but fail the [classics]"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-20/media/math-title.jpg",
+      "text": "Meta researchers gave *Claude Code* and *Codex* 1,796 open entries from 13 public math tables."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-20/media/math-fig1.jpg",
+      "text": "One 90 minute session improved *34%* of neglected entries, but *0 of 50* classic benchmarks."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-20/media/math-graph.jpg",
+      "text": "Longer runs found a *73 vertex graph* that beats a record standing since *1998*."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-20/media/math-matrix.jpg",
+      "text": "They also found faster ways to multiply *seven small matrix shapes*, five of them unbeaten since *1971*."
+    },
+    {"layout": "end"}
+  ],
+  "caption": "A new study from Meta shows that today's public AI coding agents can set hundreds of new mathematics records, yet still make almost no progress on the famous problems that experts have attacked for decades.\n\nResearchers Tuyen Tran and Raffay Hamid ran a prospective audit in which Claude Code with Opus 5.5 and Codex with GPT 6.1 Sol tried to beat entries sampled at random from thirteen public tables of best known constructions in nine areas of mathematics, including error correcting codes, covering designs, circle packings and matrix multiplication. Every result was checked exactly by programs, rechecked with third party libraries and compared with the newest public records.\n\nThe agents set 388 new records. With one 90 minute session on each of 1,796 entries, they improved 34 percent of the least studied entries and 10 percent of the most studied ones. They improved none of 50 classic benchmarks chosen in advance, and sessions of 12 to 24 hours on well studied entries improved only one.\n\nLonger runs still broke long standing records: a 73 vertex graph of maximum degree 5 and diameter 3 that beats a record from 1998, and faster schemes for seven small matrix multiplication shapes, five of them where a 1971 construction had been the best known. Success was also predictable before the runs, with forecasts scoring an AUC of 0.83 and 0.84.\n\nThe lesson is that AI agents shine where records leave room for improvement, while the hardest problems still need new ideas, not just more compute. Would you trust AI to do real research? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Meta research paper on arXiv", "url": "https://arxiv.org/abs/2612.19445"},
+    {"name": "Crypto Briefing", "url": "https://cryptobriefing.com/meta-study-ai-agents-math-records/"},
+    {"name": "Science Underway", "url": "https://scienceunderway.com/articles/claude-code-and-codex-set-388-maths-records-but-rarely-crack-classic-problems"}
+  ],
+  "hashtags": ["AI", "Meta", "Mathematics", "ClaudeCode", "Codex"]
+}
