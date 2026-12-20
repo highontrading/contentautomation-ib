@@ -1,0 +1,23 @@
+{
+ "id": "487d98102fff",
+ "format": "carousel",
+ "story_title": "Anthropic study finds simple AI agents beat complex tools at spotting logic bugs",
+ "slides": [
+  {"layout": "cover", "img": "posts/2026-12-21/media/logic-cover.jpg", "pos": "center 30%",
+   "headline": "A [simple Claude agent] beats [fuzzers] at bug hunting"},
+  {"layout": "card", "img": "posts/2026-12-21/media/logic-fig1.jpg",
+   "text": "With no hints, plain *agentic code review* found *11 of 21* known logic bugs. Fuzzing and symbolic execution found *zero*."},
+  {"layout": "card", "img": "posts/2026-12-21/media/logic-fig2-pad.jpg",
+   "text": "Newer models do better: *Claude Mythos 5.2* found *15 of 21* blind, up from *1* for Sonnet 4.5."},
+  {"layout": "card", "img": "posts/2026-12-21/media/logic-fig3-pad.jpg",
+   "text": "The runs also turned up *316 other bugs*, plus new flaws in *macOS*, *Linux eBPF*, the *Rust compiler* and *Caliptra*."},
+  {"layout": "end"}
+ ],
+ "caption": "Anthropic's security researchers say the simplest AI setup is now the best one for finding a hard class of software bugs.\n\nIn a study from its Frontier Red Team, by Marius Fleischer, Alex Matrosov, Nicholas Carlini and Milad Nasr, Anthropic tested four ways of using Claude to find logic bugs: flaws where a program runs without crashing but quietly does the wrong thing. Classic tools such as fuzzers and sanitizers are good at memory bugs but struggle here, so this work has mostly needed human experts.\n\nThe benchmark was 21 real, already patched logic bugs in SQLite, zstd, brotli and image-png, disclosed between 2016 and 2026. With no hints, Claude Mythos 5 running inside a standard Claude Code agent rediscovered 11 of them, and informal correctness proofs found 8. LLM driven fuzzing and symbolic execution found none. Across nine Claude models, blind results rose from 1 bug for Sonnet 4.5 to 15 for Claude Mythos 5.2, and the trend holds on the nine bugs no model had memorized.\n\nThe experiments also surfaced 316 other bugs in older versions of those programs, with 127 now being reported. Anthropic says Claude also found new flaws: it independently caught a macOS root helper bug, CVE-2026-43783, that let any local user take over unprotected files, a firmware update flaw in the Caliptra chip security project, over a hundred soundness bugs in the Linux eBPF verifier and several dozen type safety issues in the Rust compiler. The disclosed ones are patched or being fixed.\n\nWhy it matters: Anthropic's advice to defenders is to start with the simple approach, and it expects future models to find logic bugs fully on their own.\n\nWould you let an AI agent review your codebase? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Anthropic", "url": "https://www.anthropic.com/research/finding-logic-bugs"},
+  {"name": "The Decoder", "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/"},
+  {"name": "Cryptonews.net", "url": "https://cryptonews.net/news/security/33926604/"}
+ ],
+ "hashtags": ["AI", "Anthropic", "Claude", "CyberSecurity", "AIAgents"]
+}
