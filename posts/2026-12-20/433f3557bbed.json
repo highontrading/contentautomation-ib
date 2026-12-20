@@ -1,0 +1,39 @@
+{
+ "id": "433f3557bbed",
+ "format": "single",
+ "story_title": "Jensen Huang opposes AI restrictions as Anthropic faces backlash over Claude limits",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-20/media/mitnc-readme.jpg",
+   "pos": "center top",
+   "headline": "Developers hit back at Anthropic with a [NO CLAUDE] [license]",
+   "swipe": false
+  }
+ ],
+ "caption": "Developers are answering Anthropic's new limits on AI research with an open source license that shuts the company out of their code.\n\nOn December 18, Anthropic cofounder Sam McCandlish said that starting with the next Opus model, Claude will refuse help with large language model pretraining research for all users by default. That covers pretraining data, tokenizers, model architectures, optimizers and scaling. Anthropic says it wants to stop models from quickly finding compute multipliers and admits some legitimate research will be blocked. Its own internal research models are not under the same limits, and that is the point critics keep coming back to.\n\nThe reply is MITNC, the MIT plus No Claude license, published on GitHub by The Shop. It gives everyone the usual MIT permissions except Anthropic, its affiliates, crawlers, training pipelines, products and internal research models. Its Hacker News thread passed 1,800 points, and a separate thread calling Anthropic a threat to scientific freedom passed 2,300.\n\nBig names joined in. Hugging Face CEO Clem Delangue called it \"a very bad decision that makes the world much more unsafe.\" Epic Games CEO Tim Sweeney called it a \"totally unhinged business practice.\" Elon Musk said the \"blast radius\" of the safeguards has been \"way too large,\" and Nvidia's AI account posted a Jensen Huang clip captioned \"Trying to restrict research confuses us,\" seen nearly 780,000 times.\n\nIt is the sharpest fight yet over whether a frontier lab can limit outsiders' research with its model while its own work goes on.\n\nWould you put a license like this on your code? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Anthropic",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "name": "MITNC license on GitHub",
+   "url": "https://github.com/the-shop/mitnc"
+  },
+  {
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50966598"
+  },
+  {
+   "name": "OfficeChai",
+   "url": "https://officechai.com/ai/elon-musk-nvidia-tim-sweeney-and-others-criticize-anthropics-policy-of-disallowing-ai-pretraining-research-in-future-models/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Anthropic",
+  "Claude",
+  "OpenSource"
+ ]
+}
