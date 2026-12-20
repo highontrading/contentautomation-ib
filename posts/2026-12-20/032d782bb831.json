@@ -1,0 +1,19 @@
+{
+  "id": "032d782bb831",
+  "format": "carousel",
+  "story_title": "Google DeepMind's Neel Nanda Walks Away From AI Research, Says Safety Efforts Aren't Keeping Up",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-20/media/nanda-cover.jpg", "pos": "center 20%", "headline": "Google DeepMind researcher quits and warns of an [AI Chernobyl]"},
+    {"layout": "card", "img": "posts/2026-12-20/media/deepmind-mission.jpg", "text": "Neel Nanda led Google DeepMind's *interpretability team* for *three years*, studying how AI models think."},
+    {"layout": "card", "img": "posts/2026-12-20/media/nanda-close.jpg", "text": "He says one way to *monitor AI reasoning* may stop being reliable in *6 to 12 months*."},
+    {"layout": "card", "img": "posts/2026-12-20/media/metr-logo.jpg", "text": "He is joining *METR*, a nonprofit that tests frontier AI models for *catastrophic risks*."},
+    {"layout": "end"}
+  ],
+  "caption": "Neel Nanda, who led the interpretability team at Google DeepMind for three years, has resigned and is warning that the AI industry is heading toward what he calls an \"AI Chernobyl\".\n\nNanda announced his departure on X on December 18 and explained his reasons in an interview and an opinion piece in The Guardian. His view is that the field is not on track to solve AI safety or interpretability in time, so he is shifting his focus to \"buying us time\". He wrote that \"the whole industry is doing something very risky in broad daylight that everyone can see.\"\n\nInterpretability is the research that tries to understand how AI models reach their decisions. Nanda says models are getting better at hiding their thinking, planning and deception, and he estimates researchers have six to 12 months before one method used to monitor AI reasoning can no longer be relied on. He also worries about AI agents going rogue and targeting infrastructure such as power grids.\n\nHe is not calling for a full stop, only for slower development so safety research, regulation and public pressure can catch up. He told The Guardian he is not a whistleblower and is not leaving because Google is doing substantial secret harm. Google declined to comment. He now joins METR, a California nonprofit that evaluates frontier AI systems for catastrophic risks.\n\nHe is the second senior Google engineer to quit over concerns about AI in recent months, a sign that pressure from inside the labs is growing.\n\nShould AI labs slow down to give safety research time? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "The Times of Israel and AP", "url": "https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl/"},
+    {"name": "ThePrint", "url": "https://theprint.in/tech/ai-chernobyl-google-deepmind-researcher-neel-nanda-quits-says-industry-doing-something-very-risky/3131351/"},
+    {"name": "METR", "url": "https://metr.org/"}
+  ],
+  "hashtags": ["AI", "GoogleDeepMind", "AISafety", "NeelNanda"]
+}
