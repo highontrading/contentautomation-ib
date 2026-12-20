@@ -1,0 +1,41 @@
+{
+  "id": "253672ff1e2c",
+  "format": "carousel",
+  "story_title": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture",
+  "slides": [
+    {
+      "layout": "cover",
+      "img": "posts/2026-12-20/media/bsd-cover.jpg",
+      "pos": "center top",
+      "headline": "OpenAI's AI claims a proof of a [$1 million] [Millennium Prize] problem"
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-20/media/bsd-abstract.jpg",
+      "text": "An *896 page* paper claims that every elliptic curve's rank matches what its *L function* predicts."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-20/media/bsd-rh.jpg",
+      "text": "Companion papers claim the *Riemann hypothesis* for these curves and finite *Tate Shafarevich groups*."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-20/media/bsd-sha.jpg",
+      "text": "Each result used about *3 hours* of ChatGPT Pro thinking from an *unreleased model*."
+    },
+    {
+      "layout": "card",
+      "img": "posts/2026-12-20/media/bsd-page3.jpg",
+      "text": "No mathematician has *verified it yet*, and the full formula is *still open*."
+    },
+    {"layout": "end"}
+  ],
+  "caption": "OpenAI says an unreleased internal AI model has produced a proof of the rank part of the Birch and Swinnerton Dyer conjecture, one of the seven Millennium Prize Problems that each carry a 1 million dollar award from the Clay Mathematics Institute.\n\nThe claim arrived on December 19 as four new manuscripts in OpenAI's public math repository on GitHub. The main paper, \"On the Birch and Swinnerton Dyer Conjecture for elliptic curves over Q\", runs to 896 pages and argues that for every elliptic curve over the rational numbers, the rank of its group of rational points equals the order of vanishing of its L function at 1.\n\nCompanion papers claim the Riemann hypothesis for these curves and their symmetric powers, finiteness of Tate Shafarevich groups for every abelian variety over a number field, and the Tate conjecture for divisors in positive characteristic. OpenAI says each result used about three hours of ChatGPT Pro thinking compute, and Lean formal proofs cover the rank identity and the main finiteness results.\n\nThere are important limits. The paper does not determine the leading coefficient of the full formula in general, OpenAI warns that unformalized results could have issues, and it defers to mathematicians on credit. Clay only considers a solution two years after publication and with broad acceptance.\n\nIf it survives expert review, it would rank among the biggest results in modern number theory. Do you think AI will win a Millennium Prize? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "OpenAI Math Repository", "url": "https://github.com/openai/math/blob/main/history.md"},
+    {"name": "Unite.AI", "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/"},
+    {"name": "Clay Mathematics Institute", "url": "https://www.claymath.org/millennium-problems/rules/"}
+  ],
+  "hashtags": ["AI", "OpenAI", "Mathematics", "MillenniumPrize"]
+}
