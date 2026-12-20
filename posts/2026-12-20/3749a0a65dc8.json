@@ -1,0 +1,24 @@
+{
+  "id": "3749a0a65dc8",
+  "format": "reel",
+  "story_title": "Meta Launches Muse Glimmer 1.5 to Run AI Agents Offline",
+  "slides": [
+    {
+      "layout": "reel",
+      "text": "Meta's free *Muse Glimmer 1.5* runs AI coding agents on *one consumer GPU*.",
+      "clip": {
+        "src": "https://dev.meta.ai/media/1460",
+        "start": 2,
+        "seconds": 40,
+        "audio": false
+      }
+    }
+  ],
+  "caption": "Meta has released Muse Glimmer 1.5, a free open weight AI model built to run capable coding and computer agents on a single consumer GPU or a Mac.\n\nMeta Superintelligence Labs published the model on December 18 under the Apache 2.0 license, which allows commercial use. It is a dense model of about 30 billion parameters that reads text, images and video and writes text. Its context window grows to one million tokens, up from 128,000 in version 1.0, and Meta says it is designed for always on agents with reliable tool calling, persistent state across restarts and self managed memory.\n\nThe jump over version 1.0 is large. On Meta's own table, DeepSWE rises from 4.4 to 74.1 and OSWorld from 1.9 to 32.1. Artificial Analysis gives it 31 on its Intelligence Index, first among open weight models of its size, against 6 for Glimmer 1.0. Meta also trained 4 bit versions that lose only 1.3 to 2.0 percent accuracy on average, and reports about 258 tokens per second on an RTX 5090.\n\nAnyone can download the weights today. Meta says 24 GB cards such as the RTX 4090 and 32 GB setups such as M4 or M5 Macs are enough, and it ships an open source local engine called muse inference that needs no API key. Meta is not hosting the model on its own API at launch, and support in tools like vLLM is still landing.\n\nThis puts agent level AI on a personal machine, with private data that never leaves the device.\n\nWould you run an AI agent fully on your own computer? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "Meta AI", "url": "https://dev.meta.ai/models/muse-glimmer"},
+    {"name": "Artificial Analysis", "url": "https://artificialanalysis.ai/models/muse-glimmer-1-5"},
+    {"name": "MACCUS", "url": "https://maccus.fr/en/meta-muse-glimmer-1-5/"}
+  ],
+  "hashtags": ["AI", "Meta", "MuseGlimmer", "OpenSource", "LocalAI"]
+}
