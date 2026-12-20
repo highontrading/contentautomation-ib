@@ -1,0 +1,31 @@
+{
+ "id": "77016713f474",
+ "format": "single",
+ "story_title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-21/media/chalamet-snl.jpg",
+   "pos": "44% center",
+   "headline": "Timothée Chalamet ends SNL with a plea for [AI guardrails]",
+   "swipe": false
+  }
+ ],
+ "caption": "Timothée Chalamet used the final moments of Saturday Night Live to send a message to the people building artificial intelligence: put guardrails on it.\n\nChalamet was hosting SNL for the fourth time while promoting Dune: Part Three. During the goodnights, the closing segment where the host thanks the audience, he went off script and turned to AI. TechCrunch described the moment as apparently unscripted.\n\nHe opened by admitting he is no expert and claims no moral high ground. He said the people who do study AI are saying we need guardrails, and he asked those who are actually in power over the technology to put them in place. He ended with a blunt line, saying we don't all want to die, which he delivered with an expletive. The studio reaction was mixed, with scattered cheers.\n\nThe moment did not come out of nowhere. Earlier this season SNL lampooned tech leaders in sketches about Nvidia CEO Jensen Huang and Anthropic CEO Dario Amodei, and the Dune story itself is built around a past war against thinking machines. Clips of the speech spread quickly on social media, and one former Anthropic researcher who shared it wrote that AI extinction risk has breached containment.\n\nWhy it matters: AI safety has mostly been argued by researchers, executives and lawmakers. When one of the biggest stars in the world raises it on live network television, the debate reaches an audience that rarely follows AI news.\n\nShould celebrities speak up on AI safety? Share your view in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+  },
+  {
+   "name": "Business Insider via Yahoo",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/timoth-e-chalamet-goes-off-163646050.html"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "AISafety",
+  "SNL",
+  "TimotheeChalamet"
+ ]
+}
