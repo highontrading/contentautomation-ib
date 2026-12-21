@@ -1,0 +1,39 @@
+{
+ "id": "db68b843dcc9",
+ "format": "single",
+ "story_title": "Meituan launches new Xiaomei personal agent app with AI Wallet",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-21/media/meituan-rider.jpg",
+   "pos": "42% center",
+   "headline": "Meituan gives its AI agent a [wallet] to [shop for you]",
+   "swipe": false
+  }
+ ],
+ "caption": "Meituan, the Chinese food delivery and local services giant, has relaunched its AI assistant Xiaomei as a personal agent that can now pay for things on your behalf.\n\nThe new Xiaomei app went live on December 21 as a free download on iOS and Android. Meituan says it is rebuilt on a Personal Agent architecture with persistent memory of your habits, awareness of what you are doing, and the ability to carry out tasks over time.\n\nHow it works: Xiaomei plugs into Meituan's nationwide network of stores covering food delivery, instant retail, travel, hotels and pharmacy. In one chat it can compare prices, claim coupons, place the order, pay and track delivery. With permission granted item by item, it can also read your calendar, reminders, email and health apps, and it supports real time voice calls.\n\nThe headline feature is the AI Wallet. Users top up a separate balance and set per order and periodic budgets, allowed merchants and an expiry date. Reports say the total limit starts at 500 yuan, about 70 dollars, with password free payment off by default. Chat content can never raise the limits, a separate risk review checks every payment, anything over the limit needs a second confirmation, and every action is logged.\n\nWhy it matters: Meituan is handing an AI agent real spending power inside a mass market app, and it builds the guardrails around the money rather than the chat.\n\nWould you let an AI agent spend your money within a fixed budget? Tell us in the comments and follow for daily AI news.\n\nPhoto: Kristoffer Trolle, CC BY 4.0, via Wikimedia Commons.",
+ "sources": [
+  {
+   "name": "IT Home",
+   "url": "https://www.ithome.com/1/044/998.htm"
+  },
+  {
+   "name": "Phoenix Tech",
+   "url": "https://tech.ifeng.com/c/8z2Db6qktcl"
+  },
+  {
+   "name": "Pandaily",
+   "url": "https://pandaily.com/meituan-xiaomei-personal-agent-app-ai-wallet-budgeted-ordering"
+  },
+  {
+   "name": "Sina Finance",
+   "url": "https://finance.sina.com.cn/tob/2026-12-21/doc-inkewkkw8629433.shtml"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "AIAgents",
+  "Meituan",
+  "AgenticCommerce"
+ ]
+}
