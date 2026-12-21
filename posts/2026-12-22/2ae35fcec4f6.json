@@ -1,0 +1,53 @@
+{
+ "id": "2ae35fcec4f6",
+ "format": "carousel",
+ "story_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-22/media/cyber62-hero.jpg",
+   "pos": "center top",
+   "headline": "OpenAI's new AI turns [Chrome flaws] into exploits [82.7%] of the time"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-22/media/cyber62-og.jpg",
+   "text": "*GPT-6.2 Cyber* finds software flaws, builds *working exploits* and *patches the bugs* behind them."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-22/media/cyber62-bench.jpg",
+   "text": "In OpenAI's tests on known Chrome flaws, it scored *82.7%*. Gemini Titanium scored *63.5%*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-22/media/cyber62-router.jpg",
+   "text": "Given a popular router's firmware, it found a flaw that could give an attacker in *Wi-Fi range* *full control*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-22/media/cyber62-gym.jpg",
+   "text": "Extra security protections barely slowed it: success fell from *78.3%* to *75.4%*. Only *vetted teams* get access."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "OpenAI has released GPT-6.2 Cyber, its strongest model yet for finding software flaws, building working exploits and patching the bugs behind them. It is going first to a select group of vetted defenders.\n\nOn ExploitBench Plus, which tests whether a model can turn a known vulnerability into code execution inside Chrome's renderer, OpenAI reports a success rate of 82.7 percent. The company lists GPT-6.3 Astra at 71.2 percent, Gemini Titanium at 63.5 percent and Claude Mythos 5.2 at 36.5 percent. These are OpenAI's own published results.\n\nThe model can also study compiled software and firmware without the source code. In one case, OpenAI says it wrote a firmware patch for a router and confirmed on the device that the original exploit no longer worked. In another, it chained six vulnerabilities in a network security appliance to gain root access. OpenAI says it notified the vendor privately.\n\nGPT-6.2 Cyber is available to select Daybreak Red customers, including through Amazon Bedrock. All Daybreak Red customers get GPT-6.3 Astra with fewer refusals, and more Daybreak Blue members are being invited to test GPT-6 Astra and GPT-6.1 Sol. OpenAI has not said what the new model will cost.\n\nThe same skills that help defenders could help attackers, so OpenAI says it has tightened account security, misuse monitoring and blocks on high risk activity, even for approved users.\n\nShould AI this capable stay limited to vetted teams? Share your view in the comments.",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "OpenAI",
+  "CyberSecurity",
+  "GPT62Cyber"
+ ]
+}
