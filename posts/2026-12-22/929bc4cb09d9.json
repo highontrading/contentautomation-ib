@@ -1,0 +1,14 @@
+{
+ "id": "929bc4cb09d9",
+ "format": "reel",
+ "story_title": "Meta wants your AI assistant to make plans with your friends' AI assistants",
+ "slides": [{"layout": "reel", "text": "Your *AI agent* can now talk to your *friend's AI agent* and make plans for you.",
+  "clip": {"src": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4", "start": 0, "seconds": 15, "audio": true}}],
+ "caption": "Meta has launched Muse Network, which lets your personal AI agent talk directly to the AI agents of people you trust and sort out plans for you.\n\nMeta announced it on December 21 as an addition to Muse, its personal AI agent. Say you want dinner with a friend next week. Your Muse asks your friend's Muse which evenings are free, checks your calendar and comes back to both of you with options. Their Muse never needs to see your calendar.\n\nTo start, open the Network tab in the side menu of the Muse app, or ask Muse to send an invite. The other person has to accept, and either side can end the connection at any time. Meta suggests using it for school pickups, group trips, birthday dinners and work projects.\n\nPrivacy is the big question. Meta says the agents talk over a direct encrypted channel, with no messaging server in the middle. You set what your Muse may share with each person, you can read the full conversation, and by default it asks before sharing other private information. Meta also says it designed the system on the assumption that another agent could try to mislead yours.\n\nMeta says Muse Network will be available everywhere Muse is, and that it will also come to WhatsApp. It gave no date for WhatsApp. Spaces, the small apps Muse builds for you, can now be shared too.\n\nWhy it matters: AI assistants have mostly worked for one person at a time. This is an early step toward agents that deal with each other on our behalf.\n\nWould you let your AI make plans with a friend's AI? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Meta", "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"},
+  {"name": "Muse", "url": "https://muse.ai/blog/how-we-built-muse-network"},
+  {"name": "The Next Web", "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans"},
+  {"name": "9to5Mac", "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"}],
+ "hashtags": ["AI", "Meta", "MuseAI", "AIAgents", "WhatsApp"]
+}
