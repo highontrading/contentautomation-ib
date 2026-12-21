@@ -1,0 +1,25 @@
+{
+ "id": "7c472be80200",
+ "format": "carousel",
+ "story_title": "AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out",
+ "slides": [
+  {"layout": "cover", "img": "posts/2026-12-21/media/instinct-phone.jpg", "pos": "50% center",
+   "headline": "Amazon lets an [outside AI agent] into its store [for the first time]"},
+  {"layout": "card", "img": "posts/2026-12-21/media/instinct-chat.jpg", "pos": "center 30%",
+   "text": "Ask *Instinct* for help shopping and it now shows picks from *Amazon's catalog* right in your texts."},
+  {"layout": "card", "img": "posts/2026-12-21/media/instinct-screens.jpg", "pos": "center",
+   "text": "The two AIs talk through Amazon's *Shopping MCP*. No Amazon login or account linking is needed to browse."},
+  {"layout": "card", "img": "posts/2026-12-21/media/instinct-handoff.jpg", "pos": "center",
+   "text": "Checkout stays with Amazon: a link hands you to *Alexa for Shopping* in the Amazon app or website."},
+  {"layout": "card", "img": "posts/2026-12-21/media/instinct-phone.jpg", "pos": "center 40%",
+   "text": "It is the *first shopping deal* Amazon has made with an outside AI platform, after it *blocked Meta's Muse*."},
+  {"layout": "end"}
+ ],
+ "caption": "Amazon has opened its store to an outside AI agent for the first time, striking a shopping deal with the personal assistant Instinct.\n\nAnnounced on December 21, the partnership means that when Instinct users ask for shopping help, the assistant shows product recommendations from Amazon's store, supplied by Amazon's own Alexa for Shopping. Instinct is a San Francisco startup founded last year by CEO Noah Shinn. It started as a text based assistant and launched an app earlier this month.\n\nUnder the hood, the two agents talk to each other through what Amazon calls its Shopping Model Context Protocol. Instinct combines what it knows about each user with Amazon's selection of hundreds of millions of products. No setup is needed, and shoppers do not have to log in or link an Amazon account to browse. When they are ready to buy, Instinct gives them a link to continue in the Amazon app or website, where checkout happens. Recommendations may include sponsored Amazon ads.\n\nThe feature is live now for all Instinct users in the United States on iMessage and RCS. Financial terms were not disclosed.\n\nWhy it matters: Amazon has blocked dozens of outside AI agents, including Meta's Muse and ChatGPT, from showing its products. This deal shows the terms Amazon will accept: outside agents can recommend, but Amazon keeps the checkout and the customer.\n\nWould you let an AI agent do your shopping? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Amazon", "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"},
+  {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"},
+  {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"}
+ ],
+ "hashtags": ["AI", "Amazon", "Instinct", "AIAgents", "AlexaForShopping"]
+}
