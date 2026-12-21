@@ -1,0 +1,23 @@
+{
+  "id": "05b3e0617da1",
+  "format": "reel",
+  "story_title": "The next generation of game development",
+  "slides": [
+    {
+      "layout": "reel",
+      "text": "OpenAI's *GPT-Ada* built a game where *everything breaks apart* in just two weeks.",
+      "clip": {
+        "src": "https://cdn.openai.com/ctf-cdn/9a996f82-281c-4bc5-a26c-28a329acef6f/3c1af2dacf3b726847c06b2b3cceddea.mp4",
+        "start": 0,
+        "seconds": 38
+      },
+      "audio": true
+    }
+  ],
+  "caption": "OpenAI says its unreleased GPT-Ada model can now build fully editable 3D game worlds, and it has made two playable games to prove it.\n\nThe company shared the work today in a post titled The next generation of game development. GPT-Ada is the first model offered through OpenAI Voyager, the early access program for select companies and research organizations. OpenAI says the model handles much of the technical work while artists keep control of animation, lighting and expression.\n\nThe first project is CRITTERZ, made with the studios Native Foreign and Amersia. Using footage and concept art from their animated film, GPT-Ada recreated its island and characters and animated them in new situations. A custom tool built in Codex, called Character Studio, lets artists adjust eyebrows, eyelids and mouth shapes one by one. The second is Bite Size Town, an original OpenAI game made in Unreal Engine 5.9 with advice from Epic Games. You start as a stapler and grow by biting objects until the whole house fits in your jaws.\n\nThe numbers: a small team built it in about two weeks, with around 600 objects that each break apart in their own way. One wooden duck with 16 large chunks and 37 smaller fragments took GPT-Ada about four hours, work OpenAI says could take an artist a full week.\n\nCRITTERZ is available now as a research preview for Mac and Windows, about 1.8 GB. Bite Size Town is coming soon. Studios can register interest in Voyager to try the models in Codex. No pricing has been published.\n\nWhy it matters: building scenes and assets is one of the slowest and most expensive parts of making games. As Epic Games COO Daniel Vogel put it, \"We're getting to a point where there are no more crazy ideas.\"\n\nWould you play a game built mostly by AI? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "OpenAI", "url": "https://openai.com/index/next-generation-game-development/"},
+    {"name": "Blockchain.News", "url": "https://blockchain.news/news/openai-gpt-ada-game-development"}
+  ],
+  "hashtags": ["AI", "OpenAI", "GPTAda", "GameDev", "UnrealEngine"]
+}
