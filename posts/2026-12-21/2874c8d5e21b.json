@@ -1,0 +1,19 @@
+{
+  "id": "2874c8d5e21b",
+  "format": "video_carousel",
+  "story_title": "Introducing OpenAI Voyager",
+  "slides": [
+    {"layout": "cover", "img": "posts/2026-12-21/media/openai-voyager-robot.jpg", "pos": "center center", "headline": "OpenAI opens its [unreleased] new model to a [select few]"},
+    {"layout": "video", "text": "GPT-Ada designed *RISC-V CPU cores* that averaged *5x the throughput* of a reference core.", "clip": {"src": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/fc623c3f-e2ca-4842-83a2-8f86c1d59ed0.d3f3bcb4.mp4", "start": 0, "seconds": 9}},
+    {"layout": "video", "text": "A robot went from missing *12 of 59 notes* to playing *all 59* in under 20 minutes of practice.", "clip": {"src": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/2bc8a91f-98f7-4eca-85e4-363b290daab1.ffcd001e.mp4", "start": 40, "seconds": 12}},
+    {"layout": "video", "text": "It built a *rally car scene in Blender*, with physics that checks each tire *480 times a second*.", "clip": {"src": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/b272b37d-14b1-4f75-911e-8b82eb371392.c24ae2af.mp4", "start": 0, "seconds": 10}},
+    {"layout": "video", "text": "It also designs *circuit boards*, scoring *more than double* rival frontier models on Diode's PCB Gym.", "clip": {"src": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/12910453-bcce-4538-beca-6ec08f33a420.8ca80880.mp4", "start": 0, "seconds": 10}},
+    {"layout": "end"}
+  ],
+  "caption": "OpenAI has launched Voyager, a gated program that gives a small group of companies and research organizations early access to GPT-Ada, an unreleased frontier model.\n\nGPT-Ada is the first model offered through Voyager. Approved partners can use it in Codex, through the OpenAI API and on partner platforms. Access is granted per use case: some partners work with the model directly, while in other cases OpenAI researchers run experiments for them on models still in development. Early partners include AMD, Shopify, Epic Games, Higgsfield and Diode Computers.\n\nIn OpenAI's own tests on chip design, passing RISC-V CPU designs averaged 5 times the estimated throughput of a reference core, against 2.1 times for GPT-6.3 Astra. Agents using GPT-Ada raised GPT-6.3 Astra throughput in Codex by more than 30 percent. In robotics, a robot went from missing 12 of 59 notes on a piano piece to playing all 59 in under 20 minutes. One engineer built a JavaScript engine in two days, with about 70 agents writing over 375,000 lines of code and tests, and the engine passed over 98 percent of 99,162 conformance tests.\n\nNo pricing has been published. Axios reports that some deals for unreleased models discussed by OpenAI and Anthropic run into nine figures.\n\nWhy it matters: OpenAI says GPT-Ada reaches the Critical cybersecurity level in its Preparedness Framework, which is why the rollout is limited. The most capable AI is starting to reach select partners first, before the public.\n\nShould the strongest models be sold to a few partners first? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {"name": "OpenAI", "url": "https://openai.com/index/voyager"},
+    {"name": "The Next Web", "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios"}
+  ],
+  "hashtags": ["AI", "OpenAI", "GPTAda", "Voyager", "Codex"]
+}
