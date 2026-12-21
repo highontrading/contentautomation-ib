@@ -1,0 +1,70 @@
+{
+ "id": "a9a0830cd796",
+ "format": "carousel",
+ "story_title": "GPT-Ada helps physicists make progress on decades-old problems",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-22/media/hubble-xdf.jpg",
+   "pos": "center",
+   "headline": "[GPT-Ada] helps physicists tackle [decades old] problems"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-22/media/ada-cover.jpg",
+   "pos": "center",
+   "text": "*GPT-Ada*, the first model in OpenAI's *Voyager* program, helped write *two new physics preprints*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-22/media/ada-paper-desitter.jpg",
+   "pos": "center",
+   "text": "Cosmology: a *simpler model* of the universe's *accelerating expansion* in M theory."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-22/media/ada-casimir.jpg",
+   "pos": "center",
+   "text": "The AI helped design *stability checks* and ran the *numerical calculations*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-22/media/ada-paper-lattice.jpg",
+   "pos": "center",
+   "text": "Particle physics: a *proof of principle* for simulating the *Standard Model* in real time."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "OpenAI says its unreleased GPT-Ada model has helped physicists make real progress on two problems that have resisted solutions for decades.\n\nOn December 21, OpenAI published two theoretical physics preprints produced with GPT-Ada, the first model offered through its new Voyager partner program. The authors credit the model with generating candidate constructions, proofs and numerical code, not with independent discoveries.\n\nThe first paper, by G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba, presents what OpenAI calls the simplest model yet of stable, accelerating cosmic expansion in M theory, a leading approach to uniting gravity and quantum mechanics. It builds on the 1998 discovery that the universe is speeding up, and uses the Casimir force from quantum fluctuations to keep the extra dimensions small. GPT-Ada helped combine ideas from several research groups, design stability checks and run the calculations.\n\nThe second paper, by Nathaniel Craig of UC Santa Barbara, tackles a problem lattice physicists have worked on for more than 50 years: putting the full Standard Model on a grid without unwanted mirror particles. GPT-Ada produced a proof that carefully designed interactions can remove them at low energies, a proof of principle for real time simulation.\n\nWhy it matters: if the results hold up, this is one of the strongest cases so far of AI contributing to frontier science. Both papers are not yet peer reviewed, and Silverstein and Craig also list OpenAI as an affiliation.\n\nWould you trust an AI coauthor on a physics paper? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "url": "https://openai.com/index/gpt-ada-physics/"
+  },
+  {
+   "name": "arXiv preprint",
+   "url": "https://arxiv.org/abs/2612.30255"
+  },
+  {
+   "name": "Nathaniel Craig preprint",
+   "url": "https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf"
+  },
+  {
+   "name": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/openais-gpt-ada-helps-physicists-on-decades-old-problems"
+  },
+  {
+   "name": "Image: NASA, ESA",
+   "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001651"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "OpenAI",
+  "GPTAda",
+  "Physics",
+  "AIforScience"
+ ]
+}
