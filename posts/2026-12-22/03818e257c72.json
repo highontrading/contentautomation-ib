@@ -1,0 +1,38 @@
+{
+  "id": "03818e257c72",
+  "format": "reel",
+  "story_title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+  "slides": [
+    {
+      "layout": "reel",
+      "text": "None of this was filmed. *Claude Opus 5.6* made it with *code and 3D software*.",
+      "clip": {
+        "src": "https://assets.claude.com/56f152ed1cfec9bdf8a3d724d41d9d93144bb199.mp4",
+        "start": 0,
+        "seconds": 37.5
+      }
+    }
+  ],
+  "caption": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, and the video above was made by Opus 5.6 writing simulations and using 3D software. Nothing in it was filmed.\n\nThe company announced both models on December 21, about three months after version 5.5. Anthropic says Opus 5.6 is much better at vision and spatial tasks such as simulations, front end design and 3D models. It is not a video model. It creates scenes like this water balloon, milk splash, match and popcorn by writing software.\n\nIn Anthropic's published results, Opus 5.6 scores 57.6 percent on the FrontierCode 2.0 coding test, against 47.3 percent for Opus 5.5. It does not lead everywhere: Gemini 4 Neon stays ahead on business workflows, 71 percent to 63 percent.\n\nBoth models are available now. Sonnet 5.6 is the new default on the free Claude plan, and paid plans get both. API prices are unchanged: Opus costs $4 per million input tokens and $20 per million output tokens, and Sonnet costs $2 and $10. A new feature called 3D Builds lets users describe an object, refine the model and export it for 3D printing.\n\nThere is a debate too. Opus 5.6 blocks requests about pretraining large language models, and The Verge reports that critics see this as a way to hold back competitors. Anthropic says the reason is safety.\n\nWhy it matters: work that once needed a 3D artist and simulation tools can now start from a written request.\n\nCould you tell this was made with code? Tell us in the comments and follow for daily AI news.",
+  "sources": [
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-opus-5-6"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    }
+  ],
+  "hashtags": [
+    "AI",
+    "Anthropic",
+    "Claude",
+    "ClaudeOpus",
+    "3DDesign"
+  ]
+}
