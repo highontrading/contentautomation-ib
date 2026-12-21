@@ -1,0 +1,60 @@
+{
+ "id": "79db0c98f610",
+ "format": "carousel",
+ "story_title": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-21/media/nscale-site.jpg",
+   "pos": "50% center",
+   "headline": "Part of Anthropic's [$45 billion] data centre [collapsed] in high winds"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-21/media/nscale-site.jpg",
+   "pos": "50% 45%",
+   "text": "High winds brought down part of a *steel frame* at Nscale's West Virginia campus, damaging a *mobile crane* and *two forklifts*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-21/media/nscale-logo.jpg",
+   "pos": "center",
+   "text": "Days later Nscale *paused construction* while it seeks full financing. It expects work to restart in *early 2027*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-21/media/anthropic-logo.jpg",
+   "pos": "center",
+   "text": "Anthropic's compute deal at the site is worth about *$45 billion*, and Nscale reportedly has until *February* to secure funding."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "Part of the giant data centre that Nscale is building for Anthropic in West Virginia collapsed in high winds in early December, according to the Financial Times.\n\nThe FT, in a report published on December 21 and carried by Reuters, said a portion of the steel framework of a building at the Monarch Compute Campus in Mason County came down. The fall damaged construction equipment, including a mobile crane and at least two forklifts. Reports say no one was injured. Reuters said it could not independently verify the report, and Nscale declined to comment to the FT.\n\nThe collapse came days before Nscale halted work at the site. The British AI cloud company says it has paused construction while it seeks full project financing and expects building to resume in the first quarter of 2027. It has called reports that it is selling the site false.\n\nThe stakes are large. Anthropic's agreement for dedicated compute at Monarch is valued at about 45 billion dollars, and according to the FT, Anthropic has set a February deadline for Nscale to secure financing for the data centre and its chips. Earlier in the year, flooding near the site damaged neighbouring properties and led regulators to temporarily halt construction in September. Nscale blamed heavy rainfall.\n\nWhy it matters: AI labs are betting tens of billions on new data centres, and any delay can slow how fast new models arrive.\n\nCan the AI build out keep pace with demand? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Reuters, citing the Financial Times",
+   "url": "https://www.streetinsider.com/Reuters/Nscales+data+centre+for+Anthropic+suffered+partial+collapse+days+before+work+halt,+FT+reports/27497984.html"
+  },
+  {
+   "name": "Global Banking and Finance Review",
+   "url": "https://www.globalbankingandfinance.com/nscales-data-centre-anthropic-suffered-partial-collapse-days/"
+  },
+  {
+   "name": "Lets Data Science",
+   "url": "https://letsdatascience.com/news/nscales-west-virginia-data-centre-reportedly-partly-collapse-88cb43a3"
+  },
+  {
+   "name": "West Virginia Public Broadcasting",
+   "url": "https://wvpublic.org/story/energy-environment/mason-county-data-center-reportedly-nets-muli-billion-dollar-client/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Anthropic",
+  "Nscale",
+  "DataCenter",
+  "AIInfrastructure"
+ ]
+}
