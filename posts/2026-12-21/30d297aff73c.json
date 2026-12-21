@@ -1,0 +1,66 @@
+{
+ "id": "30d297aff73c",
+ "format": "carousel",
+ "story_title": "Earendil releases Pi Roam, an open-source agentic operating system",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-21/media/piroam-anywhere.jpg",
+   "pos": "42% center",
+   "headline": "Pi's makers raise [$25 million] for an [agentic operating system]"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-21/media/piroam-hero.jpg",
+   "pos": "center",
+   "text": "Ask *Pi Roam* to build an app and it writes one as a *plugin*, from an inbox sorter to a game."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-21/media/piroam-roles.jpg",
+   "pos": "center 30%",
+   "text": "It is *multiplayer*: invite people and agents by link, with roles from *Viewer* to *Admin*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-21/media/piroam-handoff.jpg",
+   "pos": "center",
+   "text": "It runs on a *machine you control* and opens in any *browser*, on desktop or phone."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-21/media/piroam-craft.jpg",
+   "pos": "center",
+   "text": "It is a free *public alpha*. There is *no sandbox* yet, so agents have full access to the machine."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "The team behind Pi, one of the most popular open source AI agent harnesses, has launched Pi Roam and raised a 25 million dollar seed round.\n\nVienna based Earendil, a public benefit corporation led by CEO Colin Daymond Hanna and cofounder Armin Ronacher, announced both on December 21. The seed round was led by USV, Accel and Balderton, with angels including Shopify CEO Tobi Lutke and OpenClaw creator Peter Steinberger.\n\nEarendil calls Pi Roam an agentic operating system. It runs on a computer you control and is reached from a desktop app or any web browser, on a laptop or a phone. Everything inside it is a plugin, including the default coding agent, and the agent can write new plugins on request, such as an issue tracker, a calendar or a small game. Roam is built for groups: people can watch a session live, join through a link without an account, and get roles from Viewer to Admin.\n\nRoam is a public alpha and is fully open source. The Mac app is the main option, Windows is experimental and Linux works through the browser. Earendil warns there is no sandboxing yet, so agents have full access to the host machine. Its optional Radius service, which lets you reach your Roam from anywhere, is free during the alpha.\n\nWhy it matters: Pi is already used or integrated by companies such as DeepSeek, Cloudflare, NVIDIA, Salesforce and Hugging Face. Roam moves it from a single developer tool to a shared, always on workspace for teams and their agents.\n\nWould you run your own agent operating system at home? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Earendil",
+   "url": "https://earendil.com/posts/announcing-roam-and-seed/"
+  },
+  {
+   "name": "Earendil: Pi Goes Roaming",
+   "url": "https://earendil.com/posts/pi-roam/"
+  },
+  {
+   "name": "Pi Roam",
+   "url": "https://pi.dev/roam"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "AIAgents",
+  "OpenSource",
+  "PiRoam",
+  "Earendil"
+ ]
+}
