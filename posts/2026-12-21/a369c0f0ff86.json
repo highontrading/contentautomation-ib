@@ -1,0 +1,21 @@
+{
+ "id": "a369c0f0ff86",
+ "format": "single",
+ "story_title": "US Senate passes new chip export controls",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-21/media/senate-chips.jpg",
+   "pos": "center center",
+   "headline": "US Senate votes to lock China out of [top AI chips]",
+   "swipe": false
+  }
+ ],
+ "caption": "The US Senate has passed what supporters call the strongest package of AI chip export controls ever, and it now heads to the House.\n\nThe bill, S.6088, the Export Controls Modernization Act, passed by unanimous consent in an overnight session early on Sunday, December 20, as senators wrapped up their work for the year. It is sponsored by Senator Tom Cotton and bundles several measures that stalled when the annual defense bill failed, including the AI Overwatch Act, the Chip Security Act and the MATCH Act.\n\nHow it works: the AI Overwatch Act writes the ban on selling the most powerful AI chips to China and other countries of concern into law and requires Commerce to notify Congress before approving certain chip exports. The Chip Security Act requires location verification on advanced chips sent overseas so diverted chips can be traced. The MATCH Act pushes allies to match US limits on chipmaking equipment. Licenses would also be needed for remote cloud access to advanced US chips, and the maximum civil penalty for export violations rises from 300,000 dollars to 1.2 million dollars.\n\nThe push follows December hearings where Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick were questioned over advanced chips reaching China. Senator Chuck Schumer said the legislation was aimed in particular at Nvidia, and reports say the limits would cover its Blackwell generation chips.\n\nWhat comes next: the House was set to take up chip export bills on Monday, December 21, under a fast track vote that needs a two thirds majority. If it passes S.6088 unchanged, the bill goes to President Trump, and the White House has not said whether he would sign it.\n\nWill tighter export rules slow China's AI race or hurt US chipmakers more? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"},
+  {"name": "Newsweek via Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/senate-passes-sweeping-ai-chip-190319363.html"},
+  {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"}
+ ],
+ "hashtags": ["AI", "AIChips", "Nvidia", "ExportControls"]
+}
