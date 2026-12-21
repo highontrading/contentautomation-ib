@@ -1,0 +1,21 @@
+{
+ "id": "6209cc3942b7",
+ "format": "single",
+ "story_title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-21/media/huawei-hq.jpg",
+   "pos": "50% center",
+   "headline": "Huawei's [Atlas 950] is China's answer to [Nvidia]",
+   "swipe": false
+  }
+ ],
+ "caption": "Huawei is betting that thousands of slower chips, wired together with light, can keep China in the AI race against Nvidia.\n\nWIRED senior writer Will Knight has published a first hand look at the Atlas 950, the AI system Huawei keeps in a showroom on its 300 acre Ox Horn campus. Because US sanctions cut Huawei off from TSMC, its Ascend chips are made by SMIC on an older process. Industry estimates put each chip at about half the compute of an Nvidia H100.\n\nHow it works: instead of a faster chip, Huawei builds a bigger system. The SuperPoD Knight saw held eight Ascend chips per server blade, each linked by its own fiber optic cable. A full SuperPoD holds 8,192 chips, and 64 of them form an Atlas 950 SuperCluster with 524,288 chips across more than 10,240 cabinets. Huawei claims peak figures of 524 FP8 exaflops for training and 1 FP4 zettaflop for inference, and says the next Atlas 960 will train models with 10 trillion parameters.\n\nThe momentum is real. Bernstein estimates Huawei now holds 50 percent of China's AI chip market, up from 40 percent in 2025. DeepSeek says it trained its newest model partly on Ascend chips, and a source told WIRED that Huawei built its own AI model to help labs port their code from Nvidia.\n\nWhy it matters: chip output and software maturity are still Huawei's weak spots, but if it solves scaling, the world could split into two AI hardware stacks.\n\nCan sheer scale beat better chips? Tell us in the comments and follow for daily AI news.\n\nPhoto: CFOTO, Future Publishing via Getty Images.",
+ "sources": [
+  {"name": "WIRED", "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/"},
+  {"name": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huawei-unveils-atlas-950-supercluster-touting-1-fp4-zettaflops-performance-for-ai-inference-and-524-fp8-exaflops-for-ai-training-features-hundreds-of-thousands-of-950dt-apus"},
+  {"name": "Notebookcheck", "url": "https://www.notebookcheck.net/Huawei-Atlas-950-SuperCluster-unveiled-with-524-ExaFLOPS-AI-performance.1119000.0.html"}
+ ],
+ "hashtags": ["AI", "Huawei", "AIChips", "Nvidia"]
+}
