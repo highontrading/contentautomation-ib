@@ -1,0 +1,66 @@
+{
+ "id": "fde19d6d4aa7",
+ "format": "carousel",
+ "story_title": "Wise Music Group Sues Suno and Anthropic for Over $1 Billion in Combined Statutory Damages",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-21/media/anthropic-hq-howard-st.jpg",
+   "pos": "45% center",
+   "headline": "Music publisher sues [Anthropic] and [Suno] for over [$1 billion]"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-21/media/wise-music.jpg",
+   "pos": "center",
+   "text": "Wise Music filed *two lawsuits* in federal court in Northern California on *December 18*, one against Anthropic and one against Suno."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-21/media/anthropic-logo.jpg",
+   "pos": "center",
+   "text": "Against Anthropic it lists *2,764 songs* at up to *$150,000 each*, plus two DMCA claims, for about *$492 million* in all."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-21/media/suno-preview.jpg",
+   "pos": "center",
+   "text": "It seeks about *$548 million* from Suno, and says some Suno lyric requests were sent to *Claude* through Amazon Bedrock."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-21/media/anthropic-hq-howard-st.jpg",
+   "pos": "center 75%",
+   "text": "Wise says both firms trained on its catalog, including *Tainted Love* and *The Twist*, and *stripped songwriter credits*."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "Wise Music Group, the family owned independent music publisher, has sued Anthropic and Suno, seeking more than 1 billion dollars in combined statutory damages.\n\nThe publisher filed two separate lawsuits on December 18 in the federal court for the Northern District of California, one against Anthropic, the maker of Claude, and one against the AI music generator Suno. Both cases were brought by attorney Richard Busch, and Wise is asking for a jury trial in each.\n\nThe complaints allege willful copyright infringement, circumvention of technical protections under the DMCA, and removal of copyright management information such as songwriter and owner credits. Wise says both companies took its catalog without a license, through pirated copies, web scraping and stream ripping, and used it to train their models. Songs named in the filings include Tainted Love and The Twist.\n\nAgainst Anthropic, the copyright claim covers 2,764 compositions at up to 150,000 dollars each, or 414.6 million dollars. Adding the DMCA claims brings the total to about 492.2 million dollars. The claim against Suno is about 547.6 million dollars, and it alleges some Suno lyric requests were routed to Claude through Amazon Bedrock. These are statutory maximums, not awards, and no court has ruled.\n\nWhy it matters: this is reported to be the 18th copyright suit against Anthropic, as publishers including Universal, Concord, Sony and Warner press AI companies over song lyrics.\n\nShould AI companies pay to train on music? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "US District Court, Northern District of California, case 5:26 cv 16471 (Justia docket)",
+   "url": "https://dockets.justia.com/docket/california/candce/5:2026cv16471/487291"
+  },
+  {
+   "name": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/"
+  },
+  {
+   "name": "AllHipHop",
+   "url": "https://allhiphop.com/news/wise-music-anthropic-lawsuit-rihanna-sos-tainted-love/"
+  },
+  {
+   "name": "The Inference",
+   "url": "https://theinference.org/article/publisher-wise-music-sues-anthropic-for-copyright-infringement"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Anthropic",
+  "Suno",
+  "Copyright",
+  "MusicIndustry"
+ ]
+}
