@@ -1,0 +1,35 @@
+{
+ "id": "fa119e6c517b",
+ "format": "reel",
+ "story_title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "NVIDIA's *AI agent* makes a simulated *robot duck* follow plain English commands.",
+   "clip": {
+    "src": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/jc2xSgZ7BM1gM10x5KwsP.mp4",
+    "start": 6.9,
+    "seconds": 45,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "NVIDIA has shown an AI agent that lets you control a small robot duck by typing plain English, and the AI runs locally on a small Jetson computer.\n\nThe demo comes from a technical guide NVIDIA published on Hugging Face. The robot is Microduck, a two legged duck from Pollen Robotics, which is owned by Hugging Face. One thing to know first: the duck in this video is simulated. NVIDIA built a virtual office café in Isaac Sim 6.2 and tested the agent there.\n\nIn the full demo, the duck is told to sit, stand, look around, walk to a blue ball and roll over. When asked what it sees, it answers that there is a red cone, a blue ball and a green cube.\n\nTwo NVIDIA models share the work. Nemotron 3.5 Bolt understands the request and picks the right skill. Cosmos 3 Edge studies the view from the duck's camera. Both run on a Jetson Orin Nano, along with the robot's controller, while a separate workstation runs the simulation.\n\nThe project code is on GitHub, so developers can try it with a Jetson Orin Nano Super kit and a Linux computer with an NVIDIA GPU. The real Microduck stands about 25 cm tall, has 15 motors and was introduced at 399 dollars before taxes and shipping. Its software is open source, but its hardware is not.\n\nNVIDIA says its next guide will move the agent to a physical Microduck.\n\nWhy it matters: testing in simulation lets developers repeat a task and fix mistakes before a real robot takes a step.\n\nWhat would you ask a robot duck to do first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "NVIDIA on Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+  },
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/hugging-face-microduck-399-open-source-robot"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "NVIDIA",
+  "Robotics",
+  "Microduck",
+  "HuggingFace"
+ ]
+}
