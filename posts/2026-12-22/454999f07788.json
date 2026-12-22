@@ -1,0 +1,43 @@
+{
+ "id": "454999f07788",
+ "format": "reel",
+ "story_title": "The Biological Computing Co. Launches mischief 2, Delivering 14x Faster AI Video Generation Through Discoveries from Living Neurons",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This AI video model learned a trick from *living brain cells*. A 5 second clip costs *10 cents*.",
+   "clip": {
+    "src": "posts/2026-12-22/media/mischief2.mp4",
+    "start": 0,
+    "seconds": 31,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "A new AI video model borrows a trick from living brain cells, and it makes a five second clip for about 10 cents.\n\nIt is called mischief 2, and The Biological Computing Co. launched it on December 21. The startup grows real neurons in its lab, studies how they process signals, and turns what it learns into software.\n\nThis time, the team sent different rhythms into two groups of neurons and saw the network blend them into new ones. They copied that behaviour in a small software add on for MiniMax H3, an existing open weight video model. It helps the video hold up when the model takes far fewer steps to make it.\n\nThe company says a five second 768p clip with sound takes about 4 seconds to generate on eight Nvidia H100 chips. It puts that at 14 times faster than the standard MiniMax H3 setup on the same hardware.\n\nNo brain cells are used when you make a video. The neurons stay in the lab and the model runs on normal chips.\n\nYou can make clips of 5, 10 or 15 seconds. The price is 2 cents per second of video, and the first 25 clips are free in the company's app. It is also available on fal and OpenRouter.\n\nOne thing to know: the speed figures are the company's own tests. Its research also says people still prefer the videos from the slower, full version of H3.\n\nWhy it matters: AI video is still expensive to make at scale. If quality holds up at this price, small creators and brands could test many more ideas before choosing one.\n\nThe clips in this reel are the company's own samples. Would you use AI video at this price? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "The Biological Computing Co.",
+   "url": "https://www.tbc.co/product/mischief-2"
+  },
+  {
+   "name": "TBC research",
+   "url": "https://www.tbc.co/post/biological-oscillatory-dynamics-maintain-quality-in-few-step-video-generation"
+  },
+  {
+   "name": "PR Newswire",
+   "url": "https://prnewswire.com/news-releases/the-biological-computing-co-launches-mischief-2-delivering-14x-faster-ai-video-generation-through-discoveries-from-living-neurons-302972502.html"
+  },
+  {
+   "name": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/biological-computing-mischief-2-ai-video/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "AIVideo",
+  "Mischief2",
+  "Neuroscience",
+  "TechNews"
+ ]
+}
