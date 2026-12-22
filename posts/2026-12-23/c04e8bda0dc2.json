@@ -1,0 +1,13 @@
+{
+ "id": "c04e8bda0dc2",
+ "format": "reel",
+ "story_title": "Google Antigravity Mobile",
+ "slides": [{"layout": "reel", "text": "Google's *AI coding agents* now fit in your pocket. *Build software from your phone*.",
+  "clip": {"src": "posts/2026-12-23/media/antigravity-mobile.mp4", "start": 0, "seconds": 23.8, "audio": true}}],
+ "caption": "You can now run Google's AI coding agents from your phone, even with your laptop closed.\n\nOn December 21, Google released Antigravity as a native app for Android and iOS. Antigravity is its tool for building software with AI agents: you describe the job, and the agents write and test the code.\n\nThere are two ways to use it. With remote agents, the work runs on Google's own cloud machines, so no computer is needed. With remote control, you pair the phone with your Mac, Windows or Linux computer over an encrypted connection and steer the work happening there.\n\nThe app opens on one dashboard that shows what is running, what is finished and what needs you. It sends a notification only when an agent is stuck or done. You can then answer its question, check the code changes line by line, and approve or deny commands.\n\nIt works with Free, Google AI Plus, Pro and Ultra personal accounts, with higher usage limits on Pro and Ultra. Some Workspace accounts are supported too, if an admin turns it on. iPhones and iPads need iOS 26 or iPadOS 26 or later.\n\nOne catch: the mobile app is not available in the EU, the wider European Economic Area, the UK or Switzerland.\n\nWhy it matters: coding agents can work for a long time, then stop and wait for a yes. Now that yes can come from anywhere.\n\nThe clip is from Google's own walkthrough. What would you build from your phone? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Google Antigravity", "url": "https://antigravity.google/blog/antigravity-mobile"},
+  {"name": "Google Antigravity Docs", "url": "https://antigravity.google/docs/mobile/overview"},
+  {"name": "Android Authority", "url": "https://www.androidauthority.com/google-antigravity-mobile-app-3748845/"}],
+ "hashtags": ["AI", "Google", "Antigravity", "AICoding", "TechNews"]
+}
