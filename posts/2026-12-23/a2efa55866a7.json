@@ -1,0 +1,58 @@
+{
+ "id": "a2efa55866a7",
+ "format": "carousel",
+ "story_title": "Piloting a speed limit on AI self-improvement",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-23/media/speed-cover.jpg",
+   "pos": "47% center",
+   "headline": "Anthropic [banned] its newest AI from [building better AI] for 14 days"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-23/media/speed-diagram.jpg",
+   "text": "For *14 days*, staff could use the new model for safety work, but *not to make future models more capable*."
+  },
+  {
+   "layout": "card",
+   "img": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Claude-Logo.jpg",
+   "text": "Only *0.3%* of the new model's use went to the paused research. For the previous model, it was about *12%*."
+  },
+  {
+   "layout": "card",
+   "img": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+   "text": "The fear is a loop: AI builds better AI *faster than humans can check* that it is safe."
+  },
+  {
+   "layout": "card",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg",
+   "text": "It was a small test. Anthropic *wrote the rules and judged the results itself*, for one model."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "Anthropic kept its newest AI model away from the job of building better AI for 14 days, and it has now shared the results.\n\nThe company calls it a speed limit. The internal model, which it refers to as Model 8, finished training on December 3. For two weeks, staff could use it for safety, security and product work, but not for research meant to make future models more capable. For that, they had to wait or use another model.\n\nAnthropic estimates that 0.3 percent of Model 8's use, measured by computing power, went to the paused research. For the previous model, Model 7, it was about 12 percent in its first 14 days. Staff agreed to the rules first, and AI agents helped look for violations. The company says the ones it found were generally minor and unintentional.\n\nThe worry is a feedback loop, where each AI helps build a stronger one faster than people can check that it is safe.\n\nThere are limits. This was one model, under rules Anthropic wrote and judged itself. It also could not reliably trace which results came from Model 8, so that restriction ended with the waiting period.\n\nWhy it matters: CEO Dario Amodei wants a waiting period of 60 to 90 days required by law, and this is an early test of whether the idea can work.\n\nShould every AI company have to wait? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Anthropic",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+  },
+  {
+   "name": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/anthropic-two-week-pause-model-self-improvement"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Anthropic",
+  "Claude",
+  "AISafety",
+  "AINews"
+ ]
+}
