@@ -1,0 +1,25 @@
+{
+ "id": "c412b37d61af",
+ "format": "reel",
+ "story_title": "Martel: A Persistent 3D World Generator",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This AI turns *one image* into a *3D world* you can explore and edit.",
+   "clip": {
+    "src": "https://wlt-ai-cdn.art/martel/assets/hero/261218/martel-hero.mp4",
+    "start": 0,
+    "seconds": 41,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "World Labs has shown an AI model that turns a single image into a 3D world you can move through and edit.\n\nThe model is called Martel, and the company co-founded by AI pioneer Fei-Fei Li published it on December 21 as a research project. It builds on Atlas, the world model World Labs released in November.\n\nMartel works directly in 3D. It first builds the shape of a place from tiny cubes, then adds colour and surface detail. Because every view comes from the same 3D scene, objects stay where they are when you look away and come back.\n\nWorld Labs says one image becomes a detailed block 10 meters wide in about a minute. For bigger places, the model plans an area 80 meters across and fills it with smaller blocks. It can keep adding areas to grow a world further.\n\nThe finished worlds open in standard 3D tools. You can move, copy, rotate and resize objects, or change the lighting from day to night. A simple map seen from above can also guide the layout.\n\nTwo things to know: whatever the original image does not show is the AI's best guess, and World Labs added the skies, weather and distant scenery in its showcase worlds.\n\nYou can explore the sample worlds in a browser on the World Labs site. There is no public API or price for Martel yet.\n\nWhy it matters: building a detailed 3D scene by hand takes a lot of work. Tools like this could give game makers, filmmakers and designers a much faster starting point.\n\nWhich photo would you turn into a 3D world? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "World Labs", "url": "https://www.worldlabs.ai/blog/martel"},
+  {"name": "Martel technical report", "url": "https://wlt-ai-cdn.art/martel/assets/tech-report/261221/martel.pdf"},
+  {"name": "VP Land", "url": "https://www.vp-land.com/stories/world-labs-new-martel-model-turns-one-image-into-an-editable-3d-world-from-a-street-block"},
+  {"name": "AlphaSignal", "url": "https://alphasignal.ai/news/world-labs-martel-builds-editable-3d-worlds-from-a-single-photo"}
+ ],
+ "hashtags": ["AI", "WorldLabs", "Martel", "3D", "GameDev"]
+}
