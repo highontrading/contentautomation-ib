@@ -1,0 +1,35 @@
+{
+ "id": "135defa18d37",
+ "format": "reel",
+ "story_title": "Moonshot unveils new AI model with focus on speed and affordability",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This AI sorted *50 sales leads* and filled in the forms in *13.5 minutes*.",
+   "clip": {
+    "src": "https://statics.kimi.ai/kimi-blogs/kimi-k3-2-flash/20261221/crm-entry-masked/hls/fallback-720p.mp4",
+    "start": 5,
+    "seconds": 39.9,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "Moonshot AI has launched Kimi K3.2 Flash, a faster and cheaper AI model built for everyday office work.\n\nIn the company's demo, the model gets business card photos, sign up forms and meeting recordings for 50 sales leads. It reads them, fills in missing details, removes duplicates and types the contacts into a customer database. Moonshot says the job took 13.5 minutes. The customer data is fictional and the clip is a shortened version of the run.\n\nThe Chinese company behind Kimi announced the model on December 21. It is Moonshot's first Flash model, meaning a smaller one tuned for speed and low cost. It can take in up to 1 million tokens at once, the small chunks of text that AI reads, and it understands images and video too.\n\nYou can use it now on Kimi.com, in the Kimi app, in Kimi Work and in Kimi Code, though Moonshot said the rollout could take up to 12 hours. Developer access and downloadable model weights are promised in the coming weeks. The planned price is $0.30 per million input tokens and $1.20 per million output tokens.\n\nMoonshot is open about the limits. Its larger K3.1 Pro is still stronger on hard tasks, and Flash can over explain, overthink and sometimes look at files outside its task. The company advises setting clear boundaries.\n\nWhy it matters: copying details from cards and forms into a database is work many teams still do by hand. A cheap model that handles it could save hours, but its results still need a human check.\n\nWhich boring task would you hand over first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Moonshot AI",
+   "url": "https://www.kimi.com/blog/kimi-k3-2-flash"
+  },
+  {
+   "name": "Superpower Daily",
+   "url": "https://superpowerdaily.com/posts/moonshot-adds-a-smaller-ai-model-for-high-volume-work-with-developer-access-to-follow"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Kimi",
+  "MoonshotAI",
+  "AIAgents",
+  "Automation"
+ ]
+}
