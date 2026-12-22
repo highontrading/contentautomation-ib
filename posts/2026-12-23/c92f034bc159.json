@@ -1,0 +1,18 @@
+{
+ "id": "c92f034bc159",
+ "format": "video_carousel",
+ "story_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+ "slides": [
+  {"layout": "cover", "img": "work/src/cover2.png", "pos": "center top", "headline": "ChatGPT just learned [more of a banker's] daily work"},
+  {"layout": "video", "text": "Describe the companies you want, and it *builds a shortlist* with links to the filings.", "clip": {"src": "work/src/screener.mp4", "start": 9, "seconds": 14}},
+  {"layout": "video", "text": "Email it an old slide, and it *sends back an updated chart*.", "clip": {"src": "work/src/email.mp4", "start": 0, "seconds": 13.2}},
+  {"layout": "video", "text": "Ask about an earnings call, then *replay the exact moment* it was said.", "clip": {"src": "work/src/launch.mp4", "start": 45.2, "seconds": 9.6}},
+  {"layout": "end"}
+ ],
+ "caption": "OpenAI has updated ChatGPT for Financial Services, its version of ChatGPT for banks and investment firms, with new tools for the research work analysts do every day.\n\nThe update was announced on December 22 and runs on GPT-6.3 Astra, the model OpenAI released earlier this month. With Company Screeners, a user describes the companies they want, such as software firms growing more than 10 percent a year, and gets a shortlist with citations to financial filings.\n\nUsers can also email a document to ChatGPT and get the finished work back in their inbox. Another tool jumps from a line in an earnings call transcript to that moment in the recording. The Excel, Word and PowerPoint add-ins now share chat history. The clips here are OpenAI's own demos, and the email demo is shortened.\n\nOn 56 investment banking tasks, OpenAI says GPT-6.3 Astra scored 50.9 percent on average, against 46.8 percent for Claude Fable 5.2, at about 70 percent lower cost per task. This is OpenAI's own internal test, and a score near 50 percent means the work still needs careful checking.\n\nIt is available now to banks, asset managers and investment firms. ChatGPT Enterprise customers can request access, and new customers must contact sales. The announcement gives no price.\n\nWhy it matters: finding companies, updating charts and checking transcripts take up much of a junior analyst's day.\n\nWould you trust AI with this work? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "OpenAI", "url": "https://openai.com/index/chatgpt-financial-services-updates"},
+  {"name": "Blockchain.News", "url": "https://blockchain.news/news/openai-chatgpt-financial-services-gpt-6-3-astra"}
+ ],
+ "hashtags": ["AI", "OpenAI", "ChatGPT", "Finance", "InvestmentBanking"]
+}
