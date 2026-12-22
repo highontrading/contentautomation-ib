@@ -1,0 +1,39 @@
+{
+ "id": "1c909c69c30f",
+ "format": "reel",
+ "story_title": "Suno Studio 2.1: Vocal Tune, Actions and Video Tracks",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Suno's new AI studio *tunes your voice* while you are *still singing*.",
+   "clip": {
+    "src": "https://video.twimg.com/amplify_video/2135043020089126912/vid/avc1/1920x1080/5MacBp4jOOiFAELO.mp4",
+    "start": 12.65,
+    "seconds": 25.3,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "Suno can now tune your singing while you are still recording it.\n\nOn December 21, Suno released Studio 2.1, an update to its music workspace that runs in the browser. It adds three tools: Vocal Tune, Actions and Video Tracks.\n\nVocal Tune is a built in effect that corrects your pitch. Live mode lets you hear the tuned voice as you sing. Quality mode gives a more polished result once the recording is done. A setting called retune time controls how fast each note is corrected. In the clip, Suno's team member turns it down to 0 milliseconds to get that famous robotic sound.\n\nActions are one click shortcuts that change with what you select. You can split a song into separate parts, turn audio into MIDI notes, reverse a clip, or hum a tune and convert it into a trumpet.\n\nVideo Tracks let you place a video on the same timeline as your music, so you can score a film, a YouTube video or a reel without switching apps.\n\nStudio 2.1 is available now on Suno's Premier and Platinum plans. Premier costs $30 a month, or $24 a month when billed yearly. The Free and Pro plans do not include Studio.\n\nWhy it matters: pitch correction and scoring to video usually mean opening separate, professional music software. Suno is putting them next to its AI song generator, in one browser tab.\n\nThe clip is from Suno's own launch video. Would you use this on your voice? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Suno",
+   "url": "https://suno.com/blog/studio-2-1"
+  },
+  {
+   "name": "Suno Pricing",
+   "url": "https://suno.com/pricing"
+  },
+  {
+   "name": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/21/suno-releases-studio-version-2-1/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Suno",
+  "AIMusic",
+  "MusicProduction",
+  "TechNews"
+ ]
+}
