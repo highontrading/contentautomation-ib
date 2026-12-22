@@ -1,0 +1,39 @@
+{
+ "id": "b29cc721c80f",
+ "format": "reel",
+ "story_title": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "*400 humanoid robots* wash dishes all day, and learn from each other *every 5 minutes*.",
+   "clip": {
+    "src": "posts/2026-12-23/media/figure-loop.mp4",
+    "start": 0,
+    "seconds": 23.6,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "Figure has put 400 humanoid robots in one building, and their only job is to wash dishes and learn from every mistake.\n\nThe facility is called The Loop, and Figure introduced it on December 22. The company describes it as the largest research facility of its kind for studying how robots learn from real world experience as a fleet.\n\nHere is how it works. The robots run around the clock at home style sinks, washing dishes and loading dishwashers. Every five minutes, all 400 upload what happened, both the successes and the failures, to the same place.\n\nFigure uses that data to fine tune its largest AI models, then sends the updated skills back to every robot over the air. Then the cycle starts again. When one robot learns something, the whole fleet can benefit.\n\nHaving so many robots under one roof also makes proper experiments possible. The team can split them into groups, test different learning methods side by side, and see which one really works.\n\nOne thing to know: Figure has not shared success rates or shown how much the robots have improved. It is also still an open question whether skills learned in one controlled building will carry over to real kitchens.\n\nThis is a research site, not a product launch, so there is no price or home delivery date in this announcement.\n\nWhy it matters: people learn alone, but robots can pool their experience. Figure believes a method that works for 400 robots in one building may also work in 400 homes, and eventually for millions of robots.\n\nThe clip in this reel is from Figure's own launch film. Would you let a robot do your dishes? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Figure",
+   "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+  },
+  {
+   "name": "Unite.AI",
+   "url": "https://www.unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning/"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/figure-puts-400-figure-03-robots-in-a-5-minute-learning-loop"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Robotics",
+  "FigureAI",
+  "HumanoidRobots",
+  "TechNews"
+ ]
+}
