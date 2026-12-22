@@ -1,0 +1,39 @@
+{
+ "id": "3d34a3a0e6b0",
+ "format": "reel",
+ "story_title": "Mistral launches Voxtral 3.1 transcription and voice models",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This AI keeps up when you *mix two languages* on a *bad phone line*.",
+   "clip": {
+    "src": "https://video.twimg.com/amplify_video/2135074329494716416/vid/avc1/1920x1080/MYBQ-d2pUgjypQiw.mp4",
+    "start": 0,
+    "seconds": 44.5,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "Mistral has released Voxtral 3.1, a family of voice models that can follow you when you switch languages in the middle of a sentence.\n\nIn the company's demo, a caller named Maud mixes English and French on a bad phone line, and the voice agent catches every word. A second voice then says the same line in English, French and German while still sounding like one person.\n\nThe French AI company announced the update on December 21. There are four models: three that turn speech into text and one that turns text into speech. The two transcription models for recordings cover 54 languages. The speech model covers 39 languages, comes with 43 ready made voices and can clone a voice from a clip of up to 30 seconds.\n\nMistral says its best transcription model makes 37 percent fewer errors than ElevenLabs Scribe v3. That is the company's own claim. In the Artificial Analysis voice arena, where listeners vote, the new voice scores 1344 against 1341 for Eleven v4 from ElevenLabs, which is effectively a tie. Mistral says it costs about a sixth of the price.\n\nVoxtral 3.1 is in public preview now through the Mistral API and AI Studio, so it is aimed at developers and companies first. Transcribing recordings costs from $0.0035 per minute, about 21 cents per hour. Generated speech costs $13 per million characters.\n\nWhy it matters: many people mix languages every day, and phone bots often fail them. Cheaper models that keep up could make customer calls far less painful. Easy voice cloning also makes consent more important.\n\nWhich two languages do you mix the most? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Mistral",
+   "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
+  },
+  {
+   "name": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/mistral-launches-voxtral-3-1-transcription-and-voice-models/"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/mistral-s-voxtral-3-1-beats-elevenlabs-at-one-sixth-the-price"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Mistral",
+  "Voxtral",
+  "VoiceAI",
+  "ElevenLabs"
+ ]
+}
