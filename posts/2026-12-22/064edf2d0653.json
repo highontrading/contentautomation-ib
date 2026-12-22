@@ -1,0 +1,39 @@
+{
+ "id": "064edf2d0653",
+ "format": "reel",
+ "story_title": "Using decision models with A2UI",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Google's new AI demo *builds the screen* while you are *still typing*.",
+   "clip": {
+    "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/typeahead-demo-decision-2_meZ2EC3.mp4",
+    "start": 0,
+    "seconds": 20,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "Google has shown an AI interface that builds itself while you are still typing.\n\nIn the demo, a user starts typing a request to schedule a meeting with Priya. A meeting card appears before the sentence is finished. The person, day, time, length and video link then fill in as each detail is typed.\n\nThe project is called A2UI, an open protocol that lets an AI agent show a real screen, such as a form or a card, instead of only text. On December 21, Google's developer team explained how to pair it with a decision model, using an experimental Python package.\n\nA normal language model writes a screen piece by piece. A decision model answers a batch of small questions at once, such as which card to show and which day to select, and gives a probability for each answer. It can only pick from options the developer has already defined. If it is not confident enough, a language model takes over and writes the screen.\n\nGoogle says that in its own tests on 16 structured screens, this method matched the pass rate of its existing approach at 93.8 percent, while using 12 times fewer input tokens. A batch of about five questions took a median of 317 milliseconds on Gemini Decision 2, and 113 milliseconds on Jev, a rival model from TypeSafe.\n\nThe package is open source and free to download from PyPI. It is still experimental, so it can change in any release.\n\nWhy it matters: AI assistants could soon respond with the right buttons and forms almost instantly, not just long blocks of text.\n\nWould you prefer an AI that shows you a screen or one that replies in text? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/"
+  },
+  {
+   "name": "A2UI documentation",
+   "url": "https://a2ui.org/guides/decision-models/"
+  },
+  {
+   "name": "AI Agent News",
+   "url": "https://aiagentnews.io/stories/google-adds-decision-models-to-a2ui-for-faster-cheaper-agent-screens"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Google",
+  "Gemini",
+  "AIAgents",
+  "A2UI"
+ ]
+}
