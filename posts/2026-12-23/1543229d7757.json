@@ -1,0 +1,43 @@
+{
+ "id": "1543229d7757",
+ "format": "reel",
+ "story_title": "Tencent Hy World 3 turns text or an image into an editable 3D world",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Tencent's new AI turns *one picture* into a *3D world you can walk through and edit*.",
+   "clip": {
+    "src": "https://video.twimg.com/amplify_video/2135299868822577152/vid/avc1/1920x1080/_XXBeYpq4IE--xRa.mp4",
+    "start": 0,
+    "seconds": 44.5
+   },
+   "audio": true
+  }
+ ],
+ "caption": "Tencent's new AI turns one picture into a 3D world you can walk through and edit.\n\nIt is called Hy World 3, and Tencent announced it on December 22. You give it a text prompt, one or more images, or a 360 degree panorama. It gives you back a full 3D scene, not just a video of one.\n\nFirst, the AI paints a panorama of the place at up to 8K. Then it imagines what the scene looks like from other angles and builds it in 3D. It also remembers spots it has already shown, so a room should look the same when you come back to it.\n\nThe useful part is the editing. An AI agent separates objects from the room and rebuilds each one as its own 3D model. You can open the scene in Blender, a free 3D program, and move a chair without rebuilding the whole room.\n\nIn Tencent's own test, people with game art experience scored it 3.07 out of 5. The older Hy World 2.1 got 2.71, and Marble 1.1 Plus from World Labs got 2.67. The shape of objects was its weakest area, at 2.66. No outside group has repeated the test yet.\n\nYou can try it on Tencent's 3D website with a Tencent account. Unlike Hy World 2.0, the code and model files are not public, and we did not find a published price.\n\nWhy it matters: building a game level or a film set in 3D is slow work. Starting from one picture could help small teams test ideas much faster.\n\nWhich place would you turn into a 3D world? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Tencent Hy",
+   "url": "https://3d-models.hunyuan.tencent.com/world/"
+  },
+  {
+   "name": "Sulat",
+   "url": "https://news.sulat.com/2026/12/23/tencent-hy-world-3/"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/tencent-s-hy-world-3-turns-a-single-image-into-an-editable-3d-scene"
+  },
+  {
+   "name": "DEV Community",
+   "url": "https://dev.to/paullovelace/tencent-hy-world-3-text-to-editable-3d-worlds-8k-panoramas-no-weights-yet-4cej"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Tencent",
+  "HyWorld3",
+  "3D",
+  "GameDev"
+ ]
+}
