@@ -1,0 +1,39 @@
+{
+ "id": "247117a07ac6",
+ "format": "reel",
+ "story_title": "Black Forest Labs Rebuilds FLUX Video Upscaler V2 to Hit 4K in One Pass",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This AI turns *blurry video into 4K*. It redraws the detail that was *never there*.",
+   "clip": {
+    "src": "posts/2026-12-23/media/flux-upscaler-v2.mp4",
+    "start": 0,
+    "seconds": 29.9
+   },
+   "audio": true
+  }
+ ],
+ "caption": "An old, low quality video can now be turned into 4K in one go.\n\nOn December 22, Black Forest Labs, the company behind the FLUX image models, launched FLUX Video Upscaler V2. The clip is its own demo. Watch the sliding line: one side is the original or the older version, the other side is the new result.\n\nNormal enlarging just stretches the picture, so it stays soft. This tool uses AI to redraw the missing detail, such as feathers, fur, eyes and the words on a sign. It accepts footage from 480p, about the quality of a DVD, and takes it up to 4K while keeping the original sound.\n\nClips can now be 60 seconds long, up from 20. There are two modes. Precise stays close to the original, so it suits faces, logos and products. Creative adds more detail and is the one that jumps from 480p to 4K, but it can change how a person or a pattern looks.\n\nThe company lists a price of about $0.35 for a 5 second clip in 1080p with Precise, and $0.51 with Creative. It puts a rival, Topaz Astra 2, at $1.20. Longer clips and 4K cost more. You can use it now in FLUX Studio or through the company's developer tools.\n\nOne caution: the added detail is the AI's best guess, not recovered footage. The speed and price comparisons also come from the company itself.\n\nWhy it matters: creators can rescue old clips, or make a cheap low resolution AI video and sharpen it at the end.\n\nWhich old video would you fix first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Black Forest Labs",
+   "url": "https://bfl.ai/upscale"
+  },
+  {
+   "name": "Emergent",
+   "url": "https://emergent.fm/news/603"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/black-forest-labs-rebuilds-flux-video-upscaler-v2-to-hit-4k-in-one-pass"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "FLUX",
+  "BlackForestLabs",
+  "AIVideo",
+  "AINews"
+ ]
+}
