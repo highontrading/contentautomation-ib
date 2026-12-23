@@ -1,0 +1,43 @@
+{
+ "id": "e12803f6982e",
+ "format": "reel",
+ "story_title": "Anthropic's Claude Artifacts Now Access Your Camera and Microphone",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This game has *no controller*. You lean, and *your webcam* steers the snowboard.",
+   "clip": {
+    "src": "https://video.twimg.com/amplify_video/2135481892715495424/vid/avc1/1920x1080/vRTjywKlDYI54fNu.mp4",
+    "start": 0,
+    "seconds": 22,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "You can now build apps with Claude that see you through your camera and hear you through your microphone.\n\nAnthropic announced it on December 22 for artifacts, the small apps, games and tools that Claude makes from a written request. It says you can build things that follow your movement, respond to your voice or react to music.\n\nThe clip is Anthropic's own demo, a game called Snowbody. You stand sideways to your webcam and lean, and the snowboarder leans with you. There is no controller to hold.\n\nMax Leiter, an engineer at Anthropic, built it with Claude Opus 5.6, using code and 3D software. So this is a polished project by a professional, and one quick prompt may not get you the same result. The game is free to open in a browser, works best on a computer, and can also be played with the arrow keys.\n\nWhat about privacy? Each artifact has to ask before it can use your camera or microphone. Snowbody's title screen says no video is ever sent. That promise covers this game only, so check who made an artifact before you say yes.\n\nThe feature works on the web and in the desktop app, on all Claude plans. Enterprise companies have to switch it on first. You do not need Opus 5.6 to use it in your own artifacts.\n\nWhy it matters: motion games have often needed special hardware or coding skills. Here a normal webcam is the controller, and you can start by describing your idea.\n\nWhat would you build with your camera? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "ClaudeDevs on X",
+   "url": "https://x.com/ClaudeDevs/status/2135482569533657371"
+  },
+  {
+   "name": "RuntimeWire",
+   "url": "https://runtimewire.com/article/snowbody-claude-artifact-webcam-snowboarding"
+  },
+  {
+   "name": "NeonGameWall",
+   "url": "https://neongamewall.com/game/snowbody"
+  },
+  {
+   "name": "Emergent",
+   "url": "https://emergent.fm/news/628"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Claude",
+  "Anthropic",
+  "Gaming",
+  "VibeCoding"
+ ]
+}
