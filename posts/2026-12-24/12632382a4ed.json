@@ -1,0 +1,43 @@
+{
+ "id": "12632382a4ed",
+ "format": "reel",
+ "story_title": "Kuaishou's Kling 4.5 Preview takes first place on AI video leaderboards with 45 second scenes",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "AI made this *45 second scene* in one go. The model now ranks *number one* for AI video.",
+   "clip": {
+    "src": "work/12632382a4ed/kling45.mp4",
+    "start": 0,
+    "seconds": 45,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "An AI made this whole 45 second scene in one go, and the model behind it now ranks number one on a major AI video leaderboard.\n\nIt is called Kling 4.5 Preview, from the Chinese company Kuaishou. It opened to paying users on December 14. On the current Artificial Analysis leaderboards, where people compare two clips without knowing which AI made them, it sits first for making video from text and first for making video from a photo.\n\nWhat is new is the length. The last version, Kling 4.0, stopped at 30 seconds. This one goes up to 45 seconds in a single run. It plans the camera cuts and adds voices, music and sound effects by itself. Kling says it is also much better at fast movement and real world physics.\n\nThe text to video race is very close. Kling scored 1269 and Meta's Muse Video 2 scored 1262, which is almost a tie. With photos, Kling has a clearer lead: 1246 against 1186 for PixVerse V7.\n\nIt is not cheap. Artificial Analysis lists it at $14.76 for one minute of full HD video for developers. Muse Video 2 costs $4.80 a minute, at a lower resolution. To save money, you can test ideas in a rough 480p draft first, then make the final version.\n\nYou can use it now with a paid Kling plan on the web and desktop. It is still a preview, so there is no 4K and you cannot edit existing videos with it yet.\n\nWhy it matters: 45 seconds is long enough for a full ad or a short story, with no stitching of small clips.\n\nCould you tell this was AI? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Kling AI",
+   "url": "https://kling.ai/"
+  },
+  {
+   "name": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/kuaishou-s-kling-4-5-preview-tops-every-video-benchmark-with-45-second-scenes"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "KlingAI",
+  "AIVideo",
+  "Filmmaking",
+  "Kuaishou"
+ ]
+}
