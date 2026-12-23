@@ -1,0 +1,62 @@
+{
+ "id": "8ce5b9aa24e1",
+ "format": "carousel",
+ "story_title": "Friend’s AI pendant is now $999 per month",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-24/media/friend-cover.jpg",
+   "pos": "center",
+   "headline": "This AI friend necklace now costs [$999 a month]"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-24/media/friend-price.jpg",
+   "text": "That is *$11,988 a year*. When it was first announced in 2024, the necklace cost *$129*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-24/media/friend-agent.jpg",
+   "text": "For that price, it listens to your day and texts you first. It can now also *browse the web and buy things* for you."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-24/media/friend-cost.jpg",
+   "text": "The founder says running the AI costs *$500 to $900 a month* for each active user. That is his own figure."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-24/media/friend-ads.jpg",
+   "text": "Friend is famous for subway ads that people *scribbled over in protest*. It says it has about *5,000 users* today."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "An AI necklace that wants to be your friend now costs $999 a month. That is almost $12,000 a year.\n\nThe device is called Friend. You wear it around your neck, it listens to your day, and it texts you about it like a friend would. Founder Avi Schiffmann announced the new price on December 22.\n\nThe jump is huge. The Verge reports that the pendant cost $129 when it was first announced two years ago, and $249 more recently. You can also chat without the necklace, but only 50 messages a month are free. After that it is $199 a month, up from $9.99.\n\nSo what do you get? Friend can now text you first, browse the internet and buy things for you. The new pendant promises 40 hours of battery life, better recognition of who is speaking, five colored accessories, and free replacements and upgrades.\n\nWhy so expensive? Schiffmann says running the AI costs $500 to $900 a month for each active user. That is his own number and it has not been independently checked. He expects the cost to fall over time.\n\nFriend told TechCrunch it has about 5,000 users, and only a couple of hundred own the pendant. Those owners get three months free. The new version needs an iPhone. It is promised by Christmas, with shipping from next week, but the website still says coming soon.\n\nWhy it matters: many AI apps feel cheap today. This shows what one company says an always on AI really costs.\n\nWould you pay $999 a month for an AI friend? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Friend",
+   "url": "https://friend.com/pendant"
+  },
+  {
+   "name": "Avi Schiffmann on X",
+   "url": "https://x.com/AviSchiffmann/status/2135458396350582923"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+  },
+  {
+   "name": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "FriendAI",
+  "Wearables",
+  "AIGadgets",
+  "AINews"
+ ]
+}
