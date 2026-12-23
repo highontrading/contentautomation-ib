@@ -1,0 +1,43 @@
+{
+ "id": "bc38b915584f",
+ "format": "reel",
+ "story_title": "Odyssey introduces Atlas, a world model with map-grounded memory",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Most AI worlds *forget what's behind you*. This one *draws a map* to remember.",
+   "clip": {
+    "src": "work/bc38b915584f/atlas-cut.mp4",
+    "start": 0,
+    "seconds": 39.4,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "Most AI worlds forget what is behind you. A new model called Atlas remembers by drawing its own map.\n\nOdyssey, an AI lab that builds world models, shared Atlas on December 23 with researchers from Oxford and MBZUAI. A world model is an AI that creates a place you can move through, frame by frame, like a video game. The usual problem is memory. You turn around, look back, and the house or animal you saw has changed.\n\nAtlas draws a simple top down map while it creates the view in front of you. It saves how things look at their spot on that map. When you return, it looks up that spot and brings the scene back.\n\nThe team tested it in Minecraft villages. After a walk away and back within the map area, the same kind of animal or villager was there 77% of the time. The best rival method managed 21%. On longer walks beyond that area, Atlas dropped to 42%, so it still forgets.\n\nIt can also run for 10 minutes without slowing down, and several characters can share one world.\n\nYou cannot try it yet. This is research, and the code is listed as coming soon. Atlas also learned from maps made by the game itself, which real videos do not have, so using it on real places needs more work. The numbers come from the team's own paper.\n\nWhy it matters: AI made games and robot training both need worlds that stay the same when you look away.\n\nWhat world would you explore first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Odyssey on X",
+   "url": "https://x.com/odysseyml/status/2135796317687599372"
+  },
+  {
+   "name": "Atlas project page",
+   "url": "https://odysseyml.github.io/atlas/"
+  },
+  {
+   "name": "Research paper",
+   "url": "https://arxiv.org/abs/2612.35528"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/odyssey-s-atlas-keeps-ai-generated-worlds-consistent-using-top-down-maps"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "WorldModels",
+  "Odyssey",
+  "Minecraft",
+  "Gaming"
+ ]
+}
