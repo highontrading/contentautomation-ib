@@ -1,0 +1,39 @@
+{
+ "id": "9d2476706587",
+ "format": "reel",
+ "story_title": "Animating worlds: OpenAI previews GPT-Ada for fully editable 3D animation",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "OpenAI's *unreleased AI* helped make this film, and *every scene stays editable*.",
+   "clip": {
+    "src": "https://video.twimg.com/amplify_video/2135792941818134528/vid/avc1/1920x1080/63LMOkNBX18BA962.mp4",
+    "start": 40.6,
+    "seconds": 43
+   },
+   "audio": true
+  }
+ ],
+ "caption": "OpenAI has shown what its unreleased GPT-Ada model can do for animation, and every scene stays fully editable.\n\nThe company shared the work in a post called Animating worlds, with a two minute film. OpenAI says the film was created by humans using one of its Voyager models. This is different from an AI video generator, which gives you finished footage that is hard to change.\n\nGPT-Ada writes code and works inside professional 3D tools. It builds the characters, places and camera moves as separate parts. An artist can change the light in one shot or the timing of a smile and keep everything else as it was.\n\nThe movement comes from physics simulations. For an underwater scene, the model simulated currents across 9 million grid cells to work out how bubbles move. For a storm on Jupiter, it calculated more than 12 million light paths to show lightning inside the clouds.\n\nArtists can keep changing a scene by typing requests. In one test, OpenAI took a dinosaur scene and asked for sunset, rain, snow and even a mechanical body. The model can also match sound effects to the action, and people can edit all of it by hand.\n\nYou cannot use it yet. GPT-Ada is only open to select companies and research organizations through the OpenAI Voyager program. The post does not give a price or a public release date. These examples were also chosen by OpenAI, so outside testing is still to come.\n\nWhy it matters: 3D animation usually takes big teams and a lot of time. OpenAI says it wants to help solo artists and small teams take on projects that were out of reach.\n\nWhat short film would you make with this? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "url": "https://openai.com/index/animating-worlds/"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/openai-s-gpt-ada-writes-code-to-build-fully-editable-3d-animated-worlds"
+  },
+  {
+   "name": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/openai-previews-gpt-ada-animation-work-through-voyager-progr-b3bbb466"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "OpenAI",
+  "GPTAda",
+  "Animation",
+  "3D"
+ ]
+}
