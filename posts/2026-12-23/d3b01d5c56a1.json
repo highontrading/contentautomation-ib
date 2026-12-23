@@ -1,0 +1,38 @@
+{
+ "id": "d3b01d5c56a1",
+ "format": "reel",
+ "story_title": "Anthropic launches Claude 3D Builds in beta for designing physical objects",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Describe a toy. *Claude designs it, tests it* and gives you the parts to *3D print*.",
+   "clip": {
+    "src": "posts/2026-12-23/media/claude-3d-builds.mp4",
+    "start": 0,
+    "seconds": 27.6
+   }
+  }
+ ],
+ "caption": "You can now describe an object to Claude, test it on screen, and then 3D print it.\n\nOn December 21, Anthropic launched Claude 3D Builds in beta. The clip is its own demo: a winged unicorn toy with gears inside. Push it along, and the legs trot and the wings flap. The last shot shows the finished toy in the real world.\n\nIt works in three steps. First, design it: type what you want, or share a photo, a sketch or a CAD file, along with your key measurements. You can ask for changes in the chat or leave a comment on one part of the model.\n\nNext, try it. A physics simulation shows how the object moves, and a stress test gives a rough idea of where a part might bend or break.\n\nThen, build it. Claude lists every part and how the pieces fit together, and gives you files for a 3D printer or other design software. No printer? It can make printable templates so you can build by hand, and you can ask for a shopping list.\n\nThe beta is open to paid Claude Pro, Max and Ultra plans. It is not on the free plan, and each design uses more of your plan's limit than a normal chat.\n\nOne caution: the stress test is only an estimate. Anthropic says to test anything that holds weight or affects safety in real life first.\n\nWhy it matters: making a custom part usually means learning design software. Now the first step can be a sentence.\n\nWhat would you make first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Anthropic",
+   "url": "https://claude.com/resources/articles/claude-3d-builds"
+  },
+  {
+   "name": "VoxelMatters",
+   "url": "https://www.voxelmatters.com/anthropic-launches-claude-3d-builds-in-beta-for-designing-physical-objects/"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/anthropic-s-claude-3d-builds-turns-text-prompts-into-printable-objects"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Claude",
+  "Anthropic",
+  "3DPrinting",
+  "3DDesign"
+ ]
+}
