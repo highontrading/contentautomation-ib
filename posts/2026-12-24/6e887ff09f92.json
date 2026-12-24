@@ -1,0 +1,43 @@
+{
+ "id": "6e887ff09f92",
+ "format": "reel",
+ "story_title": "Anthropic's Claude Projects can now message each other",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Your *Claude projects* can now *message each other*. No more copy and paste.",
+   "clip": {
+    "src": "https://video.twimg.com/amplify_video/2135828359309672448/vid/avc1/1920x1080/uCc0HRUaQ10BzpXV.mp4",
+    "start": 0,
+    "seconds": 24.4,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "Your Claude projects can now talk to each other, so you no longer have to copy answers from one chat and paste them into another.\n\nAnthropic announced the update on December 22. If one project needs something that another project knows, Claude can send it a message, wait for the reply and bring the answer back to the chat you are already in.\n\nThe clip shows how it works. A project called Website launch needs a date, so the user tells Claude to ask the Newsletter project. Newsletter replies that the January issue goes out on Friday, January 8, and the answer appears back in Website launch.\n\nYou stay in control. The first time two projects talk, Claude shows you the message and asks for permission. You can deny it, allow it once or always allow it. You can also turn messaging off for any project in its settings.\n\nOne thing to know before you say yes: anything Claude shares stays in both projects, even if you delete one of them.\n\nThe feature is in beta on the Pro, Max and Ultra plans, so it needs a paid subscription. Team and Enterprise plans are not included yet, and Anthropic says details may change during the beta.\n\nWhy it matters: many people keep separate projects for work, clients and side ideas. Until now, each one only knew its own story. Now they can share the one detail you need while the rest stays separate.\n\nWhich two projects would you connect first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Anthropic",
+   "url": "https://claude.com/changelog/projects-can-message-each-other"
+  },
+  {
+   "name": "ClaudeDevs on X",
+   "url": "https://x.com/ClaudeDevs/status/2135828462955081861"
+  },
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/anthropic-s-claude-projects-can-now-message-each-other-directly"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Claude",
+  "Anthropic",
+  "Productivity",
+  "AITools"
+ ]
+}
