@@ -1,0 +1,39 @@
+{
+ "id": "3db15bfa9132",
+ "format": "reel",
+ "story_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Remember this *orange AI gadget*? It can now *control your computers* by voice.",
+   "clip": {
+    "src": "posts/2026-12-25/media/rabbit-os3-r1.mp4",
+    "start": 0,
+    "seconds": 29.1,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "The Rabbit R1, one of the first AI gadgets, just got a second life. It can now run your computers by voice.\n\nRabbit has brought OS3, its new AI agent system, to the small orange device. The company calls the update a rebirth. OS3 first launched in September for Mac, Windows and Linux computers.\n\nHere is how it works. You press the button on the R1 and say what you need. OS3 then does the job on a computer you have connected, using the files and apps already there. You can link up to 20 computers to one account, and a single task can use more than one of them.\n\nYou can also describe a small app or game, and OS3 builds it and installs it on your R1. Founder Jesse Lyu says standby battery life is now 30 to 40 hours, up from about six at launch.\n\nThere is nothing to install on the R1. Owners set up OS3 on the web and it becomes active on the device. New accounts get some free usage, then plans start at $20 a month. You can also bring your own AI key and pay that provider instead. If you prefer the old assistant, a retro mode brings it back.\n\nWhy it matters: the R1 got poor reviews in 2024, including 3 out of 10 from The Verge, which called it underpowered and undercooked. AI agents are now far more capable, so the same hardware has become more useful. There is a catch: the $199 R1 is out of stock on Rabbit's site, and no new production run is planned. OS3 also works without one.\n\nThe clips here come from Rabbit's September launch film. Would you give the R1 a second chance? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Rabbit",
+   "url": "https://www.rabbit.tech/support/article/rabbitos-3"
+  },
+  {
+   "name": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+  },
+  {
+   "name": "Chip Dispatch",
+   "url": "https://chipdispatch.com/articles/20-devices-one-r1-os3-drives-rabbits-claimed-hardware-rebirth"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "RabbitR1",
+  "AIAgents",
+  "Gadgets",
+  "AINews"
+ ]
+}
