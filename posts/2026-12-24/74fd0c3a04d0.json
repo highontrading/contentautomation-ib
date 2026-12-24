@@ -1,0 +1,39 @@
+{
+ "id": "74fd0c3a04d0",
+ "format": "reel",
+ "story_title": "H Company releases Hover, an open source voice assistant that controls your Mac",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Just talk to your Mac and this *new AI* does all the *clicking and typing* for you.",
+   "clip": {
+    "src": "work/74fd0c3a04d0/hover.mp4",
+    "start": 24.0,
+    "seconds": 34,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "You can now talk to your Mac and an AI will do the clicking and typing for you. The app is called Hover, and its code is open source.\n\nIt was released on December 23 by H Company, an AI company founded in Paris, as a holiday present. You press Control and H, then say what you want done in your own words. Hover looks at your screen, works out the next step, then clicks and types its way through your apps.\n\nIn this official demo, a man asks it to read a company policy and check 12 invoices while he plays with a Rubik's cube. Hover opens them one by one and approves, rejects or passes each one to the boss.\n\nIt works in the apps you already have, with no special setup for each one. The microphone stays off until you switch it on.\n\nWhat does it cost? Hover is free to use with an H Company account until December 31. You need a Mac, and you install it from GitHub by following a guide. The code has an MIT license, so anyone can change it and share it. The AI model behind it, Holo4 27B, can be downloaded for research and personal projects, but business use goes through the company's paid service.\n\nOne warning from H Company itself: Hover acts on your real computer. Start with small tasks you can undo, keep an eye on it, and do payments yourself.\n\nWhy it matters: this could save hours of boring computer work, and it could really help people who find a mouse or keyboard hard to use.\n\nWhat is the first job you would give it? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "H Company",
+   "url": "https://hcompany.ai/hover"
+  },
+  {
+   "name": "Hugging Face",
+   "url": "https://huggingface.co/Hcompany/Holo4-27B"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/h-company-s-hover-lets-holo4-control-your-desktop-by-voice"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Hover",
+  "HCompany",
+  "Mac",
+  "OpenSource"
+ ]
+}
