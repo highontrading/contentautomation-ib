@@ -1,0 +1,19 @@
+{
+ "id": "hyundaiatlas",
+ "format": "reel",
+ "story_title": "Robot Meets Robotaxi: Hyundai teases Atlas humanoid waving off a driverless Motional car",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "A *humanoid robot* just waved goodbye to a *car with no driver*.",
+   "clip": {"src": "posts/2026-12-25/media/atlas-robotaxi.mp4", "start": 0, "seconds": 24.9, "audio": true}
+  }
+ ],
+ "caption": "A humanoid robot walks up to a self driving taxi, finds a red cartoon character at the wheel, and waves it off. This is Hyundai's new teaser.\n\nHyundai Motor Group released the video on December 23. It stars Atlas, the humanoid robot from Boston Dynamics, and a robotaxi from Motional. Hyundai Motor Group controls both companies.\n\nIn the clip, filmed in Boston, Atlas opens the door, greets the character in the driver's seat, closes up and waves as the car pulls away. It is an advert, and Hyundai does not say how much of the robot's performance was planned in advance.\n\nThe taxi service behind it is real. Motional began running cars with nobody at the wheel in Las Vegas on December 2, through the Uber app. The car is an electric Hyundai IONIQ 5 with self driving sensors, built in Singapore.\n\nHere is how it works for riders. Book an UberX, Uber Electric, Uber Comfort or Uber Comfort Electric inside the service area, and you may be matched with a robotaxi at no extra cost. You can accept it or switch to a car with a human driver. Motional has not said how many driverless cars are running.\n\nWhy it matters: AI is moving out of chat windows and into machines that move around us. Companies still have to convince people to sit in an empty car, and a friendly robot is one way to do it. Hyundai plans to show more at the CES technology show in Las Vegas, from January 6 to 9.\n\nWould you get into a taxi with no driver? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Hyundai Motor Group", "url": "https://www.hyundaimotorgroup.com/en/news/robot-meets-robotaxi-hyundai-motor-group-motional-driverless-las-vegas"},
+  {"name": "HyundaiHQ", "url": "https://hyundaihq.com/2026/12/hyundai-enlists-atlas-to-sell-its-driverless-robotaxi/"},
+  {"name": "EVXL", "url": "https://evxl.co/2026/12/03/motional-driverless-robotaxis-uber-las-vegas/"}
+ ],
+ "hashtags": ["AI", "Robotics", "BostonDynamics", "Robotaxi", "AINews"]
+}
