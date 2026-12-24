@@ -1,0 +1,39 @@
+{
+ "id": "6225322fab8b",
+ "format": "reel",
+ "story_title": "OpenAI releases its internal code and security review agents to developers",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "OpenAI engineers let *AI review their code*. Now developers can *use similar agents*.",
+   "clip": {
+    "src": "posts/2026-12-25/media/openai-review-agents.mp4",
+    "start": 0,
+    "seconds": 43.6,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "OpenAI is giving developers three ready made AI agents based on the ones its own engineers use to review code.\n\nThe agents arrived on December 23 in the beta of the Agents API, OpenAI's service for building cloud agents. The first reviews pull requests, which are proposed changes to a codebase. The second finds out why an automated build or test run failed. The third looks for security problems in new code.\n\nHere is how they work. The code review agent compares the code before and after a change, looks for anything that could break, and ranks what it finds by impact. The build agent reads the logs of a failed GitHub Actions run and separates the likely cause from the errors that followed. The security agent checks who can reach the changed code and what new access they could gain.\n\nIn this clip, OpenAI engineers describe Tempest, their internal reviewer. It checks every pull request, clears low risk changes and sends risky ones to a person. The public agents are more limited: they have read only access to GitHub, so they report problems and do not fix or merge code.\n\nDevelopers need an OpenAI API key and a GitHub token to try them. Model usage is billed at the normal API rates, and teams can adjust the model, instructions and tools for each session.\n\nWhy it matters: AI is writing more code, and people still have to check it. OpenAI's guides give no accuracy figures for these agents, so human review remains important.\n\nWould you let an AI approve your code? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "OpenAI code review guide",
+   "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review"
+  },
+  {
+   "name": "OpenAI Developers on X",
+   "url": "https://x.com/OpenAIDevs/status/2135824420178682339"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/openai-releases-its-internal-code-and-security-review-agents-to-developers"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "OpenAI",
+  "AIAgents",
+  "Coding",
+  "AINews"
+ ]
+}
