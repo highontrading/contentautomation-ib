@@ -1,0 +1,58 @@
+{
+ "id": "65036cb55d36",
+ "format": "carousel",
+ "story_title": "Popular to-do app Things now works with ChatGPT and Claude",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "work/src/cover.png",
+   "pos": "center top",
+   "headline": "ChatGPT and Claude can now [run your to do list]"
+  },
+  {
+   "layout": "card",
+   "img": "work/src/a.png",
+   "text": "The app is *Things*, Apple's 2026 *Mac App of the Year*. You ask your AI in plain words and it *adds the tasks for you*."
+  },
+  {
+   "layout": "card",
+   "img": "work/src/d.png",
+   "text": "On a Mac, AI can *read your lists*, sort your inbox, *build whole projects* and mark tasks complete."
+  },
+  {
+   "layout": "card",
+   "img": "work/src/b.png",
+   "text": "On your phone, it can *add new tasks* from ChatGPT, Claude or Grok, but it *can't read* your existing lists."
+  },
+  {
+   "layout": "card",
+   "img": "work/src/c.png",
+   "text": "The catch: on a Mac, your AI app gets *full access* to your Things data. It stays *off until you turn it on*."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "Your AI assistant can now add to and manage your to do list in Things, the app Apple named Mac App of the Year for 2026.\n\nCultured Code, the company behind Things, released the feature on December 22 as a public beta. It lets you connect apps such as ChatGPT and Claude to Things. Ask in plain words, and the assistant adds the tasks for you.\n\nThere are two ways to connect. On a Mac, the assistant can read your lists, sort your inbox, build full projects with headings, change dates and mark tasks complete.\n\nThe second way runs online, so it works from your phone with ChatGPT, Claude or Grok. This one is mainly for adding tasks. It cannot read the lists you already have, although it can keep editing something it created in the same chat.\n\nYou need Things 3.26, and both options take some manual setup. For the online version, update Things on all your devices first, because older versions will stop syncing once you connect. There is a free trial for Mac if you want to test it.\n\nKnow this before you switch it on: the Mac connection gives your AI app full access to your Things data, and what it reads is stored with your chat history on the AI company's servers. The feature is off unless you enable it.\n\nWhy it matters: a chatbot can write you a good plan, but you usually have to copy it into another app yourself. Here the plan can go straight onto your list.\n\nWould you let AI manage your to do list? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Cultured Code",
+   "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/"
+  },
+  {
+   "name": "Things setup guide",
+   "url": "https://culturedcode.com/things/help/mcp/"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "ChatGPT",
+  "Claude",
+  "Productivity",
+  "ThingsApp"
+ ]
+}
