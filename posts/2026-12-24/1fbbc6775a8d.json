@@ -1,0 +1,43 @@
+{
+ "id": "1fbbc6775a8d",
+ "format": "reel",
+ "story_title": "Nous Research releases Hermes Agent v1.1.0 with video creation and editing",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This *open source AI agent* can now *make and edit videos* from a chat.",
+   "clip": {
+    "src": "https://video.twimg.com/amplify_video/2135838830292770816/vid/avc1/2160x2160/dOIMvpEJmCEiMRk9.mp4",
+    "start": 9.9,
+    "seconds": 25.7,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "An open source AI agent can now make and edit videos for you from a chat.\n\nNous Research released Hermes Agent v1.1.0 on December 23. Hermes is an assistant that remembers your preferences, runs tasks on your computer and answers you in apps such as Telegram, WhatsApp and Slack.\n\nThe big addition is video. Give it photos of a person, product or place and it can put them in a clip. You can plan up to six shots, choose the camera move and set the first and last frames. It can also swap people or objects in footage you already have, or turn a face photo and a voice recording into a talking avatar.\n\nHermes does not make the footage itself. It sends the job to outside video models, and the choice has grown from 21 to 49, including Kling 4.5 Preview and Seedance 2.6.\n\nOther parts got faster too. In one small test by the team, a drawing task on a computer fell from 337 seconds to 132. Live voice replies now start in about 1 to 2 seconds, down from roughly 9 to 12.\n\nThe agent is free under the MIT license and runs on macOS, Windows and Linux, with apps for iPhone and Android. Video is the exception: you need a paid Nous plan, which starts at $20 a month, or your own key for the video service FAL.\n\nWhy it matters: making a short clip usually means jumping between several apps. Here you describe it once and one assistant handles the steps.\n\nWhat would you ask it to film first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Nous Research on GitHub",
+   "url": "https://github.com/NousResearch/hermes-agent/releases"
+  },
+  {
+   "name": "Nous Research on X",
+   "url": "https://x.com/NousResearch/status/2135839714569867529"
+  },
+  {
+   "name": "Hermes Agent",
+   "url": "https://hermesagent.com"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/nous-research-s-hermes-agent-1-1-brings-video-workflows-and-multi-machine"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "HermesAgent",
+  "OpenSource",
+  "AIVideo",
+  "AITools"
+ ]
+}
