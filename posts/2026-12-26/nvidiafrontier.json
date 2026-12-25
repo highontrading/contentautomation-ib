@@ -1,0 +1,19 @@
+{
+ "id": "nvidiafrontier",
+ "format": "reel",
+ "story_title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+ "slides": [
+  {"layout": "reel", "text": "Nvidia wants to be *more than a chip company*. Jensen Huang says it will be a *frontier AI model company*.", "clipY": 740,
+   "clip": {"src": "posts/2026-12-26/media/nvidia-frontier.mp4", "start": 0, "seconds": 23, "audio": false}}
+ ],
+ "caption": "Nvidia is going to be a frontier AI model company, according to its chief executive, Jensen Huang.\n\nHuang said it on the No Priors podcast, released on December 22. He listed five families of Nvidia models: Nemotron for language, Cosmos for physical AI, GR00T for robots, Alpamayo for driving and BioNeMo for biology.\n\nHis boldest claim was this: \"With the exception of language, we are the frontier.\" That is Nvidia's own view, and rivals would dispute it.\n\nThis reel shows official Nvidia demos. The robots run GR00T 2, which predicts future video and robot actions together. In Nvidia's own tests, a smaller version scooped and served popcorn in all 48 trials. The street scene at the end comes from Nvidia's Cosmos page.\n\nLanguage is the weak spot. Huang said Nvidia does not need the best general purpose model, and he expects OpenAI, Anthropic, Google and others to be very good there. The plan is to build a strong open base, then let partners such as Mistral, Perplexity and Cognition train it for specific jobs.\n\nThe next test is Nemotron 4. Nvidia says the first model, Nemotron 4 Super, is coming in early 2027. Nvidia also joined the Frontier Model Forum this week, an industry safety group that includes OpenAI, Anthropic, Google and Meta.\n\nWhy it matters: most leading AI labs rely on Nvidia chips. Now their supplier wants to build top models too, and give companies an open base they can adapt.\n\nCan Nvidia compete with its own customers? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "No Priors interview, full transcript", "url": "https://singjupost.com/full-transcript-of-jensen-huang-interview-on-no-priors-podcast-dec-22-2026/"},
+  {"name": "Nvidia GR00T 2 project page, video", "url": "https://research.nvidia.com/labs/gear/gr00t-2/"},
+  {"name": "Nvidia Cosmos, video", "url": "https://www.nvidia.com/en-us/ai/cosmos/"},
+  {"name": "Nvidia Newsroom, Nemotron 4", "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"},
+  {"name": "Frontier Model Forum", "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"},
+  {"name": "Sulat", "url": "https://news.sulat.com/2026/12/24/nvidia-frontier-models/"}
+ ],
+ "hashtags": ["AI", "Nvidia", "JensenHuang", "Robotics", "AINews"]
+}
