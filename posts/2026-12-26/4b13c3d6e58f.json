@@ -1,0 +1,20 @@
+{
+ "id": "4b13c3d6e58f",
+ "format": "carousel",
+ "story_title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+ "slides": [
+  {"layout": "cover", "img": "posts/2026-12-26/media/metapub-cover.jpg", "pos": "center top", "headline": "Meta staff warned its AI could [pull readers from publishers], filing says"},
+  {"layout": "card", "img": "posts/2026-12-26/media/metapub-notes.jpg", "text": "Internal Meta notes quoted in the filing list a risk: *“We drive traffic away from publishers’ links.”*"},
+  {"layout": "card", "img": "posts/2026-12-26/media/metapub-doa.jpg", "text": "A Meta AI data science lead wrote that Meta is *“DOA”* if too many users click through to pages that *make it no money*."},
+  {"layout": "card", "img": "posts/2026-12-26/media/metapub-desktop.jpg", "text": "In one internal test, only *0.24%* of Meta AI’s responses shared any outside citation."},
+  {"layout": "card", "img": "posts/2026-12-26/media/metapub-app.jpg", "pos": "center 20%", "text": "Meta denies infringement and says its AI training is *fair use*. The judge has *not ruled yet*."},
+  {"layout": "end"}
+ ],
+ "caption": "Meta's own staff warned that its AI answers could take readers away from publishers, according to a court filing made public this week.\n\nThe quotes come from Entrepreneur Media, the company behind Entrepreneur magazine, which is suing Meta in California for copyright infringement. An earlier version of the filing hid much of the evidence. The new version, filed on December 23, restores it.\n\nIn one internal document, Meta listed the risk that \"we drive traffic away from publishers' links\" and that it was benefitting from their content without sharing the money. One participant wrote: \"Value to users is in opposition to value to publishers.\" A Meta AI data science lead said the company would be \"DOA\", short for dead on arrival, if users clicked through at a high rate to pages that earn Meta nothing.\n\nThe filing also says that in one internal test, only 0.24% of Meta AI's responses shared any external citation. Meta admits it used about 715,000 web page records from Entrepreneur's sites to train Llama 4.\n\nThese quotes were chosen by the company suing Meta, and the full conversations are not in the filing. Meta denies infringement and argues that its training is fair use. The judge has not ruled, and a hearing is set for February 25, 2027.\n\nWhy it matters: AI assistants learn from websites, then answer questions so people may never visit them. This case could help decide whether publishers must be paid for that.\n\nShould AI companies pay the sites they learn from? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Entrepreneur Media v. Meta, court filing", "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.459310/gov.uscourts.cand.459310.232.0.pdf"},
+  {"name": "The Next Web", "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing"},
+  {"name": "PPC Land", "url": "https://ppc.land/meta-wanted-an-answer-machine-entrepreneur-says-its-books-paid-for-it/"}
+ ],
+ "hashtags": ["AI", "Meta", "MetaAI", "Copyright", "AINews"]
+}
