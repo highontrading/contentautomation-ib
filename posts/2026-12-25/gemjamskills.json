@@ -1,0 +1,39 @@
+{
+ "id": "gemjamskills",
+ "format": "reel",
+ "story_title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Google is teaching *AI agents* how to *read, play and teach music*.",
+   "clip": {
+    "src": "posts/2026-12-25/media/gemjam-cut.mp4",
+    "start": 0,
+    "seconds": 27.9,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "You can now give an AI agent music lessons. Google Creative Lab has released eight free skills that teach agents how music works.\n\nThe package is called GemJam, and it came out this week on GitHub. A skill is a folder of instructions, reference notes and helper scripts that an AI agent reads before it starts a job. These are made for developers who want to build music apps that run in a web browser.\n\nThe clip shows the demo that inspired it. Someone asks Gemini how to play Ode to Joy, and it answers with notes on a screen keyboard. Then they ask for a version in F major with jazzy chords, and it appears as sheet music that a pianist can play.\n\nThe eight skills cover music theory, sheet music, playback in the browser, a playable piano keyboard and chord analysis from recordings. One can record what you play and give feedback on pitch and timing. Google also includes five sample apps, such as a jazz trio on a 3D stage and a choir of singing puppets.\n\nThe code is free under the Apache 2.0 license. The Gemini features need an API key, and use may be billed. Google says this is not an officially supported product. The license also does not cover other people's songs, so you need the rights to any music you use.\n\nWhy it matters: a small team could use this to build a practice app that listens to a student and creates the next exercise.\n\nWould you learn an instrument with an AI teacher? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Google Creative Lab on GitHub",
+   "url": "https://github.com/googlecreativelab/agent-skills/tree/main/gemjam"
+  },
+  {
+   "name": "Google Creative Lab on X",
+   "url": "https://x.com/GoogleCL/status/2135429913058419135"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Google",
+  "Gemini",
+  "MusicTech",
+  "AINews"
+ ]
+}
