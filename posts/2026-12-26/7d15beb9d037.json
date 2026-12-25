@@ -1,0 +1,18 @@
+{
+ "id": "7d15beb9d037",
+ "format": "reel",
+ "story_title": "Anthropic's Claude flags 1968 nuclear flash in Apollo 8 photos",
+ "slides": [
+  {"layout": "reel", "text": "That dot is *likely a hydrogen bomb*. It sat unnoticed in Apollo 8 photos for 58 years, *until AI found it*.",
+   "clip": {"src": "posts/2026-12-26/media/apollo8flash.mp4", "start": 0, "seconds": 20.5, "audio": false}}
+ ],
+ "caption": "An AI model has pointed to what is likely a hydrogen bomb explosion, hidden in Apollo 8 photos for 58 years.\n\nNitarshan Rajkumar, a researcher at Anthropic, asked Claude Opus 5.6 for photos of nuclear tests taken from space. It led to three frames shot on December 27, 1968, as the crew flew home from the Moon. Rajkumar shared them on X on December 22.\n\nThis reel zooms into the first frame. A bright point sits over western China. In the second photo it is smaller, even though that exposure was longer. In the third it is almost gone. About half an hour later, a small brown patch appears at the same spot.\n\nThe place and time fit a Chinese test of about 3 megatons at Lop Nur. China announced that test the next day, so the bomb was never a secret. The link to the photos is what went unnoticed. One likely reason is that NASA's 1969 index listed the frames as taken on the way to the Moon.\n\nTwo independent analysts, Rupert Deese and Viktor Bulybenko, both traced the flash to the Lop Nur area. Arms control expert Jeffrey Lewis, who once worked at Anthropic, reviewed the find and called it \"the ultimate needle in a haystack\".\n\nIt is not officially confirmed. The detailed measurements have not been formally reviewed, and the exact timing is still uncertain.\n\nWhy it matters: public archives hold millions of images that nobody has time to study closely. AI can suggest where to look, and people can then check the evidence.\n\nWhat should AI search next? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "NASA photo AS08-16-2650", "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=AS08&roll=16&frame=2650"},
+  {"name": "Nitarshan Rajkumar on X", "url": "https://x.com/nitarshan/status/2135440252584055211"},
+  {"name": "Rupert Deese, analysis and image crops", "url": "https://rh.deese.org/posts/apollo-8-flash/"},
+  {"name": "Viktor Bulybenko on GitHub", "url": "https://github.com/vbklgd/apollo8-chinese-nuclear-test"},
+  {"name": "Fstoppers", "url": "https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175"}
+ ],
+ "hashtags": ["AI", "Claude", "Apollo8", "Space", "AINews"]
+}
