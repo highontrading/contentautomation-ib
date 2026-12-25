@@ -1,0 +1,20 @@
+{
+ "id": "violetphone",
+ "format": "reel",
+ "story_title": "This $99 phone has a vibe-codable OS",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This *$99 phone* has no Android and no app store. *AI builds the apps* for you.",
+   "clip": {"src": "posts/2026-12-25/media/violetphone.mp4", "start": 0, "seconds": 28, "audio": true}
+  }
+ ],
+ "caption": "A new $99 phone has no Android, no iOS and no app store. You describe the app you want, and an AI agent builds it.\n\nIt is called the Violet Phone, and it comes from a small team named Immortal Protocols. This reel shows moments from its official hand drawn launch film.\n\nThe phone runs VioletOS, a new open source operating system built on seL4, a small security focused core. It arrives with only six apps: Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music and Settings. Anything else, you build or modify yourself.\n\nThe company says you do not need to know how to code. You do need a Mac running the free Violet companion app. It ships with an AI model called Inkling 2 Mini, and you can connect your ChatGPT account or use another local or cloud model instead.\n\nThe hardware is a Motorola Moto G Play from 2024, with a 6.5 inch display, 4 GB of memory, 64 GB of storage and a 50 megapixel camera.\n\nThe limits are serious. It cannot make calls or send texts, and it cannot call 911. Mobile data works only on T-Mobile for now, although Wi-Fi alone is enough to use it. The company says calls and texts are coming.\n\nThe price is $99 with no subscription, and limited deliveries were promised by Christmas. A free interactive demo is on the website.\n\nWhy it matters: app stores decide what most phones can do. Violet is testing whether people would rather make their own apps.\n\nWhat app would you build first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Violet", "url": "https://tellviolet.com/"},
+  {"name": "VioletOS on GitHub", "url": "https://github.com/Immortal-Protocols/VioletOS"},
+  {"name": "Farb Nivi on X", "url": "https://x.com/farbood/status/2134807574881206607"},
+  {"name": "The Verge", "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"}
+ ],
+ "hashtags": ["AI", "VioletPhone", "VibeCoding", "OpenSource", "AINews"]
+}
