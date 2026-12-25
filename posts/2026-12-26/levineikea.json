@@ -1,0 +1,19 @@
+{
+ "id": "levineikea",
+ "format": "reel",
+ "story_title": "Robots could assemble IKEA furniture within a year, Sergey Levine says",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Could a robot build your *IKEA furniture* within *a year*? Robotics pioneer Sergey Levine thinks it is plausible.",
+   "clipY": 680,
+   "clip": {"src": "posts/2026-12-26/media/levine-ikea.mp4", "start": 0, "seconds": 39.5, "audio": true}
+  }
+ ],
+ "caption": "A robot that assembles IKEA furniture could be plausible within a year, according to one of the best known researchers in robotics.\n\nSergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He made the comment on the Dwarkesh Podcast, in an episode published on December 22. This reel joins two short moments from that interview.\n\nHe was careful about it. Asked if it could happen in a year, he said \"Yeah, I think so\", then added that there are \"a lot of asterisks\". Nobody knows yet if a robot could handle any IKEA item, or only a fixed set of products.\n\nHe thinks cleaning an Airbnb between guests is far harder. With furniture, the robot knows what is in the box. In a stranger's home, it could find anything.\n\nThe small accidents are the real test. If a screw rolls under the couch, a person simply moves the couch. A robot needs many different skills, plus common sense, to recover and carry on.\n\nPhysical Intelligence builds AI models that control many kinds of robots. Its newest model, π1, completes about half of the tasks that take a skilled person just under seven minutes, according to the company's own tests reported by The Next Web. Furniture that takes a person an hour is a much bigger job.\n\nKeep in mind that Levine's company sells this technology, so he has an interest in its success. This is a forecast, not a product launch, and no price or release date was given.\n\nWhich chore would you hand to a robot first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Dwarkesh Podcast, Sergey Levine interview, video", "url": "https://www.dwarkesh.com/p/sergey-levine-2"},
+  {"name": "The Next Web", "url": "https://thenextweb.com/news/sergey-levine-robots-ikea-furniture-dwarkesh-podcast"}
+ ],
+ "hashtags": ["AI", "Robotics", "PhysicalIntelligence", "IKEA", "AINews"]
+}
