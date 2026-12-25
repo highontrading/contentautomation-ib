@@ -1,0 +1,43 @@
+{
+ "id": "0044606332e7",
+ "format": "reel",
+ "story_title": "Netherlands halts Meta smart glasses sales over privacy concerns",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "A court just *banned sales of Meta's smart glasses* in the Netherlands. It says they make *secret filming* too easy.",
+   "clip": {
+    "src": "posts/2026-12-25/media/meta-glasses.mp4",
+    "start": 0,
+    "seconds": 19.4,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "A Dutch court has ordered Meta to stop selling its smart glasses in the Netherlands, saying they make it too easy to film people in secret.\n\nThe Amsterdam District Court gave the ruling on Thursday, December 24. The cases were brought by the consumer group Consumentenbond and the digital rights groups Offlimits and The Firewall.\n\nThe court said the glasses look like ordinary eyewear, and that the small recording light does not warn people well enough. It also said Meta cannot put all the blame for misuse on the people who wear them.\n\nMeta is also barred from using recordings of people living in the Netherlands to train its AI without a valid legal basis. If it does not comply, it faces penalties of 100,000 euros a day from January 18, up to a maximum of 10 million euros.\n\nMeta says it will appeal. It called the ruling \"an incorrect assessment of how our products and privacy protections work\" and says the glasses follow EU privacy law. Meta says the white light, shown at the start of this video, has no off switch, and that covering it disables the camera.\n\nThis is an interim ruling, so it is not the final word. Offlimits says the ban stays in force during the appeal. Claims against EssilorLuxottica, which makes the glasses with Meta, were rejected.\n\nWhy it matters: more than seven million pairs were sold last year, according to AP figures cited by Al Jazeera. Other countries are now weighing limits of their own, including Norway.\n\nShould camera glasses be banned, or is a warning light enough? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Offlimits",
+   "url": "https://offlimits.nl/nieuws/rechter-verbiedt-verkoop-gluurbril-meta-in-nederland"
+  },
+  {
+   "name": "Meta",
+   "url": "https://about.fb.com/news/2026/07/metas-ai-glasses-your-questions-answered/"
+  },
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Meta",
+  "SmartGlasses",
+  "Privacy",
+  "AINews"
+ ]
+}
