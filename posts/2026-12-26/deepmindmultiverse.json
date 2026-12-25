@@ -1,0 +1,39 @@
+{
+ "id": "deepmindmultiverse",
+ "format": "reel",
+ "story_title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Even the *best AI agent* failed *nearly a third* of the jobs in Google DeepMind's new test.",
+   "clip": {
+    "src": "posts/2026-12-26/media/multiverse.mp4",
+    "start": 0,
+    "seconds": 23,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "Even the best AI agent failed nearly a third of the jobs in a tough new test from Google DeepMind.\n\nThe test is called MultiVerse. It puts AI agents inside copies of 35 real services, including Gmail, Slack and Stripe, and asks them to finish the kind of work people hand over every day. Researchers from Google, MLCommons, University College London and Tel Aviv University built it.\n\nThis reel shows a simplified example from the project. Clara asks an agent to email Julian a new dinner time, but she forgets to say what the time is. One agent finds an old 6 PM calendar event and guesses. The other asks her, gets 7:30 PM and sends the right message.\n\nThat mistake was common. In the tasks built around missing details, 29.5% of attempts ended without the agent asking the user for what it needed.\n\nThe top score was 70.0%, from OpenAI's GPT 6 Astra running in a tool called OpenHands. The best open model, Kimi K3, reached 52.4%. The average across all 12 models was 49.2%.\n\nOne caution: the tasks were chosen to be hard. Each one had to defeat a strong AI model before it was accepted, so these are not failure rates for simple daily use.\n\nThe paper is dated November 27. The code and 396 practice tasks are public on GitHub and Hugging Face, while 400 more stay hidden to keep the test fair.\n\nWhy it matters: agents now send emails and issue refunds for us. A wrong guess can look exactly like a finished job, so state the key details and check the result.\n\nWould you let an AI agent send emails for you? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "MultiVerse paper, Google DeepMind",
+   "url": "https://arxiv.org/abs/2611.37957"
+  },
+  {
+   "name": "MultiVerse on GitHub, animation",
+   "url": "https://github.com/google-deepmind/MultiVerse"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "GoogleDeepMind",
+  "AIAgents",
+  "OpenAI",
+  "AINews"
+ ]
+}
