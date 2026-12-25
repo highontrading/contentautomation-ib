@@ -1,0 +1,47 @@
+{
+ "id": "teslacybercab",
+ "format": "reel",
+ "story_title": "Tesla delivers its first Cybercab to a private customer",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Tesla just sold a car with *no steering wheel*. Tesla says it *drove itself* to the buyer.",
+   "clip": {
+    "src": "posts/2026-12-25/media/cybercab.mp4",
+    "start": 0,
+    "seconds": 27.9,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "Tesla has sold a car with no steering wheel and no pedals to a private buyer for the first time, and the company says it drove itself to his home.\n\nThe car is the Cybercab, a two seat robotaxi. It reached Matt Holm, who runs the Tesla Owners Club of Austin, on December 23. His video, shown here, has the gold car parking outside his house in Texas. Elon Musk wrote on X that it \"delivered itself, naturally.\" Electrek notes that Tesla did not say whether a chase car or a remote operator was involved.\n\nThe price is $29,990, plus $299 a month for the self driving subscription. The first month is included, but the car will not drive itself without the plan. Holm put his total at $32,299.88 with tax and fees.\n\nThere are limits. It only works in areas where Tesla runs its robotaxi service, such as Austin and Dallas. It cannot charge from a home socket, so it goes to a Supercharger station. For short moves, the owner drags a joystick on the screen, at up to 2 miles per hour.\n\nYou cannot simply order one yet, as sales are by invitation. The US road safety agency, NHTSA, is also investigating whether a car without a brake pedal or mirrors meets federal rules.\n\nWhy it matters: self driving cars have mostly been something you hire for a ride. This one belongs to a person, and it cannot be driven the usual way if the software stops.\n\nWould you buy a car with no steering wheel? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Matt Holm on X",
+   "url": "https://x.com/MattHolm3/status/2135781925860110636"
+  },
+  {
+   "name": "Elon Musk on X",
+   "url": "https://x.com/elonmusk/status/2135784277367533998"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+  },
+  {
+   "name": "Electrek",
+   "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
+  },
+  {
+   "name": "Not a Tesla App",
+   "url": "https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Tesla",
+  "Cybercab",
+  "Robotaxi",
+  "AINews"
+ ]
+}
