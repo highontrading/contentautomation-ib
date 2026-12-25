@@ -1,0 +1,20 @@
+{
+ "id": "seedance26",
+ "format": "reel",
+ "story_title": "ByteDance's Seedance 2.6 debuts at No. 2 in AI video but is the most expensive model near the top",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "No camera filmed this. *ByteDance's new AI* made the video, the voices *and the sound*.",
+   "clip": {"src": "posts/2026-12-25/media/seedance26.mp4", "start": 0, "seconds": 18, "audio": true}
+  }
+ ],
+ "caption": "ByteDance's newest AI video model has entered the global rankings near the top, and it costs far more than its rivals.\n\nSeedance 2.6 comes from the company behind TikTok. It was unveiled on December 16 in Shanghai. This week it reached second place for turning images into video on the Artificial Analysis leaderboard, behind Kling 4.5 Preview. It is third for turning text into video.\n\nEvery scene in this reel was made by Seedance 2.6. The ramen shop, including its dialogue, and the waterfall began as written prompts. The cat began as a single photo. All three are examples from the model's page on Replicate.\n\nThe model creates picture and sound together, so speech, effects and music match the action. One clip can run for up to 30 seconds, in resolutions up to 4K. Users can guide it with as many as 50 reference files: 30 images, 10 videos and 10 audio clips. It can also edit or extend an existing video.\n\nThe catch is the price. Artificial Analysis lists it at $37.32 per minute of video, compared with $14.76 for Kling 4.5 Preview. That matches ByteDance's international rate for 1080p. A 4K minute costs about $61.\n\nDevelopers can use it now through BytePlus, ByteDance's international cloud service, and through Replicate.\n\nWhy it matters: a short scene with actors, a set and sound can now start as one paragraph of text. For creators, the question is shifting from whether AI can do it to whether it is worth the cost.\n\nCould you tell this was AI? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Seedance 2.6 on Replicate", "url": "https://replicate.com/bytedance/seedance-2.6"},
+  {"name": "Artificial Analysis", "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"},
+  {"name": "TechNode", "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/"},
+  {"name": "Pandaily", "url": "https://pandaily.com/bytedance-seedance-2-6-api-launch-flash-pricing-cut"}
+ ],
+ "hashtags": ["AI", "Seedance", "ByteDance", "AIVideo", "AINews"]
+}
