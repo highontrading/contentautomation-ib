@@ -1,0 +1,39 @@
+{
+ "id": "6786c11a375e",
+ "format": "reel",
+ "story_title": "Nvidia researchers rebuild OpenAI's GPT-Ada rally film with 515 agents",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Nvidia used *515 AI agents* to rebuild OpenAI's rally film. The AI bill: *$4,519 for 40 seconds.*",
+   "clip": {
+    "src": "posts/2026-12-26/media/nvidiarally.mp4",
+    "start": 0,
+    "seconds": 26,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "Nvidia researchers used 515 AI agents to rebuild a film made with an OpenAI model that the public cannot use yet.\n\nOpenAI showed a rally car driving through rain to present GPT-Ada, its unreleased model. A team at Nvidia has now recreated that scene in Blender, the free 3D software. In the first half of the video, Nvidia's version is on top and OpenAI's is below.\n\nThis is not a normal AI video generator. The agents write code that builds the car, the road and the rain as 3D objects, so every part can be edited later.\n\nThe team credits GPT-6.3 Astra, a model anyone can use, plus its own system called nano code2video. The project's log says Claude models also wrote part of the code.\n\nIt was not cheap. The 40 second film used about 6.28 billion tokens, the small chunks of text AI reads and writes. The model cost was $4,518.60, before paying for the graphics chips. The run took about 32 hours.\n\nPeople helped too. The log says work was paused, redone and corrected by hand, so this was not one prompt and one click. Nvidia's Yukang Chen says the result is comparable to OpenAI's scene, but that is the team's own view.\n\nThe code is free on GitHub as an early research preview. The full system needs a computer cluster, and the rally film uses extra files that are not included.\n\nWhy it matters: a result shown with a private model was closely copied in days using tools others can get.\n\nWhich version looks more real to you, Nvidia's or OpenAI's? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Nvidia, project code and results",
+   "url": "https://github.com/NVlabs/nanolize"
+  },
+  {
+   "name": "Project demo page",
+   "url": "https://nanolize.github.io/nanolize-rally/"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Nvidia",
+  "OpenAI",
+  "Blender",
+  "3DAnimation"
+ ]
+}
