@@ -1,0 +1,40 @@
+{
+ "id": "flashcua",
+ "format": "reel",
+ "story_title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This open source AI uses a computer *2.3x faster* than OpenAI's Skydive in an *aim test*.",
+   "clipY": 660,
+   "clip": {
+    "src": "posts/2026-12-26/media/flashcua.mp4",
+    "start": 0,
+    "seconds": 40,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "A small university team has built an open source AI that uses a computer more than twice as fast as OpenAI's Skydive in a reaction test.\n\nIt is called FlashCUA. Pranjal Aggarwal and Sean Welleck of Carnegie Mellon University released it on December 22. You type or say what you want, the AI looks at your screen, and it clicks and types for you.\n\nIn an aim test with 30 targets, FlashCUA averaged 219 milliseconds per target. Skydive, OpenAI's tool for controlling a computer, averaged 504. In a Google Flights search, FlashCUA finished in 7.7 seconds and Skydive in 10.\n\nThe team did not train a new model. They took existing open models, such as Qwen4, and sped up everything around them. One trick is to send only the parts of the screen that changed. Another is to shrink each click command from about 50 tokens, the small chunks of text an AI writes, to under 10.\n\nFaster does not mean better at everything. On a set of 50 computer tasks, the Qwen4 version scored 75.8%, against 87.6% for Skydive in its default mode. A larger version using DeepSeek matched Skydive's score, but it needs four high end Nvidia GPUs. These are the team's own tests.\n\nThe code is free on GitHub under the Apache 2.0 license, but you need a powerful Nvidia B300 GPU to run it, and the team calls it expensive to run. They also advise against using it for real work without more training.\n\nWhy it matters: AI helpers that click around for you have often felt slow. This suggests that much of the wait can be fixed with better engineering.\n\nWould you let an AI control your computer? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Carnegie Mellon University, FlashCUA",
+   "url": "https://cmu-l3.github.io/blog/2026/flashcua/"
+  },
+  {
+   "name": "GitHub, FlashCUA",
+   "url": "https://github.com/Pranjal2041/FlashCUA"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "OpenSource",
+  "AIAgents",
+  "OpenAI",
+  "AINews"
+ ]
+}
