@@ -1,0 +1,16 @@
+{
+ "id": "lento10",
+ "format": "reel",
+ "story_title": "Striding AI releases Lento 1.0: a 27B robot model 12X faster than cloud systems",
+ "slides": [{"layout": "reel",
+  "text": "This robot AI trained *only in simulation*. It picks each move in *0.89 seconds*, against 11 for GPT-6 Astra.",
+  "clip": {"src": "posts/2026-12-27/media/lento.mp4", "start": 0, "seconds": 31.1, "audio": false}}],
+ "caption": "A new open robot AI chooses its next move about 12 times faster than GPT-6 Astra, and it never trained on a real robot.\n\nIt is called Lento 1.0. Singapore startup Striding AI announced it on December 23, after building it with Tsinghua University and Infinigence.\n\nLento looks through the robot's cameras, reads an instruction and picks one simple action at a time, such as move, grip or stop. Then it looks again and corrects mistakes. It learned this from about 6,600 simulated runs.\n\nIn this reel, robots running Lento solve an equation, keep going while a person moves the plate and the corn, type a word, wipe up a spill and play piano. The clips are sped up, so the real robots move more slowly.\n\nIn the team's tests on a real robot arm, Lento took 0.89 seconds per action, against 11.10 for GPT-6 Astra. Full tasks took about 71 seconds instead of 166.\n\nSpeed has a cost. Lento succeeded in 82.5 percent of 40 trials, while GPT-6 Astra reached 97.5 percent. These are the team's own results, and the timing leaves out network delay.\n\nThe model is free to download on Hugging Face under the Apache 2.0 license. It is for robotics developers, not home users, and the real robot tests ran on eight Nvidia H100 chips.\n\nWhy it matters: a robot that pauses for 11 seconds before every move is hard to work beside. Faster decisions let it react when something changes.\n\nWould you pick a faster robot or a more accurate one? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Lento 1.0 project page and videos", "url": "https://lento-1.github.io"},
+  {"name": "Research paper", "url": "https://arxiv.org/abs/2612.18627"},
+  {"name": "Model on Hugging Face", "url": "https://huggingface.co/striding-ai/Lento-1.0"},
+  {"name": "HumanoidMegaHub", "url": "https://www.humanoidmegahub.com/news/striding-ai-releases-lento-10-a-27b-robot-model-that-decides-12-times-faster-tha"}
+ ],
+ "hashtags": ["AI", "Robotics", "Lento", "StridingAI", "OpenSource"]
+}
