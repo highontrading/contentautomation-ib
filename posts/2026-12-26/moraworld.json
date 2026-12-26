@@ -1,0 +1,43 @@
+{
+ "id": "moraworld",
+ "format": "reel",
+ "story_title": "Morphi releases MoRA-World, an AI generated world where robots can practice",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Robots can now *practice in an AI generated world*. Real robot success jumped from *18% to 66%* in the maker's tests.",
+   "clip": {
+    "src": "posts/2026-12-26/media/moraworld.mp4",
+    "start": 0,
+    "seconds": 28,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "Robots can now practice inside an AI generated world before they touch the real one.\n\nMorphi, a Chinese robotics startup, has released MoRA-World, with a technical report and open code published on December 23. It is a simulator that mixes two tools: 3D geometry tracks how the robot and objects move, and an AI video model draws what the robot's cameras would see.\n\nThat is what this reel shows. Plain wireframe and grey scenes turn into realistic video. A person wearing a VR headset can also steer the generated world live, at 24 frames per second.\n\nThe useful part is the training. From a single demonstration, an AI coding agent plans new movements for different layouts, and MoRA-World turns each one into realistic training video. The model itself learned from more than 5,000 hours of robot and human hand footage.\n\nIn Morphi's own tests on real robots, average success across five tasks rose from 18 percent to 66 percent when training used this generated data. In fruit sorting, mixing real and generated examples gave 10 successes out of 10, compared with 3 out of 10 using real examples alone.\n\nThese are early results. Each bar in the tests covers only ten trials, and the team says soft objects that change shape may need new grasp planning.\n\nThe code is free under the Apache 2.0 license. The model weights need an access request on Hugging Face and carry separate license terms.\n\nWhy it matters: collecting data on real robots is slow and expensive. If practice in a generated world keeps working, robots could learn new chores from far fewer human demonstrations.\n\nWhich chore should robots learn first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Morphi, MoRA-World project page and video",
+   "url": "https://morphi-ai.github.io/world-engine/"
+  },
+  {
+   "name": "MoRA-World technical report, arXiv",
+   "url": "https://arxiv.org/abs/2612.40964"
+  },
+  {
+   "name": "MoRA-World code, GitHub",
+   "url": "https://github.com/morphi-ai/MoRA-World"
+  },
+  {
+   "name": "Today for AI",
+   "url": "https://todayforai.com/en/story/story-868794b8-e1e"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Robotics",
+  "WorldModel",
+  "Robots",
+  "AINews"
+ ]
+}
