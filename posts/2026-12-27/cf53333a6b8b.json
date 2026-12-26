@@ -1,0 +1,39 @@
+{
+ "id": "cf53333a6b8b",
+ "format": "reel",
+ "story_title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "AI that fits *on a laptop* catches up with the best models in the world in about *11 months*, on average.",
+   "clip": {
+    "src": "posts/2026-12-27/media/laptopai.mp4",
+    "start": 0,
+    "seconds": 25,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "Open AI models that fit on a laptop reach the level of the world's best models about 11 months later, according to new analysis from the research group Epoch AI.\n\nPublished on December 22, the study tracks record setting models since January 2024 using Epoch's own capability index. It compares the best models of any kind with the best downloadable models under 40 billion parameters, small enough for a 48GB MacBook Pro. The average delay was 11.2 months.\n\nThe newest record holder is Meta's Muse Glimmer 1.5, released on December 18. Epoch scores it close to Claude Opus 4.6 and Gemini 3.1 Pro, both from February 2026.\n\nEpoch also ran the top three small models on a real 48GB MacBook Pro. All three finished a short coding agent task, in times from about 4 minutes to about 16 minutes. That was one task, so your speeds may differ.\n\nThere are two catches. Small models are far weaker at recalling facts without internet access, where the delay is about 28 months. The overall gap is also growing, because the biggest models are improving faster.\n\nAnyone can download these models. Muse Glimmer 1.5 is free under the Apache 2.0 license, but the laptop is not cheap: Epoch cites a price of $3,299 for a suitable MacBook Pro.\n\nWhy it matters: a model on your own machine can work without sending your files to a cloud service. If the trend holds, Epoch expects a laptop model to match Claude Fable 5 around the middle of 2027.\n\nWould you run AI on your own laptop instead of the cloud? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Epoch AI, data insight by Avery Yen (CC BY)",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+  },
+  {
+   "name": "CEO Economy",
+   "url": "https://ceoeconomy.com/article/meta-muse-glimmer-1-5-30b-open-model-frontier-on-a-laptop"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/meta-s-muse-glimmer-1-5-brings-a-30b-coding-agent-to-your-laptop"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "OpenSourceAI",
+  "EpochAI",
+  "LocalAI",
+  "AINews"
+ ]
+}
