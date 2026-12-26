@@ -1,0 +1,35 @@
+{
+ "id": "fa9f6c3acccc",
+ "format": "reel",
+ "story_title": "Anthropic's OSS Scanner led to 21,337 open-source fixes in 2 months",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "*594 open source projects* signed up for an AI bug hunter. In two months, *21,337 of its reports* led to fixes.",
+   "clip": {
+    "src": "posts/2026-12-26/media/ossscanner.mp4",
+    "start": 0,
+    "seconds": 24,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "An AI security scanner has led to 21,337 fixes in open source software in about two months.\n\nThe tool is Anthropic's OSS Scanner. It uses Claude models to look for security bugs in open source projects, then sends a private report, usually with a suggested fix. Anthropic published the first results on December 22.\n\nBy December 15 it had sent 85,077 reports, and 594 projects had signed up. About one in four has been fixed so far. For the bugs rated high or critical, it is 36%.\n\nIn its first two weeks, the scanner led to as many serious fixes as the previous six months of reports checked by hand.\n\nAre the reports any good? Outside experts reviewed 100 of the serious ones, and 99 met Anthropic's standard. The other was a real bug that was already public. Low severity reports did worse, with 39 of 51 passing.\n\nPeople still do much of the work. Among merged fixes, 17% used Claude's patch unchanged, 49% made small edits, and 34% rewrote it or used their own. Some volunteers also found the reports too long or the batches too large.\n\nThese are Anthropic's own figures, and projects that choose to join may be more likely to fix bugs. The scanner is free for open source projects that enroll. Anthropic puts its AI cost at $79 per report on average.\n\nWhy it matters: open source code sits inside many of the apps and websites we use every day. Finding bugs is getting faster, so the next challenge is having enough people to fix them.\n\nShould AI be allowed to fix security bugs on its own? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Anthropic, OSS Scanner early results",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+  },
+  {
+   "name": "Cyber Security News",
+   "url": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "CyberSecurity",
+  "OpenSource",
+  "Anthropic",
+  "AINews"
+ ]
+}
