@@ -1,0 +1,21 @@
+{
+ "id": "fc157bb88144",
+ "format": "carousel",
+ "story_title": "Apps pretending to be Meta's Muse AI are stealing Facebook accounts",
+ "slides": [
+  {"layout": "cover", "img": "posts/2026-12-26/media/fakemuse-cover.jpg", "pos": "center", "headline": "Fake Muse AI apps could [hijack your Facebook], even with 2FA on"},
+  {"layout": "card", "img": "posts/2026-12-26/media/fakemuse-ads.jpg", "text": "Fake apps bought *the top ad spot* in App Store search, above the *real Meta and Facebook apps*."},
+  {"layout": "card", "img": "posts/2026-12-26/media/fakemuse-flip.jpg", "text": "Apple reviewed a *harmless tool*. Later, a remote server switched it into a *Meta login screen*."},
+  {"layout": "card", "img": "posts/2026-12-26/media/fakemuse-login.jpg", "text": "The Facebook login was *real*. The app kept the *signed-in session* afterwards, so 2FA did not help."},
+  {"layout": "card", "img": "posts/2026-12-26/media/fakemuse-real.jpg", "text": "Before you log in, check the developer name. Meta's real apps say *Meta Platforms, Inc.*"},
+  {"layout": "end"}
+ ],
+ "caption": "Fake versions of Meta's Muse AI agent got onto Apple's App Store and were built to take over Facebook accounts, even when two factor authentication was switched on.\n\nSecurity researcher Hussein Saleh published the findings on December 17. He traced a group of apps that copied Meta's branding, including Muse Agent, Agen AI and Business Manager Pilot AI. Apple has since removed them.\n\nThe apps looked like ordinary AI tools when Apple reviewed them. After approval, a remote server could switch on a screen with a Facebook login button, with no app update needed. Some also bought the top ad spot in App Store search, above Meta's own apps.\n\nThe button opened the real Facebook login page inside the app. Once someone signed in, the app could keep the session that proves they are logged in. That is why a two factor code did not stop it. Attackers could then reach Pages, ad accounts and budgets, and linked Instagram and WhatsApp accounts.\n\nSaleh's tracker lists 39 fake Meta apps reported since July 2025, with 38 removed by December 23. Not all of them stole logins, and it is not known how many people were affected.\n\nHow to stay safe: check that the developer is Meta Platforms, Inc. before you install. If you signed in to a fake app, delete it, change your Facebook password from a device you trust, and sign out of all other sessions in Accounts Center.\n\nDo you check the developer name before installing an app? Tell us in the comments, and share this with anyone who runs a Facebook Page.",
+ "sources": [
+  {"name": "Hussein Saleh, original investigation", "url": "https://husseinsaleh.com/2026/12/17/fake-meta-muse-ai-apps-steal-facebook-accounts/"},
+  {"name": "Fake Meta Apps Tracker", "url": "https://husseinsaleh.com/fake-meta-apps-tracker/"},
+  {"name": "Malwarebytes", "url": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on"},
+  {"name": "The Hacker News", "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"}
+ ],
+ "hashtags": ["AI", "MuseAI", "Meta", "CyberSecurity", "AINews"]
+}
