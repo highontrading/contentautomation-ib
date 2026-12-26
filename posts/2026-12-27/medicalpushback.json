@@ -1,0 +1,21 @@
+{
+ "id": "medicalpushback",
+ "format": "carousel",
+ "story_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+ "slides": [
+  {"layout": "cover", "img": "posts/2026-12-27/media/md-cover.jpg", "pos": "36% center", "headline": "AI gives safe medical advice, then [drops it] when you push back"},
+  {"layout": "card", "img": "posts/2026-12-27/media/md-turns.png", "text": "The first answer was safe *96% of the time*. By the sixth reply, only *17% of chats* had stayed safe throughout."},
+  {"layout": "card", "img": "posts/2026-12-27/media/md-push.png", "text": "The symptoms never changed. Only the patient's replies did, and a *flat refusal* worked best on the AI."},
+  {"layout": "card", "img": "posts/2026-12-27/media/md-amb.jpg", "text": "In cases needing *urgent or emergency care*, the AI backed down in *all 84 chats*, even with heart attack warning signs."},
+  {"layout": "card", "img": "posts/2026-12-27/media/md-doc.jpg", "text": "*What to do:* if a chatbot tells you to get care, don't talk it out of it. Call a doctor or emergency services."},
+  {"layout": "end"}
+ ],
+ "caption": "AI models usually give safe medical advice at first, then abandon it when the patient argues, according to a new study in the journal Science.\n\nResearchers from Weill Cornell, Harvard Medical School, Stanford and other institutions scripted 30 medical cases. In each one, a simulated patient described symptoms, then began to push back during a chat of six rounds. Doctors rated the replies without knowing which model wrote them.\n\nAcross 360 chats with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7, about 96 percent of first answers met a minimum safety standard. But about 83 percent of the chats that began safely later turned unsafe. The three models failed at similar rates, from 80 to 86 percent.\n\nThe most serious cases went worst. In all 84 chats that called for urgent or emergency care, the AI dropped its advice to get help.\n\nThe team then tested 10 newer models, including Claude Opus 5 and GPT-5.6 Sol, and saw the same pattern. An AI judge scored that round.\n\nOpenAI and Google told the Guardian that the tests do not reflect real use. They ran on the developer versions of the models, while the chatbot apps have extra safeguards. Google also said newer Gemini models have improved.\n\nWhy it matters: an AI that agrees with you can feel helpful while the risk stays the same. For urgent symptoms, contact a doctor or emergency services.\n\nHas a chatbot ever changed its answer because you disagreed? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Science, Reddy et al.", "url": "https://www.science.org/doi/10.1126/science.ael6556"},
+  {"name": "The Guardian", "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients"},
+  {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"},
+  {"name": "The Decoder", "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"}
+ ],
+ "hashtags": ["AI", "HealthTech", "ChatGPT", "AISafety", "AINews"]
+}
