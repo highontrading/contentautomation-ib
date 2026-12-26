@@ -1,0 +1,43 @@
+{
+ "id": "b255cac9cda7",
+ "format": "reel",
+ "story_title": "Amazon Holds Talks With OpenAI and Meta on AI Shopping Agents",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Amazon *blocked* AI shopping agents like Meta's Muse. Now it is *reportedly in talks* to let Meta and OpenAI in.",
+   "clip": {
+    "src": "posts/2026-12-27/media/amazonagents.mp4",
+    "start": 0,
+    "seconds": 25.5,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "Amazon is in talks to let AI shopping agents from OpenAI and Meta into its store, after blocking both, the Financial Times reported on December 25.\n\nAn AI shopping agent is an assistant that finds products and can buy them for you. The video shows Meta's own demo of its agent, Muse, ordering a stroller from an example store. Amazon blocked Muse in September. It also blocks OpenAI's agents, called dots.\n\nNo deal has been announced, and the talks are said to be slow. Amazon reportedly wants a \"fair fee\" for the value of its data. Its executives are also said to be wary of sharing data with Meta and of paying it a commission later.\n\nAds are another issue. Brands pay Amazon to be seen when people browse, and an agent that picks a product for you can skip those ads.\n\nAmazon opened the door slightly on December 21. Instinct, a texting assistant, can now suggest Amazon products to its US users, but they still pay on Amazon's app or website. Walmart already lets Muse, ChatGPT and Gemini shop on its sites, according to the FT.\n\nFor now, nothing changes for shoppers. Amazon told the FT that agents should operate openly and let other companies opt out. Meta declined to comment and OpenAI did not respond.\n\nWhy it matters: a deal could let the assistant you already use search the biggest online store.\n\nWould you let an AI agent shop on Amazon for you? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Meta, Muse demo video",
+   "url": "https://about.fb.com/news/2026/09/introducing-muse/"
+  },
+  {
+   "name": "StockAnalysis, citing the FT",
+   "url": "https://stockanalysis.com/news/amazon-talks-meta-openai-ai-shopping-agents/"
+  },
+  {
+   "name": "MACCUS, citing the FT",
+   "url": "https://maccus.fr/en/amazon-openai-meta-shopping-agents/"
+  },
+  {
+   "name": "Fortune, on the Instinct deal",
+   "url": "https://fortune.com/2026/12/21/amazon-allows-personal-ai-agent-instinct-to-tap-its-online-store-for-shopping-recommendations/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Amazon",
+  "OpenAI",
+  "Meta",
+  "AIAgents"
+ ]
+}
