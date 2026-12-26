@@ -53,6 +53,12 @@ def cmd_build(a):
 
 def cmd_today(a):
     sch = _schedule()
+    try:
+        graph.whoami()
+    except graph.GraphError as e:  # e.g. 200/5258005 "API access blocked": no point going further
+        print(json.dumps({"ok_to_post": False, "meta_api_error": str(e)[:200],
+                          "fix": "Meta has blocked the app or tokens; Sir must fix it in Meta (see README, Troubleshooting)"}))
+        return
     n, last = state.posted_today()
     q = graph.publishing_limit()
     ok = n < sch["daily_cap"] and q["used"] <= 90 and (last is None or last >= sch["min_gap_minutes"])
@@ -83,7 +89,11 @@ def cmd_publish(a):
     ig_id, ig_link = graph.ig_post(files, text)
     result.update(instagram_id=ig_id, instagram_url=ig_link)
     print("Instagram:", ig_link)
-    if sched.get("facebook", True) and not a.no_facebook:
+    fb_pause = state.facebook_paused(hours=3)
+    if fb_pause:
+        result["facebook_skipped"] = fb_pause
+        print("Facebook skipped:", fb_pause)
+    elif sched.get("facebook", True) and not a.no_facebook:
         try:
             fb_id, fb_link = graph.fb_post(files, text)
             result.update(facebook_id=fb_id, facebook_url=fb_link)

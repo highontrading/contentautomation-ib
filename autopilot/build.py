@@ -15,7 +15,12 @@ post.json
   "sources": [{"name": "Google", "url": "https://..."}],
   "hashtags": ["AI", "GoogleAI"]
 }
-A reel is one slide: {"layout": "reel", "text": "Hook line", "clip": {...}} (1080 x 1920).
+A reel is one slide (1080 x 1920), either one clip:
+    {"layout": "reel", "text": "Hook line", "clip": {...}}
+or a sequence of scenes, each with its own line and a clip OR a still image (stills get a
+slow zoom, so a reel never needs a video source):
+    {"layout": "reel", "scenes": [{"text": "Hook", "img": "https://...", "seconds": 4},
+                                  {"text": "Fact", "clip": {"src": "https://...mp4", "start": 2}, "seconds": 6}]}
 Output: work/<id>/out/01.jpg, 02.mp4, ... in slide order, plus work/<id>/manifest.json."""
 import base64
 import hashlib
@@ -116,6 +121,48 @@ def _landscape(path):
         return True
 
 
+def _still_clip(img, out, seconds, room):
+    """Turn a still image into a clip with a slow push-in, sized to fit the clip area."""
+    w, h = Image.open(img).size
+    cw = 1080
+    ch = min(room, int(cw * h / w) // 2 * 2)
+    frames = int(seconds * 30)
+    vf = (f"scale={cw * 2}:{ch * 2}:force_original_aspect_ratio=increase,crop={cw * 2}:{ch * 2},"
+          f"zoompan=z='1+0.10*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={cw}x{ch}:fps=30")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", img, "-vf", vf, "-frames:v", str(frames),
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", out],
+                   check=True, capture_output=True)
+    return out
+
+
+def _reel_scenes(s, folder, name, out):
+    """Build each scene (card + clip or animated still) and join them into one reel."""
+    parts = []
+    for j, sc in enumerate(s["scenes"], 1):
+        sc = dict(sc)
+        card = {"layout": "reel", "text": sc.get("text", ""), "clipY": sc.get("clipY", 780)}
+        png = _render(card, folder, f"slide-{name}-{j}")
+        secs = sc.get("seconds", 5)
+        if sc.get("clip"):
+            c = sc["clip"]
+            src = _fetch(c.get("src"), folder, "clip")
+            start, audio = c.get("start", 0), c.get("audio", False)
+        elif sc.get("img"):
+            src = _still_clip(_fetch(sc["img"], folder, "img"), os.path.join(folder, f"still-{name}-{j}.mp4"),
+                              secs, 1920 - card["clipY"] - 140)
+            start, audio = 0, False
+        else:
+            raise RuntimeError(f"reel scene {j} needs a clip or an img")
+        parts.append(_compose(png, src, os.path.join(folder, f"scene-{name}-{j}.mp4"), start, secs,
+                              card["clipY"], keep_audio=audio, height=1920))
+    ins = sum((["-i", p] for p in parts), [])
+    fc = "".join(f"[{i}:v][{i}:a]" for i in range(len(parts))) + f"concat=n={len(parts)}:v=1:a=1[v][a]"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", "30", "-c:a", "aac", "-b:a", "128k",
+                    "-movflags", "+faststart", out], check=True, capture_output=True)
+    return out
+
+
 def _jpg(png, out):
     Image.open(png).convert("RGB").save(out, quality=94, subsampling=0)
     return out
@@ -144,6 +191,11 @@ def build(post_path):
         if total > 1 and lay in ("video", "card"):
             s.setdefault("index", k)
             s.setdefault("total", total)
+        if lay == "reel" and (s.get("scenes") or (s.get("img") and not s.get("clip"))):
+            if not s.get("scenes"):
+                s["scenes"] = [{"text": s.get("text", ""), "img": s["img"], "seconds": s.get("seconds", 8)}]
+            files.append(_reel_scenes(s, folder, name, os.path.join(out_dir, name + ".mp4")))
+            continue
         if s.get("img"):
             s["img"] = os.path.basename(_fetch(s["img"], folder, "img"))
         png = _render(s, folder, "slide-" + name)
