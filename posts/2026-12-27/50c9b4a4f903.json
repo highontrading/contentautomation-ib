@@ -1,0 +1,21 @@
+{
+ "id": "50c9b4a4f903",
+ "format": "carousel",
+ "story_title": "North Korean FaceStealer hackers used Gemini, ChatGPT, Claude and Grok",
+ "slides": [
+  {"layout": "cover", "img": "posts/2026-12-27/media/fs-cover.jpg", "pos": "center", "headline": "North Korean hackers used [ChatGPT, Gemini, Claude and Grok] to steal crypto"},
+  {"layout": "card", "img": "posts/2026-12-27/media/fs-days.png", "text": "The hackers opened *Gemini on 121 days* in one year. Chat titles point to *malware and fake meeting links*."},
+  {"layout": "card", "img": "posts/2026-12-27/media/fs-cycle.jpg", "text": "They hijack a real person's account, then invite their contacts to a *fake Zoom or Teams call*."},
+  {"layout": "card", "img": "posts/2026-12-27/media/fs-grid.jpg", "text": "The face on the call is often a *secret webcam recording* of an earlier victim. The FBI seized *over 900*."},
+  {"layout": "card", "img": "posts/2026-12-27/media/fs-popup.jpg", "text": "Then comes a fake audio problem and a \"fix\" to paste. *Never paste code to repair a call.* This is a researcher's demo."},
+  {"layout": "end"}
+ ],
+ "caption": "North Korean hackers used ChatGPT, Gemini, Claude and Grok to help run a scheme tied to more than 400 million dollars in stolen crypto.\n\nThe Wall Street Journal reported the findings on December 25 after reviewing data from the hackers' own servers, which held files from over 1,400 victims. The FBI calls the scheme FaceStealer. The 400 million figure covers the whole operation, not only the parts that used AI.\n\nHere is how it works. The hackers take over a real person's Telegram or LinkedIn account and invite their contacts to a fake Zoom or Teams call. On screen, the target sees a secretly recorded webcam video of someone they know. Then a message claims the audio is broken and offers a fix. That fix installs malware.\n\nOver one year, the hackers visited Gemini on 121 days, ChatGPT on 107, Claude on 49 and Grok on 39. Chat titles point to help with malware, fake meeting links and access to crypto wallets.\n\nThe chatbots refused some requests, and the hackers tried to get around that, for example by posing as a company technology chief. OpenAI and Anthropic said they closed linked accounts earlier this year. Google said it bans using its AI for cyberattacks. xAI did not respond to the Journal.\n\nHow to stay safe, according to the FBI: join calls through the official app with an invite code, keep your webcam off until you can see and talk to the person, and never paste code to fix a call.\n\nWould you spot a fake call from a friend? Tell us in the comments, and share this with someone who works in tech or crypto.",
+ "sources": [
+  {"name": "FBI FLASH report on FaceStealer", "url": "https://www.ic3.gov/CSA/2026/261112.pdf"},
+  {"name": "US Department of Justice", "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency"},
+  {"name": "The Next Web, on the Wall Street Journal investigation", "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"},
+  {"name": "JUMPSEC, fake call demo", "url": "https://www.jumpsec.com/guides/inside-a-dprk-bluenoroff-clickfix-kit/"}
+ ],
+ "hashtags": ["AI", "CyberSecurity", "ChatGPT", "Crypto", "AINews"]
+}
