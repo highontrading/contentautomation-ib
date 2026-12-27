@@ -1,0 +1,43 @@
+{
+ "id": "f8bc34cf0b53",
+ "format": "reel",
+ "story_title": "He tried to limit Meta's AI agent. He says it read his Signal anyway",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "A man is suing *Meta*. He says its AI agent *read his private Signal messages*, even after he tried to limit it.",
+   "clip": {
+    "src": "posts/2026-12-28/media/musesignal.mp4",
+    "start": 0,
+    "seconds": 30,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "A California man is suing Meta, saying its AI agent Muse read his private Signal messages even after he tried to limit what it could access.\n\nThe proposed class action was filed on December 18 in federal court in Northern California. It also says Muse reached his health and bank information. These are claims, and no court has ruled on them. According to PPC Land, the complaint does not say which messages were read or how he found out.\n\nMuse launched in the US in September. It is an AI agent, which means it can connect to your apps and do tasks for you.\n\nSignal scrambles messages so that only the sender and the receiver can read them, and nobody is saying that was broken. The weak spot is your own phone, which has to show the message to you. An app that is allowed to see your notifications can read it there.\n\nReuters tested this in November with Signal staff and the AI Now Institute. When asked, Muse got Signal messages on an Android phone and an Apple laptop. An iPhone blocked it, and an Apple update has since closed the laptop route.\n\nMeta says Muse has built in protections and controls that put people in charge. In November it called the cases Reuters found isolated incidents. Florida's attorney general has also sent Meta a subpoena about Muse.\n\nOn Android, search your settings for notification access and switch off any app that does not need it. In Signal, you can also set notifications to show no name or message.\n\nWould you let an AI agent see your notifications? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Meta, Muse launch video",
+   "url": "https://about.fb.com/wp-content/uploads/2026/09/Introducing-Muse_Sizzle-Video.mp4"
+  },
+  {
+   "name": "PPC Land",
+   "url": "https://ppc.land/he-tried-to-limit-metas-ai-agent-he-says-it-read-his-signal-anyway/"
+  },
+  {
+   "name": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/as-meta-bets-big-on-muse-ai-agent-early-safety-mishaps-surface-5035458"
+  },
+  {
+   "name": "Signal Support",
+   "url": "https://support.signal.org/hc/en-us/articles/360043273491-Notification-Options"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Meta",
+  "Signal",
+  "Privacy",
+  "AINews"
+ ]
+}
