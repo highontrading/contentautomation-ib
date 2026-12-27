@@ -1,0 +1,13 @@
+{
+ "id": "antigravityapps",
+ "format": "reel",
+ "story_title": "Google's Antigravity Apps Turns One Prompt Into a Live Web App",
+ "slides": [{"layout": "reel", "text": "Google's AI can now build a web app from a chat prompt and put it *live online* for you. Even a *floating* fireplace.", "clip": {"src": "posts/2026-12-27/media/antigravityapps.mp4", "start": 0, "seconds": 28, "audio": false}}],
+ "caption": "Google's Antigravity can now build a web app from a chat prompt and publish it online, with a real link you can share.\n\nThe feature is called Antigravity Apps. Antigravity is Google's tool for building software with AI agents. You describe the app you want, and the agent writes it and sets up the hosting, the web address, a database and Google Sign-In when the app needs them.\n\nThe fireplace in this reel is a live app called Gravity Hearth, made by Timothy Jordan of Google. A dial changes the gravity, so the logs, the armchair and even the cat start to float. Google shared the walkthrough on December 24 and says you can build your own in about 10 minutes. The space game and the pottery booking site are also Google's examples.\n\nYou need a personal Google AI Pro or Ultra plan. Free, Plus, work and school accounts do not have it. Eligible users can keep up to 10 apps online at no extra cost, with no credit card. That allowance depends on your country and on never having had a paid Google Cloud billing account.\n\nTo try it, start a Remote Agents conversation in Antigravity on the web, desktop or phone, then ask it to build and deploy your app.\n\nGetting an app online is often where beginners get stuck, and this handles most of that step in the chat. Test your app before you share it, especially if it stores other people's data.\n\nWhat would you build first? Tell us in the comments.",
+ "sources": [
+  {"name": "Google Antigravity", "url": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/"},
+  {"name": "Antigravity Docs", "url": "https://antigravity.google/docs/apps/"},
+  {"name": "AlphaSignal", "url": "https://alphasignal.ai/news/google-s-antigravity-apps-turns-one-prompt-into-a-live-web-app"}
+ ],
+ "hashtags": ["AI", "Google", "Antigravity", "VibeCoding", "AITools"]
+}
