@@ -1,0 +1,13 @@
+{
+ "id": "wedex",
+ "format": "reel",
+ "story_title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+ "slides": [{"layout": "reel", "text": "ChatGPT, Claude and Gemini models got *real robot hands*. The best one finished just *45%* of its tries.", "clip": {"src": "posts/2026-12-27/media/wedex.mp4", "start": 0, "seconds": 30.13, "audio": false}}],
+ "caption": "AI models from OpenAI, Anthropic and Google were given control of a real robot with two arms and ten fingers. The best one finished 45.2% of its tries.\n\nThe test is called WEDex, published on December 24 by the robotics company WorldEngine AI. Seven models tried 33 everyday tasks, such as putting fruit in a bowl, folding a towel and tying a knot. None had extra training for the robot. Each model looked through the cameras and chose every move, and a person judged the result.\n\nOpenAI's GPT-6.3 Astra came first. Claude Fable 5.2 finished 17.9% and Gemini 4 Neon 15.5%. Claude Opus 5.5 got 9.1%. The newer Claude Opus 5.6 was not in the test.\n\nThe clips are sped up. Astra picks up kitchen tongs and serves bread. Claude Fable types a wrong number, deletes it and corrects it. The plug stops just short, and no model got it fully in across 70 tries.\n\nReliability is the big gap. Astra solved 22 tasks at least once, but only 5 in all ten tries. It is also slow and costly: about 33 minutes and $25 in AI fees per try.\n\nThis is the company's own study, it has not been peer reviewed, and we found no independent repeat of it. The code is free on GitHub, with a simulator, so you can try it without a robot.\n\nWhy it matters: these are general AI models, not ones built for robots, and they can already do some hands on work. They are far from ready for your kitchen.\n\nWhich chore would you hand over first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "WorldEngine AI, WEDex results and videos", "url": "https://worldengine.ai/wedex/"},
+  {"name": "Research paper on arXiv", "url": "https://arxiv.org/abs/2612.40532"},
+  {"name": "Code on GitHub", "url": "https://github.com/worldEngineDev/WEDex-Harness"}
+ ],
+ "hashtags": ["AI", "Robotics", "ChatGPT", "Claude", "Gemini"]
+}
