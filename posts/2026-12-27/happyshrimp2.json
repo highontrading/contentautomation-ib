@@ -1,0 +1,14 @@
+{
+ "id": "happyshrimp2",
+ "format": "reel",
+ "story_title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+ "slides": [{"layout": "reel", "text": "Alibaba says its new AI can copy *a singer's voice and accent*. Hear this song switch to a *cowboy* voice.", "clip": {"src": "posts/2026-12-27/media/happyshrimp.mp4", "start": 0, "seconds": 25.8, "audio": true}}],
+ "caption": "Alibaba has released an AI music model that it says can copy a singer's voice from a recording, including the accent and singing style.\n\nIt is called HappyShrimp 2.0, and it came out on December 25. The reel is a shortened cut of Alibaba's own launch film. The music was made with HappyShrimp, and the pictures are credited to Alibaba's video model. We added the English labels.\n\nYou describe a song in words and can add up to three recordings as a guide. One can supply the melody, another the voice and another the style. Two voices can also share a song. If one line is wrong, you can ask for new lyrics or a new melody there, and the rest is meant to stay the same.\n\nSongs can run from 10 seconds to 10 minutes. The Decoder reports that it is free to try outside China at happyshrimp.ai, with up to two recordings, and that paid plans start at $5 a month. For developers in China, a song costs 0.2 yuan, about 3 US cents, or double that with recordings.\n\nThe voice matching is Alibaba's own claim, and we found no independent test of it yet.\n\nCopying voices also raises a consent question. Alibaba's guide tells developers to get permission before using someone else's voice, song or lyrics. Each song made through the developer version ends with a spoken AI notice by default, but developers can switch it off.\n\nWould you listen to a song if you knew the voice was copied by AI? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Alibaba Cloud, HappyShrimp guide", "url": "https://help.aliyun.com/en/model-studio/happyshrimp-guide"},
+  {"name": "Alibaba Cloud, model page and pricing", "url": "https://help.aliyun.com/en/model-studio/happyshrimp-2-0"},
+  {"name": "The Decoder", "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"},
+  {"name": "Muzer", "url": "https://muzer.ai/news/alibaba-happyshrimp-2-ai-music-voice-imitation-ten-minute-songs"}
+ ],
+ "hashtags": ["AI", "Alibaba", "HappyShrimp", "AIMusic", "AINews"]
+}
