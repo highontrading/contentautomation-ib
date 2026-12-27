@@ -1,0 +1,66 @@
+{
+ "id": "5de0ad4cef87",
+ "format": "carousel",
+ "story_title": "Dedicated cryptanalysis safeguards for Gemini",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-28/media/cg-cover.jpg",
+   "pos": "center",
+   "headline": "Google now blocks Gemini from helping [break encryption]"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-28/media/cg-title.jpg",
+   "text": "New safeguards on *Gemini Carbon and Neon* aim to stop requests to break the encryption that *protects the internet*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-28/media/cg-nsa.jpg",
+   "text": "On December 2, the NSA and two other US agencies said AI companies had found *flaws in some encryption used today*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-28/media/cg-defend.jpg",
+   "text": "Security teams can still use Gemini to *review and protect their software*. Students can still study how codes are broken."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-28/media/cg-pqc.jpg",
+   "text": "The long term fix is *post-quantum encryption*, built to resist quantum computers. Google aims to switch by *2029*."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "Google has started blocking its Gemini AI models from helping anyone break the encryption that protects the internet.\n\nGoogle DeepMind announced the new safeguards on December 27. They are rolling out on its latest models, Gemini Carbon and Gemini Neon. Encryption is the math that keeps private messages, bank payments and software updates safe. Google says AI is quickly raising the risk that widely used encryption could be broken.\n\nThe safeguards are meant to stop requests to break common encryption or weaken the math behind it. Google will also update its usage policy to ban this clearly.\n\nThe background: on December 2, the US National Security Agency and two other agencies said American AI companies had found flaws affecting some encryption used today. They see no immediate, widespread threat, but want faster upgrades. Anthropic and OpenAI later said their researchers had each found such weaknesses while testing unreleased models.\n\nNormal work should continue. Security teams can still use Gemini to review code and move to newer encryption. Students can still study the subject. Google expects only a limited number of very specific requests to be affected, but admits some harmless ones may be refused.\n\nWhy it matters: the long term answer is post-quantum encryption, designed to resist quantum computers. Google plans to complete its own move by 2029. For most people, the simple step is to keep phones, browsers and apps updated.\n\nShould AI companies block this kind of research, or leave it open? Tell us in the comments.",
+ "sources": [
+  {
+   "name": "Google DeepMind",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  },
+  {
+   "name": "CISA, NSA and ONCD joint statement",
+   "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+  },
+  {
+   "name": "Anthropic and OpenAI joint statement",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  {
+   "name": "Google, 2029 migration timeline",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/cryptography-migration-timeline/"
+  },
+  {
+   "name": "Unite.AI",
+   "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Gemini",
+  "GoogleDeepMind",
+  "CyberSecurity",
+  "Encryption"
+ ]
+}
