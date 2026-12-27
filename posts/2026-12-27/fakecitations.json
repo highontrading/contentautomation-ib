@@ -1,0 +1,14 @@
+{
+ "id": "fakecitations",
+ "format": "reel",
+ "story_title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+ "slides": [{"layout": "reel", "text": "Science papers are citing research that *does not exist*. A new study points to *AI*, with an estimated *100,000+* fakes in 2025.", "clip": {"src": "posts/2026-12-27/media/fakecitations.mp4", "start": 0, "seconds": 27.5, "audio": false}}],
+ "caption": "Scientific papers are filling up with references to research that does not exist, and a new study links the rise to AI.\n\nThe study was published in Nature on December 23 by researchers at Cornell and UC Berkeley. They estimate that 128,193 made up citations appeared in four large research databases in 2025, and they call that number conservative.\n\nA citation is how a scientist points to earlier work as proof. AI chatbots can invent one that looks real, with a believable title and author names. The team checked tens of millions of references against academic databases and Google Scholar. Some references never matched even before ChatGPT, because of typos or obscure sources, so only the increase since then was counted.\n\nReview by other scientists did not catch them all. The team followed 134 confirmed fakes from early drafts, and 62 were still there after journals published the papers. That is about 46%, from a small sample in biology.\n\nMost affected papers had only a few fakes, not a full list of them. The fakes also tended to credit scientists who are already well known.\n\nThe total is a statistical estimate. The researchers say AI is clearly one driver, but the full cause of the differences between fields is not known yet.\n\nWhy it matters: doctors, students and AI tools all build on published research. If you use a chatbot for sources, open every link and check that the paper is real.\n\nHas an AI ever given you a source that did not exist? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Nature, the study", "url": "https://www.nature.com/articles/s41586-026-11457-9"},
+  {"name": "UC Berkeley Haas", "url": "https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/"},
+  {"name": "The Decoder", "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"},
+  {"name": "Unite.AI", "url": "https://www.unite.ai/nature-paper-estimates-over-100-000-hallucinated-citations/"}
+ ],
+ "hashtags": ["AI", "Science", "ChatGPT", "Research", "AINews"]
+}
