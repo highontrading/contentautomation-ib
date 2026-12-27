@@ -1,0 +1,39 @@
+{
+ "id": "geminiskills",
+ "format": "reel",
+ "story_title": "Google Gemini AI Gems Are Becoming Skills and They're Free for Everyone to Use",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Google has *removed Gems* from Gemini for personal accounts. The *free* replacement is called *Skills*.",
+   "clip": {
+    "src": "posts/2026-12-28/media/geminiskills.mp4",
+    "start": 0,
+    "seconds": 28.5,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "Google has removed Gems from the Gemini app for personal accounts and replaced them with a new feature called Skills, which is free to use.\n\nGems were custom versions of Gemini that you set up for one job, such as a fitness coach or a study helper. Google's help page says they were removed for adults with personal accounts on December 17. Your old Gems should now be on the Skills page, because Google moves them over automatically.\n\nA skill is a set of instructions that you save once and use again. A Gem worked only in its own separate chat. A skill works in any Gemini chat, and you can use several together.\n\nTo make one, tell Gemini what you want, like the student in Google's video who asks for a skill to prepare for class presentations. To use it, type a forward slash and the name of the skill. Gemini can also pick the right skill by itself. You can have up to 100 skills active at the same time.\n\nCheck your old Gems if they had files attached. Google says audio, video, zip and older Office files do not move over, and each skill has a limit of 100 MB. Skills also do not work yet with Canvas, Deep Research, or video and music creation.\n\nSkills are open to anyone aged 18 or over with a personal Google account, on free and paid plans. Google plans to remove Gems for business accounts in March 2027 and for education accounts in June 2027.\n\nWhat is the first skill you would make? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Google, Gemini Apps Help",
+   "url": "https://support.google.com/gemini/answer/18560919"
+  },
+  {
+   "name": "Google blog",
+   "url": "https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/"
+  },
+  {
+   "name": "WIRED",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Google",
+  "Gemini",
+  "GeminiSkills",
+  "AINews"
+ ]
+}
