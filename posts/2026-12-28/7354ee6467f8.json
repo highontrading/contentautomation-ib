@@ -1,0 +1,62 @@
+{
+ "id": "7354ee6467f8",
+ "format": "carousel",
+ "story_title": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-28/media/chipbill-cover.jpg",
+   "pos": "62% center",
+   "headline": "Trump message: AI chip bill makes Taiwan attack [\"inevitable\"]"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-28/media/chipbill-blackwell.jpg",
+   "text": "The bill would *block sales of the most powerful AI chips*, like Nvidia's Blackwell, to companies inside China."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-28/media/chipbill-capitol.jpg",
+   "text": "Congress passed it with *no votes against*. The House count was *331 to 0*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-28/media/chipbill-tsmc.jpg",
+   "text": "Why Taiwan matters: *TSMC* is based there and makes *most of the world's most advanced chips*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-28/media/chipbill-cover.jpg",
+   "text": "On December 24, Trump said he would sign it. He has *until January 1*. It becomes law *unless he vetoes it*."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "A message sent on behalf of President Trump warned Republican lawmakers that a new AI chip export bill makes a Chinese attack on Taiwan \"inevitable\", Axios reports.\n\nThe message went out over the holidays and called for an emergency meeting with members of Congress. It said the new limits \"could end up, literally, in World War III\". That is a very different tone from Thursday, December 24, when Trump said he would sign the bill.\n\nThe bill is the Export Controls Modernization Act. The Senate passed it without objection and the House backed it 331 to 0 on December 21. It would stop the US from licensing sales of the most powerful AI chips, such as Nvidia's Blackwell, to companies inside China. Sales of older chips such as the H200 would need 15 days' notice to Congress. It would also require tracking of advanced AI chips shipped abroad.\n\nA White House official told Axios the bill mostly puts existing policy into law and risks \"needless friction\" with China. Supporters in both parties say it will keep advanced chips out of the wrong hands. China has promised \"resolute countermeasures\".\n\nWhy it matters: Taiwan is home to TSMC, which makes most of the world's most advanced chips, including Nvidia's AI processors. Trouble there would hit phones, cars and AI services everywhere.\n\nWhat comes next: Trump has until January 1 to act. The bill becomes law unless he vetoes it. The attack warning is a claim in the message, not a confirmed plan by China.\n\nShould the US limit AI chip sales to China? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "TechCrunch, citing Axios",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+  },
+  {
+   "name": "StockAnalysis, citing Axios",
+   "url": "https://stockanalysis.com/news/white-house-chip-bill-taiwan-attack-warning/"
+  },
+  {
+   "name": "ABC News",
+   "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+  },
+  {
+   "name": "TSMC photo, Wikimedia Commons",
+   "url": "https://en.wikipedia.org/wiki/TSMC"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Nvidia",
+  "TSMC",
+  "Chips",
+  "TechNews"
+ ]
+}
