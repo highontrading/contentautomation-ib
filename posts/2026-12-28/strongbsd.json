@@ -1,0 +1,15 @@
+{
+ "id": "strongbsd",
+ "format": "reel",
+ "story_title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+ "slides": [{"layout": "reel", "text": "Six days after claiming a *$1 million maths problem*, OpenAI says its AI has proved the *harder version* too.", "clip": {"src": "posts/2026-12-28/media/strongbsd.mp4", "start": 0, "seconds": 27, "audio": false}}],
+ "caption": "OpenAI says its AI has proved the harder version of one of the most famous open problems in maths, six days after it claimed the easier one.\n\nThe problem is the Birch and Swinnerton Dyer conjecture, from the 1960s. It is about elliptic curves, a kind of equation that is also used in cryptography. Some of these curves have a limited number of solutions in whole numbers or fractions, and others have infinitely many. The conjecture says a related function can tell you which.\n\nOn December 19, OpenAI posted a proof of the weaker form, which covers how large the set of solutions is. That is the version with the 1 million dollar prize. The new papers, dated December 25, claim an exact formula for a key number that the first proof left open. They also cover a much wider family of equations. There are 8 papers and 2,478 pages, all credited to an internal OpenAI model that has not been released.\n\nIs it proven? Not confirmed yet. An MIT mathematician ran 48 computer checks on the December 19 proof and all of them passed. OpenAI has published code for checking the new proof as well, but we found no report of an outside check so far. Experts still have to review both, and OpenAI itself describes its papers as raw research data.\n\nAbhishek Saha, a maths professor at Queen Mary University of London, called the increasing speed of these breakthroughs truly astonishing.\n\nWould you trust a proof that is too long for most people to read? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "OpenAI, math repository", "url": "https://github.com/openai/math/blob/main/lean/docs/387.md"},
+  {"name": "Abhishek Saha on X", "url": "https://x.com/ObhishekSaha/status/2137089703773950393"},
+  {"name": "The Decoder", "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"},
+  {"name": "The Boston Report", "url": "https://thebostonreport.com/2026/12/27/openai-birch-swinnerton-dyer-proof-claim-unverified"},
+  {"name": "MACCUS", "url": "https://maccus.fr/en/openai-birch-swinnerton-dyer-conjecture/"}
+ ],
+ "hashtags": ["AI", "OpenAI", "Maths", "Science", "AINews"]
+}
