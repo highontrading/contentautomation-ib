@@ -1,0 +1,39 @@
+{
+ "id": "codexiospreview",
+ "format": "reel",
+ "story_title": "OpenAI adds iPhone and iPad app previews to Codex Cloud",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "You can now build and test an iPhone app *from your iPhone*. *No Mac needed* to try it.",
+   "clip": {
+    "src": "posts/2026-12-29/media/codexiospreview.mp4",
+    "start": 0,
+    "seconds": 13,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "You can now describe an iPhone app to ChatGPT, try it on screen and ask for changes, all from your phone.\n\nOpenAI added live iPhone and iPad app previews to Codex Cloud on December 28. Codex is its coding agent, and the cloud version runs on OpenAI's computers instead of yours.\n\nIn OpenAI's demo, someone types \"Add backflips to my iOS game\". Codex adds a Flip button to a snowboarding game, and the player can try it right away.\n\nTo use it, open Codex in ChatGPT, choose a cloud environment, describe your app and ask for a preview. On a computer, the preview sits next to the chat. On a phone, you open a private link and sign in with the same account.\n\nThere are limits. The preview runs in a browser and supports only part of SwiftUI, Apple's toolkit for building app screens. Opening the link does not install the app. To build, sign and install the real app, you still need a Mac with Xcode, Apple's app making software. Android and Apple Watch previews are not supported.\n\nIt is available on ChatGPT Plus, Pro and Business plans with Codex Cloud access.\n\nWhy it matters: testing an iPhone app idea used to start with a Mac and a lot of setup. Now you can find out if an idea works before you get to that step.\n\nWhat app would you build first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud"
+  },
+  {
+   "name": "OpenAI Developers, demo video",
+   "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "OpenAI",
+  "Codex",
+  "ChatGPT",
+  "iPhone"
+ ]
+}
