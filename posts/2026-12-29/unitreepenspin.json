@@ -1,0 +1,47 @@
+{
+ "id": "unitreepenspin",
+ "format": "reel",
+ "story_title": "Unitree open sources Dex5-S robot hand pen spinning and webcam control",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This robot hand learned to *spin a pen*. The code is now *free*.",
+   "clip": {
+    "src": "https://video.twimg.com/amplify_video/2137499640920739840/vid/avc1/3840x2160/0VOX6YIVkUQCUltf.mp4",
+    "start": 0,
+    "seconds": 19.8,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "Unitree has taught its robot hand to spin a pen between its fingers, and the code is now free for anyone to download.\n\nThe Chinese robot maker published two projects for its Dex5-S hand, along with a video of the real hand doing the trick at normal speed. The Dex5-S is about the size of a human hand and has 22 joints that move.\n\nPen spinning looks like a party trick, but it is very hard for a robot. The fingers have to let go and catch again at exactly the right moment, over and over.\n\nThe hand learned by copying human motion inside a computer simulation. An AI model practiced there and learned to predict how the pen would move and when each finger would touch it.\n\nUnitree reports a 93.4 percent success rate across 10 different spinning motions. With random pushes and other disturbances added, it was 86.3 percent. Both numbers come from simulation, so they do not tell us how often the real hand drops the pen.\n\nThe second project lets you control the hand with your own. An ordinary USB camera watches your bare hand and the robot copies it, with no special gloves. You can also try it with a simulated hand on a computer, so you do not need to own the robot.\n\nBoth projects use an open license that lets others reuse and change the code, though some of the extra tools they rely on have their own terms. The hand itself starts at 6,500 dollars before tax and shipping.\n\nThis matters because hands are one of the hardest parts of building useful robots. Sharing the code lets other teams test it and build on it.\n\nWhat would you teach this hand to do first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Unitree on X",
+   "url": "https://x.com/unitreerobotics/status/2137506962111955271"
+  },
+  {
+   "name": "Unitree pen spin code",
+   "url": "https://github.com/unitreerobotics/unitree_dex5s_pen_spin"
+  },
+  {
+   "name": "Unitree camera control code",
+   "url": "https://github.com/unitreerobotics/unitree_dex5s_vision_teleop"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/unitree-opens-dex5-s-robot-hand-code-hitting-93-4-success-with-just-a-webcam"
+  },
+  {
+   "name": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/unitree-dex5-s-robot-hand"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Unitree",
+  "Robotics",
+  "OpenSource",
+  "AINews"
+ ]
+}
