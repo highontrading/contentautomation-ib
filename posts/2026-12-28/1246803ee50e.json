@@ -1,0 +1,43 @@
+{
+ "id": "1246803ee50e",
+ "format": "reel",
+ "story_title": "Anthropic turns off hidden Umber Finch device check in Claude Desktop after developers find it",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "The Claude app for computers had a *hidden check* that could look at *136 details* about your PC.",
+   "clip": {
+    "src": "posts/2026-12-28/media/umberfinch.mp4",
+    "start": 0,
+    "seconds": 32,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "The Claude Desktop app had a hidden check inside it that could look at 136 details about your computer. Anthropic says it was a test and has now turned it off.\n\nOutside developers found it as a locked file called umber-finch.bin. The key to open it was not on the computer. Anthropic's server had to send it after you signed in.\n\nThey got a key, unlocked the file and ran it offline on Windows. It asked the system 153 questions and built a report with 136 details. Those included the Windows machine ID, username, antivirus status, open network ports and signs of a virtual machine. The app also counted key presses and mouse actions over five seconds, but not what was typed.\n\nThe findings spread on X on December 27, and Addy Osmani from Anthropic's Claude Code team replied the same day. He said it ran on some accounts to catch account farms and people who resell access to Claude, which is against its rules. He also said it did not read chats.\n\nThe list comes from the developers. Anthropic has not confirmed it, and nobody has shown a full report leaving a real user's computer. We also don't know how many people were in the test or how long any data was kept.\n\nSimilar checks are common in anti cheat tools for games and anti fraud tools for shops. The complaint here is that people were not told.\n\nShould an app have to tell you before it checks your computer? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Addy Osmani, Anthropic, on X",
+   "url": "https://x.com/addyosmani/status/2137276318526148657"
+  },
+  {
+   "name": "Developers' technical report",
+   "url": "https://github.com/LiteLoaderCC/claude-risk-control-report"
+  },
+  {
+   "name": "Startup Fortune",
+   "url": "https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop/"
+  },
+  {
+   "name": "explainx.ai",
+   "url": "https://explainx.ai/blog/claude-desktop-umber-finch-device-check-136-fields-claimed-vs-verified-december-2026"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Claude",
+  "Anthropic",
+  "Privacy",
+  "AINews"
+ ]
+}
