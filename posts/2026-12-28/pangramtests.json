@@ -1,0 +1,39 @@
+{
+ "id": "pangramtests",
+ "format": "reel",
+ "story_title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "He *spoke* these words into his phone. An AI detector said they were *100% written by AI.*",
+   "clip": {
+    "src": "posts/2026-12-28/media/pangramtests.mp4",
+    "start": 0,
+    "seconds": 35,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "An editor talked into his phone for almost four minutes, and a popular AI detector said the transcript was 100 percent written by AI.\n\nThe detector is called Pangram. Some schools and companies use it to check whether a person or an AI wrote something. Adam Conway, an editor at the tech site XDA, spent three months testing it and published what he found.\n\nHe also had ChatGPT write the same news story twice, once in the style of 2001 and once in the style of 2026. Pangram called the 2001 version fully human and the 2026 version fully AI. Then he checked 19 of his own articles from 2025, picked at random. Pangram flagged parts of 6 of them. He says he does not use AI to write.\n\nPangram advertises that it wrongly flags human writing about 1 time in 10,000. On the voice recording, it told him that speech to text apps use AI that makes writing choices, so it would not usually count that as a mistake. Conway says he found no sign of that in the app he used.\n\nThe tests used version 4.1. Pangram has since released version 4.2, and two of his articles went from 100 percent AI to 100 percent human. Its technology chief says the way writing style changes over time is a major focus.\n\nThis is one person's testing, and he still thinks Pangram is broadly accurate. His worry is what happens when a wrong score is treated as proof. If you write for school or work, keep your drafts and version history, because they show how the text came together.\n\nHas a detector ever got your writing wrong? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "XDA Developers, original investigation and screenshots",
+   "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/"
+  },
+  {
+   "name": "The Decoder, Pangram CEO on accuracy",
+   "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Pangram",
+  "ChatGPT",
+  "AIDetector",
+  "AINews"
+ ]
+}
