@@ -1,0 +1,20 @@
+{
+ "id": "7393cf3bfbfa",
+ "format": "carousel",
+ "story_title": "Meta Muse gets a formal legal warning in Germany after 3 weeks",
+ "slides": [
+  {"layout": "cover", "img": "posts/2026-12-29/media/muse-de-cover.jpg", "pos": "62% center", "headline": "German consumer group hits Meta's Muse AI with a [legal warning]"},
+  {"layout": "card", "img": "posts/2026-12-29/media/muse-de-laptop.jpg", "text": "The biggest complaint: when Muse reads your contacts, emails or chats, *you* must make sure *the other people in them agreed*."},
+  {"layout": "card", "img": "posts/2026-12-29/media/muse-de-phone.jpg", "text": "The terms let Meta *change your content* or use it to *improve its AI*. The group says how to take that back is unclear."},
+  {"layout": "card", "img": "posts/2026-12-29/media/muse-de-chat.jpg", "text": "Meta can *add fees at any time*, even during a free trial. The group says the wording could even allow *backdated charges*."},
+  {"layout": "card", "img": "posts/2026-12-29/media/muse-de-site.jpg", "text": "The group also says muse.ai is missing the *legal notice* German law requires, so users can't easily see *who to complain to*."},
+  {"layout": "end"}
+ ],
+ "caption": "A German consumer group has sent Meta a formal legal warning over Muse, its personal AI agent, exactly three weeks after the app launched in Germany.\n\nThe warning comes from the consumer advice center of Lower Saxony, Verbraucherzentrale Niedersachsen. It was announced on December 28 and is addressed to Meta Platforms Ireland Limited. The group says many clauses in the Muse terms of use put users at an unfair disadvantage.\n\nIts main objection is about other people's data. Muse can connect to contacts, emails and chats, and the terms ask users to make sure everyone involved has given legal consent. Legal expert Tiana Schönbohm says shifting that responsibility to consumers is \"legally untenable\" (translated from German).\n\nThe group also objects to clauses that let Meta estimate a user's age, change user content or use it to improve its AI, add fees at any time, and monitor, block or alter what the agent does. It says muse.ai lacks the legal notice required in Germany.\n\nMeta's side: when Muse launched in Germany on December 7 for adults, Meta said users stay in control. It says Muse asks before sending an email or making a purchase, and that private messages are not used to train its AI. Training on your chats with Muse is on by default and can be switched off under data controls. We found no public reply from Meta to the warning itself.\n\nWhy it matters: AI agents need deep access to your accounts to be useful. This case asks who carries the legal risk. These are the group's claims, and no court has ruled on them.\n\nWould you let an AI agent read your inbox? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Verbraucherzentrale Niedersachsen", "url": "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272"},
+  {"name": "Meta", "url": "https://about.fb.com/de/news/2026/12/muse-uebernimmt-die-arbeit-nutzerinnen-behalten-die-kontrolle/"},
+  {"name": "heise online", "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html"}
+ ],
+ "hashtags": ["AI", "Meta", "MuseAI", "Privacy", "AIAgents"]
+}
