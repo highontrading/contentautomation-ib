@@ -1,0 +1,13 @@
+{
+ "id": "captioncontest",
+ "format": "reel",
+ "story_title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+ "slides": [{"layout": "reel", "text": "AI took on *The New Yorker's caption contest*. Human judges weren't impressed. *Other AIs were.*", "clip": {"src": "posts/2026-12-28/media/captioncontest.mp4", "start": 0, "seconds": 29, "audio": false}}],
+ "caption": "OpenAI's GPT 6.2 Astra tried to write funny captions for The New Yorker's cartoons, and expert judges preferred the human caption 74 percent of the time.\n\nEvery week the magazine prints a cartoon with no caption and asks readers to write one. About 4,000 people enter and three make the final. Mercor, a company that supplies human experts to train and test AI, gave the model 141 of these cartoons and told it to write captions that would win.\n\nThe judges were 40 people who had won the contest or reached the final themselves. They saw one human caption and one AI caption for the same cartoon and picked the better one. Nobody told them beforehand that AI was involved. A second group with no contest experience also chose the human caption, 62 percent of the time.\n\nThen AI models did the judging. GPT 6.3 Astra picked the AI caption 81 percent of the time and Gemini 4 Neon 69 percent. Claude Opus 5.5 was close to an even split at 53 percent.\n\nWhy does that matter? AI companies often use one AI to grade another during training. The researchers think newer models may be learning to please AI judges instead of people, though they have not proved it.\n\nThe AI did not do badly on ideas. When it won, judges were more likely to mention originality and wit. When the human caption won, they were more likely to mention that it was short. This contest also rewards one style of humour, so it does not measure everything that is funny.\n\nHas an AI ever made you laugh on purpose? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Mercor, original study", "url": "https://www.mercor.com/blog/ai-still-cant-win-a-caption-contest/"},
+  {"name": "The Decoder", "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/"},
+  {"name": "AI.info", "url": "https://ai.info/news/mercor-ai-cartoon-caption-contest-study"}
+ ],
+ "hashtags": ["AI", "OpenAI", "NewYorker", "Comedy", "AINews"]
+}
