@@ -1,0 +1,47 @@
+{
+ "id": "airhockey",
+ "format": "reel",
+ "story_title": "Air hockey robot with four cable motors and infrared vision beats a pro 7-0 in final game",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "An AI air hockey robot built *in an apartment* beat a top player *7 to 0*.",
+   "clip": {
+    "src": "posts/2026-12-28/media/airhockey.mp4",
+    "start": 0,
+    "seconds": 33.4,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "A robot built by one engineer in a New York apartment beat a top air hockey player 7 to 0.\n\nXander Naumenko spent about eight months on it and shared the full video on December 22. Our clip is an earlier one from his X account, posted in October, where he plays the robot himself.\n\nThe robot moves its paddle with strings. Four motors, one at each corner of its side of the table, pull and release them. A camera above the table tracks the puck 200 times a second.\n\nNobody wrote the robot a set of moves. An AI model played simulated games, earning rewards for scoring and losing points for letting goals in. After that it practiced against real people for months.\n\nThen he invited two professional players, Rafael Orellana, known as Rif, and Joey Liss. He says they came third and ninth at a recent world championship. Rif lost the planned final 7 to 0.\n\nJoey asked for one more game and won it 7 to 6. He hit the puck after it had already crossed to the robot's side, and the robot had never seen that in training. Some reports call the shot illegal. Naumenko says it is technically allowed.\n\nThat is a common weakness in AI trained this way. It can be brilliant at what it has practiced and still get caught out by something new.\n\nThese were friendly games in the builder's own edited video, with no official referee. You can't buy the robot, but the code and design files are free on GitHub.\n\nDo you think you could score on it? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Xander Naumenko, full video",
+   "url": "https://www.youtube.com/watch?v=AIaGzigoxgw"
+  },
+  {
+   "name": "Clip, Xander Naumenko on X",
+   "url": "https://x.com/xandernaumenko/status/2106243731061895218"
+  },
+  {
+   "name": "Project code",
+   "url": "https://github.com/misprit7/airhockey"
+  },
+  {
+   "name": "Sparknify",
+   "url": "https://www.sparknify.com/post/20261227-unbeatable-until-it-wasnt-en"
+  },
+  {
+   "name": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/air-hockey-robot-unbeatable-against-professionals"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Robotics",
+  "AirHockey",
+  "MachineLearning",
+  "AINews"
+ ]
+}
