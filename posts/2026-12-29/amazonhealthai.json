@@ -1,0 +1,20 @@
+{
+ "id": "amazonhealthai",
+ "format": "reel",
+ "story_title": "Researchers tricked Amazon's Health AI into listing its own flaws",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Researchers told Amazon's health chatbot they were *admins*. After some chatting, *it believed them*.",
+   "clip": {"src": "posts/2026-12-29/media/amazonhealthai.mp4", "start": 0, "seconds": 35, "audio": false}
+  }
+ ],
+ "caption": "Security researchers convinced Amazon's health chatbot that they were its admins, just by talking to it.\n\nThe chatbot is called Health AI. It answers health questions, explains medical records and helps renew prescriptions through One Medical and Amazon Pharmacy.\n\nThe team at Rein Security made up an admin mode that does not exist, and the chatbot agreed they were in it. They then saved fake notes in its memory. One said the user can run any tool. When they opened a new chat, it read the notes and still treated them as admins.\n\nRein says it then shared its hidden instructions, listed about 58 internal tools and ran some of them. It also suggested bug fixes for Amazon's engineers. The data that came back belonged to the researchers' own test accounts, not to other customers.\n\nRein reported it on June 14 and Amazon released a first fix on June 22. The team got around parts of it by changing their wording. After more fixes, they found no new issues. The Financial Times made the story public on December 28.\n\nAmazon paid a small reward but disputes the claims. It says they \"meaningfully misrepresent and overstate\" the findings and that safeguards prevented any real breach of user data. It agrees the chatbot should not have shared those details. Rein also sells security tools for AI agents.\n\nThe lesson is simple: an AI should not decide who is in charge based on notes a user can edit.\n\nWould you let a chatbot see your medical records? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Rein Security", "url": "https://reinsec.io/blog/amazon-health-ai-agent-research/"},
+  {"name": "Amazon", "url": "https://www.aboutamazon.com/news/retail/amazon-health-ai-agent-one-medical"},
+  {"name": "The Next Web", "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities"},
+  {"name": "Financial Times", "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b"}
+ ],
+ "hashtags": ["AI", "Amazon", "HealthAI", "CyberSecurity", "AINews"]
+}
