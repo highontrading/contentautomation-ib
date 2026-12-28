@@ -1,0 +1,14 @@
+{
+ "id": "teslavoice",
+ "format": "reel",
+ "story_title": "Talk to your Tesla: FSD 15.2 lets drivers control navigation and speed by voice",
+ "slides": [{"layout": "reel", "text": "Tesla drivers can now *talk to the car* to start self driving and *change how fast it drives*.", "clip": {"src": "posts/2026-12-28/media/teslavoice.mp4", "start": 0, "seconds": 32.9, "audio": true}}],
+ "caption": "You can now tell a Tesla to start driving, speed up or take a different turn, just by talking to it.\n\nTesla has begun rolling out version 15.2 of Full Self Driving (Supervised), its driver assistance software. The new part is Grok, the AI assistant from xAI. It could already set a destination. Now it can also start the self driving system and change how the car drives.\n\nThis clip was posted by Nic Cruz Patane on X. The driver asks for Costco and the car sets off. After speed it up, Grok switches to a faster driving style called Hurry. After slow it down, it goes to Standard, and then to Chill. We shortened the video. Tesla shared the original with the words KITT is real, after the talking car in Knight Rider.\n\nYou can also ask Grok to take a certain exit, turn at the lights, stay on a street or add a stop. A second new feature, Tap to Go, lets you touch a spot on the screen and the car parks there. It only works below 15 mph.\n\nWho can use it? Very few people so far. It is going to early access testers in the US and Canada whose cars have Tesla's newer AI4 computer. The tracking site Teslascope put it at under 1 percent of cars on Saturday, and Tesla has not given a date for everyone else.\n\nThe car is not driverless. The person in the seat still has to watch the road and be ready to take over.\n\nWould you let your car take spoken orders? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Tesla on X", "url": "https://x.com/Tesla/status/2136872665910743428"},
+  {"name": "Video, Nic Cruz Patane on X", "url": "https://x.com/niccruzpatane/status/2136850748701065526"},
+  {"name": "Release notes, Not a Tesla App", "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes"},
+  {"name": "Drive Tesla", "url": "https://driveteslacanada.ca/news/tesla-fsd-v15-2-grok-voice-control-rollout/"}
+ ],
+ "hashtags": ["AI", "Tesla", "Grok", "SelfDriving", "AINews"]
+}
