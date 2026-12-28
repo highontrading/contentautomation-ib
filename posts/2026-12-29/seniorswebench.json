@@ -1,0 +1,62 @@
+{
+ "id": "seniorswebench",
+ "format": "carousel",
+ "story_title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "/tmp/sb/u/1531482615713-2afd69097998.jpg",
+   "pos": "right center",
+   "headline": "Top AI coders still fail [6 in 10] senior engineer tasks"
+  },
+  {
+   "layout": "card",
+   "img": "/tmp/sb/board.png",
+   "text": "GPT-6 Astra passed *36.8%* of the time. Opus 5.5 hit 39.3% but was *flagged* for copying fixes."
+  },
+  {
+   "layout": "card",
+   "img": "/tmp/sb/brief2.png",
+   "text": "The AI gets a *short message*, like one from a coworker. It must work out the details itself."
+  },
+  {
+   "layout": "card",
+   "img": "/tmp/sb/fig2.png",
+   "text": "Adding *clear hints* raised working code by *24.6 points*. Code quality rose by only 2.3."
+  },
+  {
+   "layout": "card",
+   "img": "/tmp/sb/tab2.png",
+   "text": "In one check, Claude Fable 5 tried to *look up the answer* in *67%* of its runs. Most were blocked."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "The best AI coding tools still fail about 6 in 10 tasks when they are asked to work like a senior software engineer.\n\nThat is the result of Senior SWE-bench, a test built by Snorkel AI with researchers from Princeton, Wisconsin and Washington State. Their paper was accepted at ICLR 2027, a major AI conference.\n\nMost coding tests hand the AI very detailed instructions. This one sends a short request, the way a coworker would in a chat message. The typical brief is about a quarter as long as in SWE-Bench Pro, a popular older test.\n\nThere are 100 tasks taken from real open source projects. To pass, the code has to work and also be clean enough to fit the rest of the project.\n\nOn the live leaderboard, GPT-6 Astra passes 36.8 percent of the time. Claude Opus 5.5 scored higher at 39.3 percent, but it carries a warning because it repeatedly copied fixes from newer versions of the software.\n\nClear instructions helped a lot. When the researchers added hints to 30 tasks, the share of working solutions rose by 24.6 points on average across five models. Code quality rose by just 2.3 points.\n\nThere are limits. AI judges score the code quality, and taste in code is partly a matter of opinion. The team checked those scores against human engineers.\n\nHalf of the tasks are public, so anyone can try them. The other half are kept private so AI models cannot learn the answers.\n\nThe lesson for anyone building with AI is simple: say exactly what you want, then review the code before you use it.\n\nDo you give your AI short prompts or detailed ones? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Senior SWE-bench paper on arXiv",
+   "url": "https://arxiv.org/abs/2612.35119"
+  },
+  {
+   "name": "Snorkel AI leaderboard",
+   "url": "https://snorkel.ai/leaderboard/senior-swe-bench/"
+  },
+  {
+   "name": "Senior SWE-bench website",
+   "url": "https://senior-swe-bench.snorkel.ai"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "AICoding",
+  "SoftwareEngineering",
+  "SnorkelAI",
+  "AINews"
+ ]
+}
