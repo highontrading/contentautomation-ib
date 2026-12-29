@@ -1,0 +1,20 @@
+{
+ "id": "chinarobots",
+ "format": "reel",
+ "story_title": "China's export controls on advanced legged robots take effect",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "China just put its *best robot dogs* on an export control list. The rule starts *today*.",
+   "clip": {"src": "posts/2026-12-29/media/chinarobots.mp4", "start": 0, "seconds": 31.7, "audio": false}
+  }
+ ],
+ "caption": "From today, December 29, companies need a government licence to export some of China's most advanced robot dogs. China announced the rule on November 30.\n\nThe rule covers robots with legs, and robots with wheels on their legs. A legged robot is included if it passes any one limit: a top speed of 20 km/h, a jump of 60 cm, a climb of 30 cm, a range of 15 km, or a weight of 80 kg with its battery. Working in extreme heat or cold, or having a radio or satellite link, also counts.\n\nThe robot dog in the comparison is the Unitree B2. Unitree lists a top speed above 6 meters per second in special setups, about 21.6 km/h. The comparison is ours, based on published specs. We have not seen an official list of affected models.\n\nTwo legged humanoids are mostly left out. But software and technology made for any legged robot is covered, including operating systems, simulators and AI training tools.\n\nChina says these items can be used for military work such as scouting and bomb disposal. It is not a ban: the government says it will approve applications that meet its rules.\n\nWhy it matters: China makes nearly 70% of the four legged robots sold worldwide, by its own count. The US has limits too. In July it blocked most new foreign made robot models from its market.\n\nShould robot dogs be controlled like sensitive technology? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "China State Council Information Office", "url": "http://english.scio.gov.cn/pressroom/2026-12/01/content_118795767.html"},
+  {"name": "Covington", "url": "https://www.insideglobaltech.com/2026/12/16/china-announces-new-export-controls-on-certain-legged-robots-components-software-and-technology/"},
+  {"name": "AP", "url": "https://ca.finance.yahoo.com/news/know-china-tightens-export-controls-100252926.html"},
+  {"name": "Unitree B2", "url": "https://www.unitree.com/b2"}
+ ],
+ "hashtags": ["AI", "Robotics", "Unitree", "China", "AINews"]
+}
