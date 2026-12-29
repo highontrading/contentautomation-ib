@@ -1,0 +1,15 @@
+{
+ "id": "aiceohearing",
+ "format": "reel",
+ "story_title": "Musk, Altman, Zuckerberg, Pichai and Amodei to testify in Congress on AI safety on February 9",
+ "slides": [{"layout": "reel", "text": "The CEOs of *OpenAI, Google, Meta, Anthropic and SpaceX* will face *Congress* at one AI hearing.",
+   "clip": {"src": "posts/2026-12-30/media/aiceohearing.mp4", "start": 0, "seconds": 33, "audio": false}}],
+ "caption": "Five of the most powerful people in AI will answer questions from the US Congress at one hearing on February 9, 2027.\n\nThe witness list has Sam Altman of OpenAI, Elon Musk of SpaceX, Mark Zuckerberg of Meta, Sundar Pichai of Google and Alphabet, and Dario Amodei of Anthropic. Frank Pallone, the Democrat who will lead the House Energy and Commerce Committee, announced it on December 29.\n\nA committee spokesperson said all five agreed to come without a subpoena, which is a legal order to appear. The safety of their technology is expected to be the main topic.\n\nPallone said Americans want Congress \"to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails.\" He hopes the companies will be \"a productive part of that process.\"\n\nThe US still has no broad national AI law. On December 14, Pallone and the committee's current Republican chairman, Brett Guthrie, said they want to pass one next year. They have not said what it would include.\n\nWhy it matters: these companies build many of the AI tools people use every day. What their leaders say could shape the first big US rules for AI. A hearing does not create a law by itself.\n\nWhat would you ask them? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "House Energy and Commerce Democrats", "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"},
+  {"name": "The Spokesman-Review", "url": "https://www.spokesman.com/stories/2026/dec/29/musk-altman-zuckerberg-amodei-to-testify-at-house-/"},
+  {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"},
+  {"name": "Photos: Gage Skidmore (CC BY-SA 4.0), Martin Falbisoner (CC BY-SA 3.0), TechCrunch (CC BY 2.0), Lukasz Kobus/European Commission (CC BY 4.0), Prime Minister's Office of Japan, White House, US House"}
+ ],
+ "hashtags": ["AI", "OpenAI", "ElonMusk", "AISafety", "AINews"]
+}
