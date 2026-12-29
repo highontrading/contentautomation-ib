@@ -1,0 +1,43 @@
+{
+ "id": "agibotball",
+ "format": "reel",
+ "story_title": "AGIBOT X2 humanoid robot balances on a giant rolling ball and steps off without falling",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This humanoid robot rides a *giant rolling ball*. Wait for the *landing*.",
+   "clip": {
+    "src": "https://video.twimg.com/amplify_video/2136424230741069824/vid/avc1/1920x1080/0-4_eRj-0zHfODei.mp4",
+    "start": 20,
+    "seconds": 36.5,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "A humanoid robot has learned a classic circus trick: standing on a giant rolling ball without falling off.\n\nThe robot is the X2 from Chinese company AGIBOT. In a new video, it stands on a large silver ball, rolls it forward and backward, then hops down and lands on its feet.\n\nThis is much harder than walking. On a floor, the ground stays still. On a ball, every small push from the feet makes the surface move again, so the robot has to keep correcting its whole body.\n\nAGIBOT says the skill comes from AGILE 2.0, the AI system that controls how its robots move. It links what the robot sees directly to how it moves, so it can adjust its posture while things change around it.\n\nThe X2 is small for a humanoid. The current X2 Ultra stands about 1.31 meters tall and weighs about 39 kg. It is built for tours, reception desks and live events.\n\nSome context: this is a company demo, and it is edited, not one single take. AGIBOT first showed the ball trick in September, when it launched AGILE 2.0. It has not said how many attempts this new video took.\n\nWhy it matters: robots that work around people will meet slippery floors, bumps and moving surfaces. Better balance could help them stay on their feet.\n\nCould you stay on that ball longer than the robot? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "AGIBOT on X",
+   "url": "https://x.com/AGIBOTofficial/status/2136425727801131167"
+  },
+  {
+   "name": "AGIBOT on AGILE 2.0",
+   "url": "https://agibot.com/news/newsroom/agibot-launches-agile-2-0-advancing-perc-121"
+  },
+  {
+   "name": "AGIBOT X2",
+   "url": "https://agibot.com/products/X2"
+  },
+  {
+   "name": "ANTI/HYPE",
+   "url": "https://antihype.com.br/c/futurismo/robo-agibot-x2-equilibra-bola-gigante/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "AGIBOT",
+  "Robotics",
+  "HumanoidRobot",
+  "AINews"
+ ]
+}
