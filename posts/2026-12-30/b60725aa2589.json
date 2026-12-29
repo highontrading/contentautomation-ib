@@ -1,0 +1,39 @@
+{
+ "id": "b60725aa2589",
+ "format": "reel",
+ "story_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This car maker says its *robots* could make *more profit than its cars* within 4 years.",
+   "clip": {
+    "src": "posts/2026-12-30/media/xpengiron.mp4",
+    "start": 0,
+    "seconds": 32.6,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "XPeng's CEO expects its humanoid robots to earn more profit than its cars within three to four years.\n\nXiaopeng He, founder and CEO of the Chinese electric car maker, said it in an interview with TechCrunch published on December 29. XPeng plans to begin mass production of its humanoid robot, IRON, in January 2027.\n\nHe says the two businesses overlap: \"75% of the auto technologies can be used in humanoid robots,\" including navigation, obstacle avoidance and AI computing. IRON runs on three of XPeng's own Turing AI chips. The company says it has hands with 22 degrees of freedom, a flexible spine and soft skin with touch sensors.\n\nBusiness customers come first. XPeng is in talks about using IRON to greet visitors, help shoppers and give information in clothing stores, pharmacies and museums. It wants the robot to support 30 to 40 languages by the first quarter of 2027, even without an internet connection. We found no official price yet.\n\nThere is a catch. He says robot hardware is harder than cars. A new car can reach buyers about eight weeks after mass production starts, \"but that is not the case with robots.\" The software, motion control and training data will also need more work after production begins.\n\nWhy it matters: this is a car maker saying robots could become its better business. For now it is a forecast, and cars are still XPeng's core business.\n\nWould you like a robot like IRON to help you in a store? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "XPeng IRON",
+   "url": "https://www.xpeng.com/technology/ai_robot_iron"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+  },
+  {
+   "name": "Robotics and Automation News",
+   "url": "https://roboticsandautomationnews.com/2026/11/27/the-iron-age-xpeng-prepares-for-mass-production-of-its-humanoid-robot/107831/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "XPeng",
+  "HumanoidRobot",
+  "Robotics",
+  "AINews"
+ ]
+}
