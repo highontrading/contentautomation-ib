@@ -1,0 +1,43 @@
+{
+ "id": "neodeliveries",
+ "format": "reel",
+ "story_title": "1X starts delivering NEO home humanoid robots, friends and family first",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "The $20,000 home robot *NEO* has started *arriving in homes*.",
+   "clip": {
+    "src": "posts/2026-12-30/media/neodeliveries.mp4",
+    "start": 0,
+    "seconds": 36.533333,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "1X has started delivering NEO, its humanoid robot for the home, and says the first units are now in people's homes.\n\nThe company announced it on December 29. The first robots went to friends and family of the 1X team who had pre-ordered, starting in the San Francisco Bay Area. 1X says it is a limited number and has not shared how many.\n\nNEO can enter a new space, map it, talk, take commands and attempt the tasks you ask for. 1X says the AI that does this now runs on the robot itself. An earlier plan, called Expert Mode, would have let staff steer NEO remotely for chores it could not do alone. That has been removed from the core product.\n\nIt is still an early product. In its own update, 1X says \"task success still varies with complexity and environment.\"\n\nDevelopers are next, from 2027, and they need a pre-order and an approved application. Everyone else comes after that, with no date yet. NEO is listed at $20,000 to buy or $499 a month, with a refundable $200 deposit. 1X says more than 10,000 people reserved one in the first five days.\n\nWhy it matters: humanoid robots have mostly been seen in demos and factories. These homes will start to show what one can really do around the house.\n\nWould you let NEO into your home? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "1X delivery update",
+   "url": "https://www.1x.tech/discover/1x-delivery-update"
+  },
+  {
+   "name": "1X 2026 update",
+   "url": "https://www.1x.tech/discover/1x-2026-update"
+  },
+  {
+   "name": "1X order page",
+   "url": "https://www.1x.tech/order"
+  },
+  {
+   "name": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Robotics",
+  "1X",
+  "HumanoidRobot",
+  "AINews"
+ ]
+}
