@@ -1,0 +1,15 @@
+{
+ "id": "bdce16de6ccc",
+ "format": "reel",
+ "story_title": "Meta's AI chief called humans 'stupid' and predicted a post-AI society where humans don't work",
+ "slides": [{"layout": "reel", "text": "Meta's *AI chief* called humans *“so stupid”* in a private talk. Now he has *apologized*.",
+   "clip": {"src": "posts/2026-12-30/media/wangrecording.mp4", "start": 0, "seconds": 35, "audio": false}}],
+ "caption": "Meta's AI chief has apologized after a recording showed him calling humans \"so stupid\" in a private talk.\n\nAlexandr Wang, Meta's chief AI officer, was speaking to startup founders at a retreat this summer. The New York Times obtained the recording, verified it and reported on it this week.\n\n\"Humans are so stupid. AI is definitely going to be better at building businesses than humans,\" he said. He also used a slur, which we have left out.\n\nIn the 45 minute talk, Wang said AI would replace human workers and governments would share out the wealth it creates. \"Maybe the world just looks like Norway or something,\" he said. He also called Meta's older Llama 4 \"a bad model.\"\n\nOn December 29 he apologized on X for his language: \"It was totally dumb and wrong and that's on me.\"\n\nHe also says the quotes were \"taken out of context\" because he was asked to explore provocative ideas about AI. The host, Neil Mehta of the investment firm Greenoaks, also said the talk was meant to be provocative.\n\nWhy it matters: Mark Zuckerberg says Meta's AI should give people more power, not replace them. This talk sounded very different, and it came from the person leading that work.\n\nDo you accept his apology? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "New York Times report, via The Philadelphia Inquirer", "url": "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html"},
+  {"name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"},
+  {"name": "Engadget", "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"},
+  {"name": "Photo: Meta Platforms, Wikimedia Commons, CC BY-SA 4.0, cropped"}
+ ],
+ "hashtags": ["AI", "Meta", "AlexandrWang", "MetaAI", "AINews"]
+}
