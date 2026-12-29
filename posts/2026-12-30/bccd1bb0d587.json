@@ -1,0 +1,62 @@
+{
+ "id": "bccd1bb0d587",
+ "format": "carousel",
+ "story_title": "Google confirms hacker stole Gemini 4 Hydrogen and Carbon model code in Christmas breach",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-30/media/geminitheft-cover.jpg",
+   "pos": "52% 30%",
+   "headline": "A hacker [stole Gemini 4 code] from Google over Christmas"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-30/media/geminitheft-hydrogen.jpg",
+   "text": "The attacker copied code from *two Gemini models*. The first is *Gemini 4 Hydrogen*, Google's fast model for everyday work."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-30/media/geminitheft-carbon.jpg",
+   "text": "The second is *Gemini 4 Carbon*, which Google called its *strongest model* when it launched in November."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-30/media/geminitheft-statement.png",
+   "text": "The way in was a flaw involving an *employee credential*. Google says there are no signs that *user data* was accessed."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-30/media/geminitheft-phone.jpg",
+   "text": "Google has *not said* if the *model weights* were taken too. The attacker is still unknown, and *law enforcement* is involved."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "Google has confirmed that a hacker stole code from two of its Gemini AI models over Christmas.\n\nThe company disclosed the breach on December 29 in a blog post and in a filing with the US Securities and Exchange Commission. It says the attacker got into a standalone cloud testing environment on December 24 and 25.\n\nThe way in was a vulnerability involving an employee credential. Google has not explained the flaw further. The attacker left with copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, two models that launched in November and are already widely available.\n\nGoogle says its security teams have blocked the attacker's access. It reports no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data. It has also seen no indication that its unreleased models were reached, and says its products are running normally.\n\nOne big question is still open. Google refers only to code and has not said whether model weights, the trained numbers that make an AI model work, were taken. The attacker has not been identified, and Google is working with law enforcement.\n\nWhy it matters: one AI security expert told CyberScoop that a stolen copy could let attackers practise in private and look for weaknesses to use against the live product. Google says it has seen a number of attempts to access or copy AI models from its own systems and from other AI companies.\n\nDo you think AI companies are doing enough to protect their models? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  },
+  {
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
+  },
+  {
+   "name": "CBS News",
+   "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Google",
+  "Gemini",
+  "CyberSecurity",
+  "AINews"
+ ]
+}
