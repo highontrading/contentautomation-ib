@@ -1,0 +1,43 @@
+{
+ "id": "neosaltrun",
+ "format": "reel",
+ "story_title": "1X shows NEO humanoid running across salt flats for five minutes without a cut",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This *home robot* ran across a *salt flat* for *5 minutes*. No visible cuts, no falls.",
+   "clip": {
+    "src": "posts/2026-12-29/media/neosaltrun.mp4",
+    "start": 0,
+    "seconds": 30.5,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "A home robot just ran across a salt flat for five minutes, and the video shows no visible cuts.\n\nThe robot is NEO, made by 1X, a company that wants to put humanoid robots in people's homes. CEO Bernt Børnich posted the long video on December 28. He described blistering heat, blinding sun, and slick, uneven ground. The place is the Bonneville Salt Flats in Utah. This reel shows about 30 seconds of that run.\n\nThe full clip lasts 5 minutes and 4 seconds. Humanoids Daily checked it frame by frame and found no cuts. NEO does not stop or fall, and no safety cable or person is visible beside it.\n\nWhy is that hard? When a robot runs, both feet leave the ground for a moment. Every landing is a chance to slip, and salt makes the surface slippery and rough.\n\nThere are things 1X has not told us. It has not shared the speed, the distance, when the video was filmed, or how the robot was controlled. So this shows strong balance and stamina, but it does not prove NEO was running on its own decisions.\n\nNEO is about 5 feet 6 inches tall and weighs 66 pounds. It costs $20,000, or $499 per month. 1X promised the first US deliveries in 2026, but had not announced any as of December 28.\n\nRunning is not housework, of course. Still, a robot that shares a home with people has to stay on its feet, and this is a tough test of that.\n\nWould you race NEO, or let it do your laundry? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Bernt Børnich, 1X CEO, on X",
+   "url": "https://x.com/BerntBornich/status/2137581615216046219"
+  },
+  {
+   "name": "1X on X",
+   "url": "https://x.com/1x_tech/status/2137579347502346581"
+  },
+  {
+   "name": "1X NEO",
+   "url": "https://www.1x.tech/neo"
+  },
+  {
+   "name": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/1x-neo-five-minute-run-salt-flats"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "1X",
+  "NEORobot",
+  "HumanoidRobot",
+  "Robotics"
+ ]
+}
