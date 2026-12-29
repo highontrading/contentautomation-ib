@@ -1,0 +1,47 @@
+{
+ "id": "brainrobot",
+ "format": "reel",
+ "story_title": "Emotiv and Donut Robotics to debut brain controlled humanoid robot cinnamon 2 at CES 2027",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This *humanoid robot* is about to take orders from *brain signals*. No voice, no joystick, *no implant.*",
+   "clip": {
+    "src": "posts/2026-12-29/media/brainrobot.mp4",
+    "start": 0,
+    "seconds": 33.4,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "A humanoid robot that takes orders from a person's brain signals is set to make its live debut in Las Vegas next week.\n\nDonut Robotics from Japan and Emotiv from San Francisco announced the partnership on December 28. The operator wears a headset with sensors that rest on the scalp, so there is no implant or surgery. The companies say it needs no voice commands, joystick or touchscreen.\n\nThe headset does not read your thoughts. You first train a few commands of your own. AI learns the brain pattern behind each one, and the robot turns it into movement.\n\nAt the CES 2027 tech show, the plan is to move the robot, called cinnamon 2, forward and back, then have it pick up a plastic bottle or a ball. Live demos are set for January 6 and 7. The bottle scene in this video is Emotiv's concept video, and the other shots come from Donut Robotics' promo film. Neither is proof that the system works.\n\nThe first planned use is loud worksites, where voice commands get lost. Later, Donut Robotics wants people who are bedridden or have a disability to use a robot like a second body, and even work through it.\n\nThere is a lot we do not know yet. The companies have not published accuracy or speed figures, or said how much of the pickup the robot does by itself. You cannot get the brain controlled version yet.\n\nWhat would you ask a robot like this to do first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Emotiv announcement",
+   "url": "https://www.emotiv.com/blog/emotiv-donut-robotics-brain-controlled-humanoid-robot-ces-2027"
+  },
+  {
+   "name": "Emotiv, BCI for Robotics",
+   "url": "https://www.emotiv.com/bci-for-robotics"
+  },
+  {
+   "name": "Donut Robotics",
+   "url": "https://www.donutrobotics.com"
+  },
+  {
+   "name": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/28/donut-robotics-to-show-off-a-humanoid-robot-users-control-with-their-brain-waves/"
+  },
+  {
+   "name": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/donut-robotics-emotiv-brain-controlled-cinnamon-2-ces-2027"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Robotics",
+  "BrainComputerInterface",
+  "CES2027",
+  "AINews"
+ ]
+}
