@@ -1,0 +1,43 @@
+{
+ "id": "googleadagents",
+ "format": "reel",
+ "story_title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "From January, Google will *block AI agents* from its Ad Manager site unless they have *permission*.",
+   "clip": {
+    "src": "posts/2026-12-29/media/googleadagents.mp4",
+    "start": 0,
+    "seconds": 33.5,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "From January 2027, AI agents will need Google's explicit permission to use Google Ad Manager, the tool many websites use to sell their ad space.\n\nGoogle's Ad Manager team is updating the list of prohibited activities in its platform policies. The change covers AI agents, autonomous browsers and similar tools that read or change accounts, campaigns or ad data. It also applies to several other Google ad platforms, including Display & Video 360. Google has not given an exact day in January.\n\nGoogle Ads, the product most small businesses use, is not part of this change. Google's Ads Liaison, Ginny Marvin, says it has similar restrictions in its terms, but \"there is no blanket ban on agents.\" The Decoder updated its report with that point on December 28.\n\nIf you use AI for this work, the way it connects is what matters. Agents and custom scripts that work directly on the Ad Manager website will need to change. Google recommends its official APIs, which let approved software connect without using the website, or other authorized integrations.\n\nGoogle says the rule will help protect its ad platforms from malicious activity and keep them secure, auditable and stable.\n\nWhy it matters: more people now let AI agents log in and click through websites for them. Big platforms are starting to decide which agents they will allow in.\n\nDo you let an AI agent work inside your accounts? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Google Ads Liaison on X",
+   "url": "https://x.com/adsliaison/status/2135733213532127522"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+  },
+  {
+   "name": "Google platforms program policies",
+   "url": "https://support.google.com/platformspolicy/answer/3013851"
+  },
+  {
+   "name": "Markifact",
+   "url": "https://www.markifact.com/blog/google-ads-ai-agents-ban"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Google",
+  "AIAgents",
+  "DigitalMarketing",
+  "AINews"
+ ]
+}
