@@ -1,0 +1,62 @@
+{
+ "id": "0f7fde2a13bb",
+ "format": "carousel",
+ "story_title": "SpaceX secretly used Anthropic's Claude to train Grok, NYT reports; Musk says he cut off access himself",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-31/media/spacexclaude-cover.jpg",
+   "pos": "49% 30%",
+   "headline": "SpaceX [secretly used Claude] to train Grok, report says"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-31/media/spacexclaude-grok.jpg",
+   "text": "SpaceX staff compared Grok's answers with Claude's for *more than a year*, The New York Times reports. Some of Claude's answers were used to *train Grok*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-31/media/spacexclaude-anthropic.jpg",
+   "text": "Anthropic's rules *ban* using Claude to train rival AI. After it complained in November, staff at SpaceX and Tesla *lost access*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-31/media/spacexclaude-musk.jpg",
+   "text": "Elon Musk disputes this. *\"They did not cut us off, I cut them off,\"* he wrote on X. He called the Claude data in Grok *\"microscopic\"*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-31/media/spacexclaude-spacex.jpg",
+   "text": "The two still need each other. Anthropic rents SpaceX computers, a bill due to reach about *$3 billion a month*."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "SpaceX engineers secretly used Anthropic's Claude to help train Grok, the rival chatbot, The New York Times reported on December 30.\n\nThe newspaper spoke to more than a dozen current and former SpaceX employees. They said teams compared the two chatbots for more than a year and sometimes fed Claude's answers back into Grok.\n\nTraining one AI on another's answers is called distillation. It is common, but Anthropic's terms ban using Claude to build rival models without approval. One project reportedly aimed for a million examples of Claude solving coding tasks and stopped at 100,000.\n\nAfter Anthropic complained in November, staff at SpaceX and Tesla lost access. Tesla got it back within days, but the engineers who trained Grok reportedly did not. The report does not accuse Tesla staff of wrongdoing.\n\nElon Musk tells it differently. He wrote on X that he cut Anthropic off himself, over what he called \"tainted data\", and restored access within a few days. He said the number of Claude coding examples in Grok's training was \"microscopic\" and irrelevant. He also said Tesla signed a long-term deal with Anthropic last week.\n\nAnthropic declined to comment to the Times.\n\nWhy it matters: these rivals are also business partners. Anthropic rents computing power from SpaceX, a bill due to reach about $3 billion a month. SpaceX shares fell about 3 percent on Wednesday.\n\nIs learning from a rival's AI fair game or cheating? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Musk's posts, via MLQ.ai",
+   "url": "https://mlq.ai/news/musk-says-tesla-signed-long-term-anthropic-deal-disputes-grok-report/"
+  },
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+  },
+  {
+   "name": "Electrek",
+   "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
+  },
+  {
+   "name": "Decrypt",
+   "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "SpaceX",
+  "Grok",
+  "Claude",
+  "AINews"
+ ]
+}
