@@ -1,0 +1,39 @@
+{
+ "id": "agibotnora",
+ "format": "reel",
+ "story_title": "AGIBOT unveils NORA, a lifelike humanoid robot performer with up to 103 degrees of freedom",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "China's new robot *NORA* looks human and is *built to perform*.",
+   "clip": {
+    "src": "posts/2026-12-30/media/agibotnora.mp4",
+    "start": 0,
+    "seconds": 35.7,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "AGIBOT has unveiled NORA, a lifelike humanoid robot built to perform for an audience instead of working in a factory.\n\nThe Chinese robot maker showed it on December 29 and calls it the world's first embodied AI idol. That means a virtual star with a physical body.\n\nNORA is 1.74 meters tall and weighs 49 kilograms. It has up to 103 degrees of freedom, which are the separate ways its joints can move, and 29 of them are in the head. Artificial muscles help the face make more than 30 small expressions.\n\nAGIBOT says NORA can sing, play the piano, do martial arts and perform more than 30 dance styles. It can also talk with people, turn toward whoever is speaking and remember details from earlier chats.\n\nThese are the company's own claims. It has not said how much of a performance is planned in advance, or whether a person helps control it. The label on its fight video says it was filmed with real robots, with no CG or AI.\n\nYou cannot buy it yet. This is a concept model, a version for sale is expected in 2027, and no price has been shared. AGIBOT is starting with entertainment and retail, such as theme parks, live events and shops.\n\nWhy it matters: AGIBOT is betting that a robot can be the reason people visit a place, and not only a machine that does a job there.\n\nWould you buy a ticket to watch a robot perform? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "AGIBOT",
+   "url": "https://agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx"
+  },
+  {
+   "name": "AGIBOT video on X",
+   "url": "https://x.com/AGIBOTofficial/status/2137802177725022458"
+  },
+  {
+   "name": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/agibot-unveils-nora-humanoid-performer"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "AGIBOT",
+  "NORA",
+  "HumanoidRobot",
+  "AINews"
+ ]
+}
