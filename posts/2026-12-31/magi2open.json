@@ -1,0 +1,39 @@
+{
+ "id": "magi2open",
+ "format": "reel",
+ "story_title": "Sand.ai releases the open weights of MAGI-2, a 482B parameter AI model that generates video and sound together",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "AI walked through *five famous paintings* in one take. Now you can *download the model*.",
+   "clip": {
+    "src": "https://static.magi.world/media/website/01f847c8f459fa2b2831796dade7fa9b72acdfe5f77538044d455973f07c6362.mp4",
+    "start": 0,
+    "seconds": 29.8,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "One of the largest AI video models ever released is now open for anyone to download.\n\nSand.ai, the Chinese startup behind it, published the weights of MAGI-2 on Hugging Face and the code to run it on GitHub on December 29. The model itself was first launched in November.\n\nThe clip in this reel is an official demo. MAGI-2 was given five classic paintings, including The Starry Night and Water Lilies, and turned them into one continuous 30 second walk. There are no cuts.\n\nMAGI-2 makes the picture and the sound together in one pass. You can start from a text prompt, a first image, or a set of reference images, videos and audio.\n\nIt has 482 billion parameters, the internal values a model learns in training. Only about 27 billion are active at a time, which keeps the work manageable.\n\nThere are some catches. The official setup needs 8 GPUs with about 240 GB of memory each, far beyond a home computer. The open version makes video at 540p or 720p. The 1080p quality in Sand.ai's demos uses an extra upscaling step that is not part of the download.\n\nIt is free for personal, academic and other non commercial use only. Any business needs a separate written license, even just to test it.\n\nWhy it matters: top video models are usually locked behind paid apps. Open weights let researchers study them, shrink them and build on them.\n\nWhich painting would you walk into? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Sand.ai on Hugging Face",
+   "url": "https://huggingface.co/sand-ai/MAGI-2"
+  },
+  {
+   "name": "Sand.ai",
+   "url": "https://sand.ai/blog/magi-2"
+  },
+  {
+   "name": "Neurohive",
+   "url": "https://neurohive.io/en/news/magi-2-open-video-model-with-audio/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "AIVideo",
+  "MAGI2",
+  "OpenSource",
+  "AINews"
+ ]
+}
