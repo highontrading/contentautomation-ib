@@ -1,0 +1,39 @@
+{
+ "id": "xiaomirobotics2",
+ "format": "reel",
+ "story_title": "Xiaomi humanoid robots fold 3,294 boxes in 20 hours at its car factory with new Xiaomi-Robotics-2 model",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "These robots worked *20 hours straight* in a car factory and folded *3,294 boxes*.",
+   "clip": {
+    "src": "posts/2026-12-31/media/xiaomirobotics2.mp4",
+    "start": 0,
+    "seconds": 35,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "Two Xiaomi humanoid robots just worked 20 hours straight in a car factory and folded 3,294 storage boxes.\n\nXiaomi, the Chinese phone and electric car maker, shared the run on December 30 along with the AI model behind it, called Xiaomi Robotics 2. It is the software that lets the robots see, understand instructions and move.\n\nThe job sounds simple. Empty plastic boxes roll in on a conveyor, and each one has to be folded flat. But the boxes arrive crooked, and the robot's view is sometimes blocked. The robots correct their grip as they go. Together they averaged about one box every 22 seconds.\n\nThe same model also ran a different robot at home. It picked clothes off a sofa, loaded the washing machine, then folded or hung each item. Xiaomi says that took more than 25 minutes with no human help.\n\nIt is far from perfect. In a test of 48 everyday tasks it was not specially trained for, it succeeded 54.2 percent of the time. Using tools was its weakest skill.\n\nThese are Xiaomi's own results. It has not said how many folds failed during the 20 hours. The factory video is also sped up, by as much as 300 times in places.\n\nYou cannot download the model yet. Xiaomi says it plans to release it openly in the near future, with no exact date.\n\nWhy it matters: a short demo is easy to film. Lasting a full day on a real factory line is what decides if robots can do real jobs.\n\nWould you want this robot doing your laundry? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Xiaomi Robotics",
+   "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+  },
+  {
+   "name": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/xiaomi-robotics-2-humanoids-20-hour-box-folding"
+  },
+  {
+   "name": "Pandaily",
+   "url": "https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Xiaomi",
+  "HumanoidRobot",
+  "Robotics",
+  "AINews"
+ ]
+}
