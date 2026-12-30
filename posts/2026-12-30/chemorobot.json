@@ -1,0 +1,39 @@
+{
+ "id": "chemorobot",
+ "format": "reel",
+ "story_title": "Humanoid robot stands watch during aerosol chemotherapy at Chongqing University Cancer Hospital",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Doctors left the room. A *humanoid robot* stayed to *watch over a cancer patient*.",
+   "clip": {
+    "src": "posts/2026-12-30/media/chemorobot.mp4",
+    "start": 0,
+    "seconds": 27.4,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "A humanoid robot stood watch over a cancer patient during chemotherapy in China, so the medical team could leave the operating room.\n\nChongqing University Cancer Hospital shared the case on December 29 and calls it a world first for this treatment.\n\nThe treatment is known as PIPAC. It turns chemotherapy drugs into a fine mist and sprays it inside the patient's belly to treat cancer that has spread there. The mist has to stay inside for about 30 minutes. Staff normally wait nearby, and a leak could expose them to the drugs.\n\nHere, doctors set up the equipment, checked that it was sealed and left. The robot then watched the patient's vital signs, ran the machine and looked for leaks, ready to send an alert if something went wrong.\n\nThe team first trained the robot by remote control. It then put a large language model, the type of AI behind chatbots, on the robot so it could read the screens and decide when to adjust the machine.\n\nDoctors supervised the whole time and kept control of every medical decision. The hospital says no drug leaked and the patient has gone home.\n\nThis is one reported case, and we found no published performance data yet. The hospital hopes to use the idea around radiation and infectious diseases next.\n\nWhy it matters: robots could take on hospital jobs that put staff at risk, while doctors stay in charge.\n\nWould you be comfortable with a robot watching over you? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "China News Service, with hospital video",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756725.shtml"
+  },
+  {
+   "name": "Science and Technology Daily",
+   "url": "https://www.stdaily.com/web/gdxw/2026-12/29/content_637984.html"
+  },
+  {
+   "name": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/chongqing-hospital-humanoid-robot-pipac-chemotherapy"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Robotics",
+  "HumanoidRobot",
+  "HealthTech",
+  "AINews"
+ ]
+}
