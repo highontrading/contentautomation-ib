@@ -1,0 +1,38 @@
+{
+ "id": "vesomaballcup",
+ "format": "reel",
+ "story_title": "Vesoma says a Unitree G1 humanoid taught itself ball in cup in under 24 hours with no human demonstrations",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Nobody showed this robot how to do it. It *taught itself* in *under 24 hours*.",
+   "clip": {
+    "src": "posts/2026-12-31/media/vesomaballcup.mp4",
+    "start": 0,
+    "seconds": 39
+   }
+  }
+ ],
+ "caption": "A humanoid robot just taught itself the classic ball in cup game in under 24 hours, with no human showing it how.\n\nThe work comes from Vesoma, a robotics startup led by Nikolai Ensslen, which opened up its lab on December 30. The robot in the video is a Unitree G1.\n\nThe game is harder than it looks. The robot has to swing a ball on a string and catch it in a cup, and the timing is so fast that Vesoma says steering it by remote control would be difficult or even impossible.\n\nSo the robot learned by trial and error, a method called reinforcement learning. It got simple feedback from its sensors and a reward when the ball landed in the cup. After 1 hour it was moving at random. After 8 hours it was learning to swing. The first catches came after 16 hours. By the end, it caught the ball in 100 out of 100 trials.\n\nIn a second test, Vesoma added a planner that suggests a strategy first. That cut the practice time to under 10 hours.\n\nThe robot also practised moving objects between two boxes. It went from 2.9 to 10.3 picks per minute in 4 hours.\n\nSome caution is needed. These are the company's own early results, and the 24 hours counts practice time on the robot, not total project time. Vesoma gave no success rate for the box task.\n\nWhy it matters: many robots today learn by copying hours of human examples. If a single robot can work out a new skill in a day, teaching robots could get much cheaper.\n\nWhat would you want a robot to teach itself next? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Vesoma",
+   "url": "https://vesoma.com/news/a-glimpse-into-vesomas-lab-of-self-learning-humanoids"
+  },
+  {
+   "name": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/vesoma-unitree-g1-ball-in-cup-self-learning"
+  },
+  {
+   "name": "Nikolai Ensslen on X",
+   "url": "https://x.com/nikensslen/status/2138255382610923662"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Robotics",
+  "HumanoidRobot",
+  "Unitree",
+  "AINews"
+ ]
+}
