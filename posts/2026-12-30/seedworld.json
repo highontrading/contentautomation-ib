@@ -1,0 +1,14 @@
+{
+ "id": "seedworld",
+ "format": "reel",
+ "story_title": "ByteDance launches SeedWorld, a programmable AI world model controlled by keyboard, mouse and text",
+ "slides": [{"layout": "reel", "text": "This is *not a video game*. AI is generating a world you *control with a keyboard*.",
+   "clip": {"src": "posts/2026-12-30/media/seedworld.mp4", "start": 0, "seconds": 42, "audio": true}}],
+ "caption": "ByteDance, the company behind TikTok, has launched SeedWorld, an AI model that creates worlds you can move through and control.\n\nIt was formally launched on December 29 by the company's Seed research team. In the first clip, the keyboard moves a tiny man across a kitchen table. Then one typed sentence tells him to climb the string of a tea bag.\n\nThis type of AI is called a world model. A normal AI video plays the same way every time. Here, you can steer the camera, drag objects along a path, or type an event and watch the scene react.\n\nByteDance says the model works out gravity and collisions on its own, and remembers places after they leave the screen. The sound is made by the AI too, along with the picture.\n\nThe company reports that SeedWorld beat the previous best results on public tests for physics, camera control and long scenes. These are ByteDance's own numbers, and the clips are its own chosen examples.\n\nThe team also used it to train robot software in simulation. It says those robots then succeeded more often on real tasks.\n\nYou cannot freely try it yet. SeedWorld 1.0 Preview is open only to invited business partners, with a waitlist for others. We found no public price.\n\nWhy it matters: tools like this could let people build game scenes, films and robot training spaces without modeling every object by hand.\n\nWhat world would you build first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "ByteDance Seed", "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"},
+  {"name": "SeedWorld model page", "url": "https://seed.bytedance.com/en/seedworld"},
+  {"name": "Pandaily", "url": "https://pandaily.com/bytedance-seed-seedworld-world-model-programmable-control-launch"}
+ ],
+ "hashtags": ["AI", "ByteDance", "SeedWorld", "WorldModel", "AINews"]
+}
