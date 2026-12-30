@@ -1,0 +1,14 @@
+{
+ "id": "0a9e867559d5",
+ "format": "reel",
+ "story_title": "Alibaba Launches AI Model for 500 Repeated Image Edits",
+ "slides": [{"layout": "reel", "text": "AI changed the *Mona Lisa's outfit 500 times*. Watch her *smile and hands*.",
+   "clip": {"src": "posts/2026-12-31/media/qwenimage35.mp4", "start": 0, "seconds": 29.8, "audio": false}}],
+ "caption": "Alibaba has launched Qwen-Image-3.5, an AI image model built to edit the same picture again and again without ruining it.\n\nTo show it off, the Qwen team changed the Mona Lisa's clothes 500 times. This clip shows a selection of those edits, slowed down so you can follow them. Keep your eyes on her smile and folded hands.\n\nMost AI image tools struggle here. The Qwen team says that in the past, three to five edits could be enough for a face to change or lettering to blur. It says the new model can change only the area you ask for and keep the rest the same for more than 100 rounds.\n\nThese are Alibaba's own chosen examples, not an independent test. Look closely and you may still notice her skin tone shift.\n\nThe model can also combine up to 10 reference images, create pictures with transparent backgrounds and write text in dozens of languages.\n\nIt is available now to developers through QwenCloud and Alibaba Cloud Model Studio. A standard 1K image costs $0.012, plus $0.008 for each image you send in, so one simple edit costs about 2 cents. You cannot download the model and run it yourself.\n\nWhy it matters: designers rarely stop at one change. An AI that remembers what to leave alone is far more useful for real work.\n\nWhat would you edit first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Qwen", "url": "https://qwen.ai/blog?id=qwen-image-3.5"},
+  {"name": "Unite.AI", "url": "https://www.unite.ai/alibabas-qwen-image-3-5-targets-consistency-beyond-100-edits/"},
+  {"name": "TechJuice", "url": "https://www.techjuice.pk/alibaba-launches-ai-model-for-500-repeated-image-edits/"}
+ ],
+ "hashtags": ["AI", "Alibaba", "Qwen", "AIImage", "AINews"]
+}
