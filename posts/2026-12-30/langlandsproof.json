@@ -1,0 +1,65 @@
+{
+ "id": "langlandsproof",
+ "format": "carousel",
+ "story_title": "Anonymous AI assisted proof claims to settle part of math's grand unified theory, the Langlands program",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-30/media/langlands-cover.jpg",
+   "pos": "center 0%",
+   "headline": "AI may have cracked part of math's [grand unified theory]"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-30/media/langlands-repo.jpg",
+   "text": "An *anonymous* GitHub user has posted *18 million lines* of code. It claims to prove a huge part of the *Langlands program*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-30/media/langlands-readme.jpg",
+   "text": "Robert Langlands began it over Christmas *1966*. His idea: two distant fields of math are *deeply linked*. The author's note marks *60 years*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-30/media/langlands-audit.jpg",
+   "text": "An *MIT mathematician* is checking the code with AI. So far *5 of 8* checks have passed, and *nothing has been rejected*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-30/media/langlands-caveat.jpg",
+   "text": "It is *not confirmed* yet. The checks test the *logic*, not whether the code really says what the *famous conjectures* say."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "An anonymous author, reportedly using AI, claims to have proved a major part of what is often called the grand unified theory of mathematics.\n\nOn December 29, a GitHub account named constantterm posted more than 18 million lines of code. It claims to prove a large part of the Langlands program, a web of ideas that Robert Langlands, pictured on the cover, began over Christmas 1966.\n\nHis idea was that two distant fields, number theory and the study of highly symmetric functions, are deeply linked. A hard question in one could then be solved in the other. Andrew Wiles proved Fermat's Last Theorem in the 1990s by establishing one small part of that link. The new code claims it for a far wider set of cases.\n\nThe proof is written in Lean, a language that lets a computer check every step. MIT mathematician Andrew Sutherland is running independent checks with Claude Code. As of his December 29 update, 5 of 8 had passed, 1 was still running and 2 gave no verdict because the files were too large. Nothing had been rejected.\n\nThis is still a claim. Sutherland says whether the statements mean what their names suggest is a separate question that these checks do not answer. The author has not come forward.\n\nWhy it matters: mathematician Hector Pasten told Scientific American that people saw this as \"really far in the future.\"\n\nWould you trust a proof this long if only computers could read it all? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "GitHub",
+   "url": "https://github.com/constantterm/gln"
+  },
+  {
+   "name": "MIT, Andrew Sutherland",
+   "url": "https://math.mit.edu/~drew/gln/"
+  },
+  {
+   "name": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+  },
+  {
+   "name": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
+  },
+  {
+   "name": "Cover photo: Jeff Mozzochi, CC BY-SA 3.0, Wikimedia Commons"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Mathematics",
+  "Langlands",
+  "Science",
+  "AINews"
+ ]
+}
