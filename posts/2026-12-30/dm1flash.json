@@ -1,0 +1,19 @@
+{
+ "id": "dm1flash",
+ "format": "reel",
+ "story_title": "Dexmal open sources DM1-Flash, a 5B robot AI model that runs on a single RTX 4090",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This robot *thinks before it moves*. Its AI brain is *free* and runs on *one gaming GPU*.",
+   "clip": {"src": "posts/2026-12-30/media/dm1flash.mp4", "start": 0, "seconds": 35.4, "audio": false}
+  }
+ ],
+ "caption": "Chinese robotics company Dexmal has released DM1-Flash, a free AI model that lets a robot reason about a task before it moves.\n\nIn this clip, the robot is asked to complete the word DM1. It works out which blocks do not belong, moves them to the other board, then adds the missing piece. The video is sped up 4 times.\n\nDM1-Flash has 5 billion parameters, which is small for a modern AI model. Dexmal says it was trained on more than 1 million hours of robot data, and that it ran on a single RTX 4090 graphics card in testing.\n\nThe company tried it on 178 real robot tasks without training it on them first. It succeeded in 62.92% of attempts, up from 24.16% for its previous model.\n\nGPT-6.3 Astra was still more reliable, at 74.16%. But Astra needed about 17 minutes for each successful task, while DM1-Flash took about 64 seconds.\n\nThese are Dexmal's own results. The score also depends on the robot: it reached 88.46% on one setup and only 23.08% on another that it had never seen in training.\n\nThe model can be downloaded now from Hugging Face under the Apache 2.0 license, which allows commercial use. Code for fine tuning it on your own tasks is planned for a later update.\n\nWhy it matters: a small, open model that runs on one graphics card lets far more labs and startups build robots that can plan.\n\nWhat task would you give this robot first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Dexmal", "url": "https://www.dexmal.com/blog/dm1-flash"},
+  {"name": "Dexmal on Hugging Face", "url": "https://huggingface.co/Dexmal/DM1-Flash"},
+  {"name": "Pandaily", "url": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model"}
+ ],
+ "hashtags": ["AI", "Robotics", "Dexmal", "OpenSource", "AINews"]
+}
