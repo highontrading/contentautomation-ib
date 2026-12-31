@@ -1,0 +1,15 @@
+{
+ "id": "riverkepler",
+ "format": "reel",
+ "story_title": "River AI brings its first data center, Kepler, online in 60 days with thousands of GPUs",
+ "slides": [
+  {"layout": "reel", "text": "This AI startup got its *first data center* running in *just 60 days*.", "clip": {"src": "posts/2026-12-31/media/riverkepler.mp4", "start": 0, "seconds": 26, "audio": true}}
+ ],
+ "caption": "An AI startup says it went from an idea to a working data center with thousands of GPUs in just 60 days.\n\nThe company is River AI, started this year by Igor Babuschkin, a co-founder of xAI. It announced the site, called Kepler, on December 30. GPUs are the chips that train and run AI models.\n\nHow did it move so fast? It did not start from an empty field. River took over an existing data center hall and repaired its old power, cooling and generator equipment. At the same time, its team designed the cluster and bought parts from many suppliers at once.\n\nSupermicro delivered the GPUs, and VAST Data supplied the storage. Each rack was tested as soon as it was switched on, instead of waiting for the whole site to be finished.\n\nRiver says a similar setup in a rented hall usually takes 6 to 12 months, and a brand new building takes 18 to 36 months.\n\nKepler is already running jobs for customers, who use it through the River API to train their own AI models. River says the extra capacity helped it pass 200 million dollars in annual recurring revenue this month. These are the company's own figures, and it did not share the exact number of GPUs.\n\nWhy it matters: computing power is one of the biggest limits in AI right now. River raised 1.1 billion dollars in August, and it is now running its own hardware instead of only renting it.\n\nWould you rather train your own AI model or use a ready made one? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "River AI", "url": "https://river.ai/building-a-gpu-cluster-in-60-days"},
+  {"name": "Interesting Engineering", "url": "https://interestingengineering.com/ai-robotics/river-ai-kepler-data-center-60-days-thousands-gpus"},
+  {"name": "TechCrunch", "url": "https://techcrunch.com/2026/08/11/general-catalyst-leads-1-1b-round-into-2-month-old-river-ai/"}
+ ],
+ "hashtags": ["AI", "RiverAI", "DataCenter", "GPU", "AINews"]
+}
