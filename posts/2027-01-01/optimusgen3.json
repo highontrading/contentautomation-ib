@@ -1,0 +1,62 @@
+{
+ "id": "optimusgen3",
+ "format": "carousel",
+ "story_title": "Tesla reveals Optimus Gen 3 humanoid robot with robots playing soccer and carrying a sofa",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2027-01-01/media/optimusgen3-cover.jpg",
+   "pos": "58% center",
+   "headline": "Tesla reveals Optimus Gen 3, and it [plays soccer]"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-01/media/optimusgen3-goal.jpg",
+   "text": "Two robots *run, dribble and defend* outdoors. Tesla says *nobody is controlling them* remotely."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-01/media/optimusgen3-sofa.jpg",
+   "text": "Two robots can *carry a sofa together*, put it down, swap ends and lift it again."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-01/media/optimusgen3-apple.jpg",
+   "text": "This one *missed the apple*, squatted lower and *got it on the second try*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-01/media/optimusgen3-design.jpg",
+   "text": "It is *not for sale yet*. Elon Musk expects deliveries to outside companies *around the end of 2027*."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "Tesla has finally shown Optimus Gen 3, its newest humanoid robot, and it can play soccer.\n\nThe company posted the first official video on December 31. Two robots chase a ball outdoors at Tesla's engineering headquarters in Palo Alto. Others carry a three seat sofa together, pick an apple up off the floor and sort groceries into trays.\n\nTesla says everything in the video is autonomous, with no person controlling the robots remotely. They use only their own cameras and the AI computer inside the robot. Nobody outside Tesla has confirmed this yet, and the video is edited, so we do not know how many tries each scene took.\n\nOne of the best moments is a mistake. A robot misses the apple, moves its feet, squats lower and gets it on the second try. Tesla trains for this at a place it calls the Optimus Academy, where robots practice tasks and learn from failures.\n\nYou cannot buy one yet. Tesla gave no price, battery life or lifting limit, and a note in the video says the design may still change. Production has started in Fremont, California, and Elon Musk expects deliveries to outside companies around the end of 2027. The reveal itself came nine months later than planned.\n\nWhy it matters: moving well on uneven ground and fixing its own mistakes are two skills a robot needs before it can be useful at work or at home.\n\nWhat job would you give Optimus first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Tesla",
+   "url": "https://x.com/Tesla/status/2138675713834365309"
+  },
+  {
+   "name": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer"
+  },
+  {
+   "name": "Teslarati",
+   "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/"
+  },
+  {
+   "name": "TECHi",
+   "url": "https://www.techi.com/tesla-optimus-gen-3-video-outside-customers-2027/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Tesla",
+  "Optimus",
+  "Robotics",
+  "AINews"
+ ]
+}
