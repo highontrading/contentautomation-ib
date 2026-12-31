@@ -1,0 +1,39 @@
+{
+ "id": "sceneanything",
+ "format": "reel",
+ "story_title": "NVIDIA's SceneAnything turns a single video into an editable 3D scene in Blender",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "NVIDIA's new AI turns *one video* into a *3D world you can edit*.",
+   "clip": {
+    "src": "posts/2027-01-01/media/sceneanything.mp4",
+    "start": 0,
+    "seconds": 35.9,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "NVIDIA researchers can turn one ordinary video into a 3D scene you can walk around in and edit.\n\nThe system is called SceneAnything. NVIDIA built it with researchers from the University of Manchester and the University of California, San Diego. The paper went online in November, and the demos are getting wide attention this week.\n\nYou give it a single video, such as a phone clip of a city. A team of AI agents rebuilds what it sees as a scene in Blender, a free 3D program. One agent plans the scene, others write code that builds each object, and others compare the result with the original video.\n\nEvery object is separate and has a name. You can move things, delete them, change the sunlight or look from a new angle. In the demos, simulated robots climb the rebuilt stairs and take a toy loader apart.\n\nThe AI agents cost about 47 dollars for a typical scene, not counting the other computing needed. The best results use Claude Opus 5.5.\n\nIt has limits. Parts the camera never saw are guessed and look less detailed. Each run handles one continuous shot, and it does not try to rebuild people accurately.\n\nYou cannot run it on your own videos yet. NVIDIA has put example scenes online and says it will release the code.\n\nWhy it matters: building 3D worlds by hand is slow. This could help game makers, filmmakers and teams that train robots in simulation.\n\nWhich place would you turn into a 3D world? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "NVIDIA Research",
+   "url": "https://research.nvidia.com/labs/rtr/project/sceneanything/"
+  },
+  {
+   "name": "Research paper on arXiv",
+   "url": "https://arxiv.org/abs/2611.25340"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/nvidia-s-sceneanything-turns-phone-video-into-editable-blender-scenes"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "NVIDIA",
+  "Blender",
+  "3D",
+  "AINews"
+ ]
+}
