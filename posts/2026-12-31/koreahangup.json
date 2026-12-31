@@ -1,0 +1,57 @@
+{
+ "id": "koreahangup",
+ "format": "carousel",
+ "story_title": "South Korea lets public call center workers hang up on AI agents",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2026-12-31/media/hangup-cover.jpg",
+   "pos": "62% 0%",
+   "headline": "South Korea lets call center staff [hang up on AI]"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-31/media/hangup-pickle.jpg",
+   "text": "AI assistants that make phone calls for you are booming in Korea. *Pickle*, launched in October, now has about *1.17 million* weekly users, up *50 times*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-31/media/hangup-headset.jpg",
+   "text": "Staff can end the call if the AI *won't say it is an AI*, calls *three or more times* about the same issue, or keeps *sighing* or being rude after a warning."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2026-12-31/media/hangup-phone.jpg",
+   "text": "Workers *can't be penalized* for hanging up, and they *don't have to apologize* to a machine. Emergency calls must *still be answered*."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "South Korea has told its public call center workers that they can hang up on AI.\n\nOn December 30, five government agencies, including the interior, labor and science ministries, issued emergency guidelines for handling phone calls made by AI assistants. The Korea Herald reports that they take effect by early January.\n\nThe trigger is a boom in apps that phone offices and businesses for you. Pickle, which launched in October, had about 1.17 million weekly users by early December, roughly 50 times its late October level. Public call centers say these callers tie up lines and ask for personal data without proof of who they represent.\n\nWorkers can now end a call if the AI will not identify itself or say who it is calling for. They can also do so, after a warning, if it calls three or more times about the same issue, drags the call out, or keeps using abusive language. Even repeated sighing counts.\n\nStaff cannot be penalized for a justified hang up, and they should not be made to apologize to a machine. AI callers can still ask general questions, but anything that needs an identity check should come from the person directly. Emergency reports must still be taken, and people with disabilities who rely on AI to communicate must be accommodated.\n\nDevelopers are advised, not ordered, to make their agents identify themselves and disconnect when asked. A wider plan covering the legal status of AI agents and who is liable for them is due in 2027.\n\nShould every worker have the right to hang up on an AI? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10984488"
+  },
+  {
+   "name": "The Korea Times, Yonhap",
+   "url": "https://www.koreatimes.co.kr/southkorea/others/20261230/korea-crafts-guidelines-to-protect-public-call-center-workers-from-disruptive-ai-callers"
+  },
+  {
+   "name": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916410"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "AIAgents",
+  "SouthKorea",
+  "FutureOfWork",
+  "AINews"
+ ]
+}
