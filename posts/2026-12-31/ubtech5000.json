@@ -1,0 +1,39 @@
+{
+ "id": "ubtech5000",
+ "format": "reel",
+ "story_title": "UBTECH builds its 5,000th industrial humanoid robot, one year after its 1,000th",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Dozens of *humanoid robots* just *unboxed themselves* in a Chinese factory.",
+   "clip": {
+    "src": "posts/2026-12-31/media/ubtech5000.mp4",
+    "start": 0,
+    "seconds": 44,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "A Chinese factory has built its 5,000th industrial humanoid robot, exactly one year after its 1,000th.\n\nThe maker is UBTECH, a robotics company from Shenzhen. The milestone robot, a Walker S3, was finished on December 26 at its plant in Liuzhou, in southern China. The company shared the video on December 28.\n\nIn it, dozens of Walker S3 robots step out of their shipping crates together. UBTECH says they did this autonomously, meaning without a person steering them. Robot number 5,000 then runs down the aisle and gets its own employee badge.\n\nThe plant opened in September and is designed to build more than 10,000 robots a year. UBTECH says robots already help there by sorting parts and moving crates.\n\nTwo details matter. The 5,000 covers several models, and some of them roll on wheels instead of walking. It also counts robots built, not robots at work. UBTECH has not said how many have been delivered or are doing real jobs. It reported 921 full size humanoids sold in the first half of 2026.\n\nWhy it matters: building humanoid robots by the thousand is no longer just a plan. The harder question now is how many factories will buy them and keep them busy.\n\nWould you work next to one of these robots? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "UBTECH on X",
+   "url": "https://x.com/UBTECHRobotics/status/2137521167900577877"
+  },
+  {
+   "name": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/ubtech-5000th-industrial-humanoid-robot"
+  },
+  {
+   "name": "Humanoid Guide",
+   "url": "https://humanoid.guide/ubtech-robot-production-reaches-5000-with-a-walker-s3/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Robotics",
+  "HumanoidRobot",
+  "UBTECH",
+  "AINews"
+ ]
+}
