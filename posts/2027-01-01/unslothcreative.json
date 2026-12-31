@@ -1,0 +1,39 @@
+{
+ "id": "unslothcreative",
+ "format": "reel",
+ "story_title": "Unsloth launches Creative Studio, a free open source app that makes images, video, voices and songs on your own computer",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This *free app* makes images, videos, voices and songs *on your own computer*.",
+   "clip": {
+    "src": "posts/2027-01-01/media/unslothcreative.mp4",
+    "start": 0,
+    "seconds": 44.2,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "You can now make images, videos, voices and songs on your own computer, for free.\n\nThe app is called Unsloth Creative Studio. It comes from Unsloth, the company known for tools that help people run AI models at home. It launched on December 30 for Mac, Windows and Linux, and it is open source.\n\nEditing is simple. You circle part of a picture and type what you want. In the demo, a fox gets a red wool hat. You can also remove a background, or turn a photo into a short video with matching sound.\n\nThe audio side does even more. It reads text aloud, builds podcasts and turns a few words into a song. It can also copy a voice from ten seconds of clear speech. Unsloth asks people to copy only voices they have permission to use.\n\nOnce you download the models, it works offline. Your prompts, pictures and recordings stay on your device unless you choose a cloud model.\n\nThere is a catch. Pictures and video need a capable computer. That means a Mac with an Apple chip, or a Windows or Linux machine with a compatible graphics card. Small voice models run without one. The app is still in beta, and the clip in this reel is Unsloth's own demo.\n\nWhy it matters: many AI image, video and voice tools charge every month and run on someone else's servers. This one puts them in a single free app that you control.\n\nWhat would you make first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Unsloth",
+   "url": "https://unsloth.ai/creative"
+  },
+  {
+   "name": "Unsloth changelog",
+   "url": "https://unsloth.ai/docs/new/changelog"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/unsloth-s-creative-studio-runs-image-video-and-audio-models-locally-for-free"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Unsloth",
+  "OpenSource",
+  "AITools",
+  "AINews"
+ ]
+}
