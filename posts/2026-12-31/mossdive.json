@@ -1,0 +1,39 @@
+{
+ "id": "mossdive",
+ "format": "reel",
+ "story_title": "MOSS AI launches Mossdive, a voice assistant that sees your screen and operates your Mac while you talk",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This AI *controls your Mac* while you keep *talking to it, live*.",
+   "clip": {
+    "src": "posts/2026-12-31/media/mossdive.mp4",
+    "start": 0,
+    "seconds": 45,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "A new AI assistant can now run your Mac while you talk to it, and you can change your mind halfway through.\n\nIt is called Mossdive, and it comes from MOSS AI, a company in Shanghai also known as MOSI Intelligence. It launched on December 30 inside the company's MosMos app for macOS.\n\nMossdive watches your screen, listens to your voice and controls the mouse and keyboard at the same time. Many assistants wait for you to finish before they act. This one keeps listening while it works, so you can interrupt, correct it or take over.\n\nIn one demo, a user asks for an email to a colleague, then changes the request while it is being written. Mossdive edits the draft and keeps the rest. In another, it writes code in Blender and builds a 3D keyboard from one spoken request.\n\nIt plays games too. The company says it cleared 60 lines of Tetris in about 90 seconds. The film in this reel is partly sped up, but MOSS AI says its ten full demos run at normal speed.\n\nMossdive is free during the beta, but you need an invitation code. These are the company's own demos, and we found no independent tests yet.\n\nWhy it matters: OpenAI's Skydive works in a similar way, so talking to your computer is quickly becoming a race. The big question is trust, because a tool like this has to see your screen.\n\nWould you let an AI control your computer? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "MOSS AI",
+   "url": "https://www.moss.cn/en/blog/mossdive-full-duplex-realtime-computer-use-assistant"
+  },
+  {
+   "name": "MOSS on X",
+   "url": "https://x.com/MOSS_Global/status/2138114091411722628"
+  },
+  {
+   "name": "Pandaily",
+   "url": "https://pandaily.com/mosi-intelligence-mossdive-full-duplex-voice-agent-mac-desktop"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Mossdive",
+  "AIAgents",
+  "Mac",
+  "AINews"
+ ]
+}
