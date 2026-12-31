@@ -1,0 +1,19 @@
+{
+ "id": "grok5beta",
+ "format": "reel",
+ "story_title": "SpaceX launches Grok 5 in beta, with AI built playable versions of San Francisco and Manhattan",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "*Grok 5* is here. It built *all of San Francisco* for a racing game.",
+   "clip": {"src": "posts/2027-01-01/media/grok5beta.mp4", "start": 0, "seconds": 31.9, "audio": false}
+  }
+ ],
+ "caption": "Grok 5 is out in beta, and SpaceX says it built every world in this video.\n\nSpaceX, which now owns xAI, announced the new AI model on December 31. It is made for coding, engineering and office work.\n\nThe first clip is a racing game set in San Francisco. SpaceX says Grok 5 managed more than 350 AI agents to build it, using city blueprints and the locations of 11,000 businesses. The second is Manhattan, with more than 45,000 buildings, traffic that obeys signals and a subway you can ride. The last two are a racing game on the Brazilian coast and a coral reef with manta rays.\n\nOn tests, it is strong but not first at everything. SpaceX's own table gives it 60 on the Artificial Analysis Intelligence Index, behind Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61. It leads both on AA-Briefcase, a test of office style work.\n\nSpaceX also says it beats all public models on SpaceX and Tesla engineering tests. Those are the company's own tests, so treat that claim with care.\n\nYou have to apply to join the beta. API prices are 50 percent off while it lasts. SpaceX has not given a date for a full release.\n\nWhy it matters: AI is moving from writing small pieces of code to building large projects.\n\nWhich city should it build next? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "SpaceX AI", "url": "https://x.ai/news/grok-5"},
+  {"name": "AlphaSignal", "url": "https://alphasignal.ai/news/xai-s-grok-5-beats-claude-on-agent-work-but-doubles-prices-past-256k"},
+  {"name": "Crypto Briefing", "url": "https://cryptobriefing.com/musk-grok-5-beta-select-users/"}
+ ],
+ "hashtags": ["AI", "Grok5", "SpaceX", "Grok", "AINews"]
+}
