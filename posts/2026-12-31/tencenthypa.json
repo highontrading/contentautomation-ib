@@ -1,0 +1,39 @@
+{
+ "id": "tencenthypa",
+ "format": "reel",
+ "story_title": "Tencent releases Hypa, a system that lets coding agents like Claude Code and Codex control robots",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "Tencent is teaching *AI coding agents* to *control robots*, starting in simulation.",
+   "clip": {
+    "src": "https://video.twimg.com/amplify_video/2137536569896730624/vid/avc1/1920x1080/cas0CkYVvfWJ7Bu5.mp4",
+    "start": 9.2,
+    "seconds": 29.2,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "Tencent has built a system that lets AI coding agents control robots, using the same kind of tools programmers already use to write software.\n\nIt is called Hypa, short for Hunyuan Physical Agent, and it comes from the Tencent Hunyuan team. The idea is simple: agents such as Claude Code and Codex can already plan, write code and fix mistakes, so Tencent connects them to a robot instead of building a separate robot brain.\n\nThe agent gets only five basic commands. It can read the robot's specs, check its status, look through its cameras, move it, and decide when the job is finished. It is never told where objects really are or whether it succeeded. It has to look and work that out itself.\n\nTencent also trained its own model for this, Hy4 Hypa. Across two robot benchmarks, its average success rate rose from 34 percent to 64.7 percent compared with the original Hy4. The average cost per task fell from 1.28 dollars to 0.52 dollars.\n\nOne important detail: everything in this video is a simulation, and these are Tencent's own test results. The company says testing on real robots is the next step. It also says it hopes to open source the framework, but it has not given a date or a price.\n\nWhy it matters: if general AI agents can learn to handle robots, new robot skills could come from better AI models, not only from slow and costly training on real machines.\n\nWould you trust a coding agent to load your dishwasher? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Tencent Hunyuan",
+   "url": "https://hy.tencent.com/research/hypa"
+  },
+  {
+   "name": "Pandaily",
+   "url": "https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/tencent-s-hypa-lets-coding-agents-control-robots-doubling-task-success-to-64-7"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Tencent",
+  "Robotics",
+  "AIAgents",
+  "AINews"
+ ]
+}
