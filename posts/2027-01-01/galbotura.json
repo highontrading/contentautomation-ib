@@ -1,0 +1,39 @@
+{
+ "id": "galbotura",
+ "format": "reel",
+ "story_title": "Galbot's URA lets humanoid robots improve from minutes of real practice, including a backflip",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This robot *failed a backflip*. Then it practiced and *landed it*.",
+   "clip": {
+    "src": "posts/2027-01-01/media/galbotura.mp4",
+    "start": 0,
+    "seconds": 29.9,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "A robot tried a backflip and landed on its back. After practicing, it landed on its feet and stood up.\n\nThe method behind it is called URA, short for Universal Real-World Adaptation. It comes from Galbot, a robotics company in Beijing, working with university researchers. Galbot released its video on December 30.\n\nRobots usually learn to move inside a computer simulation. In the real world, worn joints or extra weight can throw them off. Engineers then adjust the simulation and train again. URA skips that loop. The robot records its own attempts, and the AI updates how it moves between tries.\n\nThe team first trained the AI on 61 different simulated humanoid robots. Then it tested two real Unitree G1 robots, one healthy and one worn from heavy use. With 5 to 10 minutes of recorded movement, they followed moves they had not practiced 5 to 21 percent more accurately. On one hard dance, four minutes of practice cut the worn robot's error by 69 percent.\n\nTwo things to keep in mind. The real backflip is a single example, and the team gives no success rate for it. The results also come from the researchers' own paper.\n\nWhy it matters: robots wear down with use. If they can adjust in minutes, they could keep working without a long retraining each time.\n\nWhat should a robot practice next? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Galbot URA project page",
+   "url": "https://ura-humanoid.github.io/"
+  },
+  {
+   "name": "Research paper on arXiv",
+   "url": "https://arxiv.org/abs/2612.29055"
+  },
+  {
+   "name": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/galbot-et1-breakdancer-astrabrain-ura"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Robotics",
+  "HumanoidRobot",
+  "Galbot",
+  "AINews"
+ ]
+}
