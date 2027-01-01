@@ -1,0 +1,39 @@
+{
+ "id": "clonetorso4",
+ "format": "reel",
+ "story_title": "Clone unveils Torso 4, an upper body android driven by artificial muscles and redesigned in six months",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This robot has *artificial muscles* instead of motors in its joints.",
+   "clip": {
+    "src": "posts/2027-01-02/media/clonetorso4.mp4",
+    "start": 0,
+    "seconds": 34.5,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "This robot has artificial muscles instead of motors in its joints, and it can hand you a ball.\n\nIt is called Torso 4, and it comes from Clone, a robotics company that builds machines modeled on the human body. Clone revealed it on December 31 and says it has new muscles, valves, joints and sensors. The redesign took six months.\n\nMost humanoid robots turn their joints with electric motors. Clone uses soft muscles driven by fluid pressure. They pull on a skeleton shaped like ours, much as your own muscles pull on your bones.\n\nThat design is hard to control, because several muscles pull on each joint at once. Clone says Torso 4 can now measure the position of every joint from its fingers to its lower back. That should make its movements easier to correct and repeat.\n\nIn the video, the robot copies a person wearing a VR headset, passes a ball between its hands, and takes a bottle from a fridge. Clone's launch post does not say which of these scenes, if any, the robot did on its own.\n\nThere are other limits. Torso 4 has no legs and sits on a stand. Clone claims human level strength but has not published figures, a price or a delivery date.\n\nWhy it matters: homes and tools are built for human hands. A robot that moves more like us could one day use them without special equipment.\n\nThe clip is Clone's own video, shortened and reordered for this reel.\n\nImpressive or a little creepy? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Clone on X",
+   "url": "https://x.com/clonerobotics/status/2138663907380367735"
+  },
+  {
+   "name": "Clone CEO Dhanush Radhakrishnan on X",
+   "url": "https://x.com/dhanushisrad/status/2138664217494319238"
+  },
+  {
+   "name": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/clone-torso-4-muscle-driven-android"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Robotics",
+  "HumanoidRobot",
+  "CloneRobotics",
+  "AINews"
+ ]
+}
