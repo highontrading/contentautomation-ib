@@ -1,0 +1,63 @@
+{
+ "id": "raiseact",
+ "format": "carousel",
+ "story_title": "New York's RAISE Act takes effect, putting Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX on a 72 hour incident clock",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2027-01-02/media/raise-cover.jpg",
+   "pos": "center top",
+   "headline": "New York gives AI giants [72 hours] to report a disaster"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-02/media/raise-labs.jpg",
+   "text": "The law started on *January 1*. Six companies are registered: *OpenAI, Anthropic, Google, Meta, Microsoft and SpaceX*.",
+   "pos": "center 20%"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-02/media/raise-hochul.jpg",
+   "text": "A critical safety incident must be reported to the state within *72 hours*. If lives are in imminent danger, the limit is *24 hours*.",
+   "pos": "center 40%"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-02/media/raise-datacenter.jpg",
+   "text": "Everyday chatbot mistakes do not count. It covers extreme cases, like *losing control of a model* and someone getting hurt."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-02/media/raise-spacex.jpg",
+   "text": "Breaking the rules can cost up to *$1 million* the first time, and up to *$3 million* after that."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "New York's AI safety law is now in force, and the biggest AI companies have 72 hours to tell the state when something goes seriously wrong.\n\nThe law is called the RAISE Act. It took effect on January 1, 2027, and New York published the first six companies registered as large frontier developers: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX's AI unit. A large developer is one that trains the most powerful models and earns more than $500 million a year.\n\nReports go to a new state office called DIGIT. If an incident puts people in imminent danger of death or serious injury, the companies must alert the right authorities within 24 hours.\n\nOrdinary chatbot mistakes are not covered. The law is about extreme cases, such as stolen model weights or a loss of control that leads to injury or death, or a model deceiving its own developer in a way that raises the risk of a catastrophe.\n\nThe companies must also publish their safety plans and send the state a risk summary every three months. Fines go up to $1 million for a first violation and $3 million for later ones. Members of the public can report a suspected incident too.\n\nWhy it matters: California has a similar law, but it gives companies 15 days. New York's clock is five times faster.\n\nIs 72 hours fast enough? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "New York DFS",
+   "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101"
+  },
+  {
+   "name": "Davis Polk",
+   "url": "https://www.davispolk.com/insights/client-update/governor-hochul-signs-final-version-responsible-ai-safety-and-education"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
+  },
+  {
+   "name": "Cover photo: Colleen Sturtevant, Wikimedia Commons, CC BY-SA 4.0, cropped"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "RAISEAct",
+  "OpenAI",
+  "Anthropic",
+  "AISafety"
+ ]
+}
