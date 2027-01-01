@@ -1,0 +1,14 @@
+{
+ "id": "pewdiepieajax",
+ "format": "reel",
+ "story_title": "PewDiePie releases Ajax, a free AI model that searches the web and handles chores from your own computer",
+ "slides": [{"layout": "reel", "text": "PewDiePie just released *his own AI*. It's free and runs *on your own PC*.", "clip": {"src": "posts/2027-01-01/media/pewdiepieajax.mp4", "start": 0, "seconds": 39.4, "audio": false}}],
+ "caption": "PewDiePie has released his own AI model, and anyone can download it for free.\n\nIt is called Ajax. It can search the web, read your files, save notes and add events to a calendar. It runs on your own computer, so your questions do not have to go to a chatbot company.\n\nAjax was not built from zero. PewDiePie, whose real name is Felix Kjellberg, started with Qwen 3.5 9B, a free model from Alibaba, and trained it to use tools. It is made for Odysseus, his free AI app with chat, email, notes and a calendar.\n\nOn GAIA, a test of questions that take several steps, he reports 54.7 percent for Ajax. The starting model got 39.7 percent in the same app. These are his own results.\n\nThe smallest version is a 5.8 GB file for Macs and smaller graphics cards. The one he recommends is 11.9 GB and needs an NVIDIA card.\n\nThere are catches. Sulat tested it and found it good at short chores, but it sometimes said a meeting was in the calendar when it was not. Its refusals were also removed, so it does not turn requests down, even risky ones. Sulat advises switching off full access before you connect your email.\n\nWhy it matters: one creator can now shape a useful AI helper and give it away.\n\nThe clip shows the Odysseus app from its official site, running other AI models, not Ajax.\n\nWould you run an AI made by PewDiePie? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Ajax official page", "url": "https://data.pewdiepie.com/"},
+  {"name": "Ajax on Hugging Face", "url": "https://huggingface.co/pewdsiepie/Ajax-9B"},
+  {"name": "Odysseus", "url": "https://odysseus-dev.github.io/odysseus/"},
+  {"name": "Sulat", "url": "https://news.sulat.com/2027/01/01/pewdiepie-ajax-model/"}
+ ],
+ "hashtags": ["AI", "PewDiePie", "Ajax", "OpenSourceAI", "AINews"]
+}
