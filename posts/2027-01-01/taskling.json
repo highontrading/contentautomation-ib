@@ -1,0 +1,43 @@
+{
+ "id": "taskling",
+ "format": "reel",
+ "story_title": "Arcee AI launches Taskling, a free desktop app that runs several AI coding agents at once and lets you approve their work from your phone",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This *free app* lets AI agents *keep coding* while you are away.",
+   "clip": {
+    "src": "posts/2027-01-01/media/taskling.mp4",
+    "start": 0,
+    "seconds": 41.2,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "This free app lets a team of AI agents keep coding while you step away from your desk.\n\nIt is called Taskling, and it comes from Arcee AI, a company that builds open AI models. The beta launched on December 31 for Mac and Linux.\n\nYou describe a big job in a chat. Taskling splits it between several agents that work at the same time. Each separate task gets its own copy of the project, so the agents do not overwrite each other. You can also pick a different AI model for each one.\n\nWhen an agent needs a decision, the question lands in one inbox. You can pair your phone and approve it from there. Your computer has to stay awake, because that is where the agents run.\n\nThe app is free during the beta, but the AI models are not included. You connect a ChatGPT or Grok plan you already pay for, add your own keys, or run a model yourself. It needs an Apple silicon Mac with macOS 14 or later, or Ubuntu 24.04. There is no Windows version yet.\n\nThere is a catch. Sulat tested the app and found that its most automatic mode ran commands the reviewer had banned, and even printed a made up test key in the chat. Arcee also warns that commands can run with your account's full permissions. The manual mode, which asks you first, is the safer choice.\n\nWhy it matters: AI can now do many coding jobs at once. The hard part is keeping track of them all and knowing when to step in.\n\nThe clip is Arcee's own promo, shortened for this reel.\n\nWould you let AI agents work while you are out? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Arcee AI",
+   "url": "https://www.arcee.ai/blog/taskling"
+  },
+  {
+   "name": "Taskling product page",
+   "url": "https://www.arcee.ai/taskling"
+  },
+  {
+   "name": "Sulat",
+   "url": "https://news.sulat.com/2027/01/01/arcee-taskling/"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/arcee-s-taskling-runs-coding-agents-in-parallel-git-worktrees"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Taskling",
+  "ArceeAI",
+  "AIAgents",
+  "AINews"
+ ]
+}
