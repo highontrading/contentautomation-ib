@@ -1,0 +1,47 @@
+{
+ "id": "starcloud88k",
+ "format": "reel",
+ "story_title": "FCC conditionally approves Starcloud's plan for up to 88,000 data-center satellites",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "The US just approved *88,000 AI data centers* in space.",
+   "clip": {
+    "src": "posts/2027-01-01/media/starcloud88k.mp4",
+    "start": 0,
+    "seconds": 27,
+    "audio": false
+   }
+  }
+ ],
+ "caption": "The US just approved a plan to put 88,000 AI data centers in orbit around Earth.\n\nThe plan comes from Starcloud, a startup in Washington state that is backed by Nvidia. The Federal Communications Commission, the US agency that licenses satellites, gave its approval on December 31.\n\nEach satellite would carry AI chips and run on sunlight. They would fly 600 to 850 kilometers up and work together as one giant data center. The goal is more than 20 gigawatts of computing power.\n\nNone of these 88,000 satellites is in space yet. The first must be working by the end of 2033, and all of them by the end of 2040. Starcloud hopes to start in 2028, using SpaceX's Starship, a rocket that is still in development.\n\nThe company has tested the idea on a small scale. In November 2025 it launched one satellite with an Nvidia H100 chip and trained an AI model in space. A second, more powerful one is due to launch this month.\n\nThere are big problems to solve. Heat is hard to get rid of in space, and broken chips are hard to fix. Astronomers worry about bright satellites spoiling their view. The FCC turned down requests for a wider environmental review.\n\nWhy it matters: AI data centers use huge amounts of power and water on Earth. SpaceX already has approval for up to 1 million satellites of its own, so this is becoming a race.\n\nThe video is from Starcloud and is mostly animation.\n\nShould AI data centers move to space? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "FCC",
+   "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space"
+  },
+  {
+   "name": "Starcloud",
+   "url": "https://www.starcloud.com/"
+  },
+  {
+   "name": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/"
+  },
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
+  },
+  {
+   "name": "The Inference",
+   "url": "https://theinference.org/article/fcc-authorizes-nvidia-backed-starcloud-for-88-000-orbital-data-center-satellites"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Starcloud",
+  "DataCenters",
+  "Space",
+  "AINews"
+ ]
+}
