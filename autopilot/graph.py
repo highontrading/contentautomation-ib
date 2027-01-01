@@ -11,6 +11,8 @@ because the system user owns both assets."""
 import os
 import time
 
+import requests
+
 from . import http
 
 V = os.environ.get("GRAPH_VERSION", "v24.0")
@@ -20,7 +22,14 @@ PAGE = os.environ.get("FB_PAGE_ID", "1474222755779099")
 
 
 class GraphError(RuntimeError):
-    pass
+    code = None
+
+
+class UploadError(GraphError):
+    """Instagram did not receive the video file. Nothing is live; a fresh container is safe."""
+
+
+RATE_LIMIT_CODES = {4, 17, 32, 613}
 
 
 def _ig_token():
@@ -52,7 +61,9 @@ def _check(r):
         raise GraphError(f"HTTP {r.status_code}: {r.text[:300]}")
     if "error" in d:
         e = d["error"]
-        raise GraphError(f"{e.get('code')}/{e.get('error_subcode')}: {e.get('message')} {e.get('error_user_msg', '')}".strip())
+        err = GraphError(f"{e.get('code')}/{e.get('error_subcode')}: {e.get('message')} {e.get('error_user_msg', '')}".strip())
+        err.code = e.get("code")
+        raise err
     return d
 
 
@@ -100,18 +111,33 @@ def delete(obj_id):
 
 # ---------- Instagram ----------
 
-def _wait(container, timeout=600):
-    t0 = time.time()
+def _wait(container, timeout=600, video=False):
+    """Poll until the container is ready: 5 s apart at first, slowing to 30 s, to spare the
+    app's request limit. For videos, also read video_status: when the upload itself failed,
+    status_code stays IN_PROGRESS forever and only uploading_phase shows the error."""
+    fields = "status_code,status" + (",video_status" if video else "")
+    t0, delay, s = time.time(), 5, None
     while True:
-        d = _check(http.get(f"{G}/{container}", params={"fields": "status_code,status", "access_token": _ig_token()}, timeout=30))
-        s = d.get("status_code")
+        pause = delay
+        try:
+            d = _check(http.get(f"{G}/{container}", params={"fields": fields, "access_token": _ig_token()}, timeout=30))
+        except GraphError as e:
+            if e.code not in RATE_LIMIT_CODES:
+                raise
+            d, pause = {}, 60  # the upload is unaffected, so wait for the limit to ease
+        s = d.get("status_code") or s
         if s in ("FINISHED", "PUBLISHED"):
             return
+        up = (d.get("video_status") or {}).get("uploading_phase") or {}
+        if up.get("status") == "error":
+            raise UploadError(f"Instagram did not receive the video for {container} "
+                              f"({up.get('bytes_transferred')} bytes): {up.get('errors')}")
         if s in ("ERROR", "EXPIRED"):
             raise GraphError(f"Instagram could not process media {container}: {d.get('status')}")
-        if time.time() - t0 > timeout:
-            raise GraphError(f"Instagram media {container} still {s} after {timeout}s")
-        time.sleep(5)
+        if time.time() - t0 + pause > timeout:
+            raise GraphError(f"Instagram media {container} still {s} after {round(time.time() - t0)}s")
+        time.sleep(pause)
+        delay = min(delay * 1.5, 30)
 
 
 def ig_image(path, caption=None, carousel_item=False):
@@ -126,6 +152,27 @@ def ig_image(path, caption=None, carousel_item=False):
     return c, pid
 
 
+UPLOAD_ATTEMPTS = 2
+
+
+def _upload(container, path):
+    """Send the file once. Plain requests, not the shared session, whose automatic retries
+    would silently send the file again to the same container."""
+    try:
+        with open(path, "rb") as f:
+            r = requests.post(f"https://rupload.facebook.com/ig-api-upload/{V}/{container}", data=f,
+                              headers={"Authorization": f"OAuth {_ig_token()}", "offset": "0",
+                                       "file_size": str(os.path.getsize(path))}, timeout=600)
+    except requests.RequestException as e:
+        raise UploadError(f"upload to {container} broke off: {type(e).__name__}")
+    try:
+        ok = r.json().get("success") is True
+    except ValueError:
+        ok = False
+    if not ok:  # failures come back as {"debug_info": ...}, without an "error" key
+        raise UploadError(f"upload to {container} refused: HTTP {r.status_code} {r.text[:300]}")
+
+
 def ig_video(path, caption=None, carousel_item=False, reel=True, cover_offset_ms=None, share_to_feed=True):
     data = {"upload_type": "resumable", "access_token": _ig_token()}
     if carousel_item:
@@ -136,14 +183,17 @@ def ig_video(path, caption=None, carousel_item=False, reel=True, cover_offset_ms
             data["caption"] = caption
         if cover_offset_ms is not None:
             data["thumb_offset"] = str(cover_offset_ms)
-    c = _check(http.post(f"{G}/{IG_USER}/media", data=data, timeout=60))
-    size = os.path.getsize(path)
-    with open(path, "rb") as f:
-        _check(http.post(f"https://rupload.facebook.com/ig-api-upload/{V}/{c['id']}", data=f,
-                         headers={"Authorization": f"OAuth {_ig_token()}", "offset": "0", "file_size": str(size)},
-                         timeout=600))
-    _wait(c["id"])
-    return c["id"]
+    for attempt in range(1, UPLOAD_ATTEMPTS + 1):
+        c = _check(http.post(f"{G}/{IG_USER}/media", data=data, timeout=60))["id"]
+        try:
+            _upload(c, path)
+            _wait(c, video=True)
+            return c
+        except UploadError as e:
+            print(f"Video upload {attempt} of {UPLOAD_ATTEMPTS} failed: {e}")
+            if attempt == UPLOAD_ATTEMPTS:
+                raise
+            time.sleep(15)
 
 
 def ig_publish(container):
