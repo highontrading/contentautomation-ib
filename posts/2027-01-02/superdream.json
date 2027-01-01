@@ -1,0 +1,17 @@
+{
+ "id": "superdream",
+ "format": "reel",
+ "story_title": "One developer used a swarm of AI agents to turn Pokemon Emerald into a 3D game on a phone, and released it as the superdream emulator",
+ "slides": [
+  {"layout": "reel", "text": "One person used *1,500 AI agents* to turn this 2005 game into *3D in 24 hours*.",
+   "clip": {"src": "posts/2027-01-02/media/superdream.mp4", "start": 0, "seconds": 43.5, "audio": true}}
+ ],
+ "caption": "One person used 1,500 AI agents to give Pokémon Emerald a 3D makeover in 24 hours, and it runs on a phone.\n\nThe developer is Anshu Chimala. The demo went up on December 30. The app, called superdream, was released with its code on January 1.\n\nThis is not a remake. The original game still runs underneath and decides where you walk and who wins each battle. The app reads what is happening in the game and draws a 3D version on top. You can switch back to the old pixels at any time.\n\nThe agents ran on Astra, an OpenAI model. Chimala says the project had used 2,200 agents and 16 billion tokens, the small chunks of text AI works with, by the time it was released.\n\nThere is a catch. The creatures in this video are not in the public version. It uses simple stand ins and contains no Nintendo models. You also need your own legal copy of the English game.\n\nIt is not on the App Store yet. You have to build it yourself on an Apple silicon Mac, then install it on an iPhone with iOS 18 or later. Chimala warns that bugs and unfinished areas remain.\n\nThis is an unofficial project, and Nintendo has a long record of acting against fan projects.\n\nWhy it matters: work that once needed a whole art team can now be started by one person directing AI.\n\nThe clip is Chimala's own demo, shortened for this reel.\n\nWhich old game should get this next? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Anshu Chimala on X", "url": "https://x.com/anshuc/status/2138314290339971079"},
+  {"name": "superdream on GitHub", "url": "https://github.com/achimala/superdream"},
+  {"name": "Notebookcheck", "url": "https://www.notebookcheck.net/Free-iPhone-emulator-gives-Pokemon-Emerald-3D-graphics-and-animated-battles.1494029.0.html"},
+  {"name": "Sulat", "url": "https://news.sulat.com/2027/01/02/superdream-emulator/"}
+ ],
+ "hashtags": ["AI", "Gaming", "AIAgents", "OpenAI", "AINews"]
+}
