@@ -1,0 +1,63 @@
+{
+ "id": "anthropichack",
+ "format": "carousel",
+ "story_title": "Anthropic says it blocked Christmas hacking attempts and will make security its top priority in 2027",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2027-01-01/media/anthropichack-cover.jpg",
+   "pos": "53% center",
+   "headline": "Hackers also [tried to break into Anthropic] over Christmas"
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-01/media/anthropichack-hq.jpg",
+   "text": "The attempts *failed*. A source told Reuters that *no code, customer data or AI models* were stolen."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-01/media/anthropichack-google.jpg",
+   "pos": "center 35%",
+   "text": "It happened *around the same time* a hacker *stole Gemini code* from Google. Nobody knows yet if it was the same attacker."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-01/media/anthropichack-amodei.jpg",
+   "text": "CEO Dario Amodei is not celebrating. He says resisting an attack can *involve a lot of luck*."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-01/media/anthropichack-roadmap.png",
+   "text": "Security is now Anthropic's *top priority for 2027*, even if that *slows down* its new AI models."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "Hackers also tried to break into Anthropic, the company behind Claude, over Christmas. It says they did not get in.\n\nReuters reported on December 30 that Anthropic had detected and stopped hacking attempts around the same time as the attack on Google. A person familiar with the matter said there was no sign that source code, customer or employee data, or AI models were stolen.\n\nGoogle was not as lucky. On December 24 and 25, an attacker used a flaw involving an employee credential to copy code from two of its models, Gemini 4 Hydrogen and Gemini 4 Carbon. Reuters could not establish whether the same attacker was behind both.\n\nAnthropic CEO Dario Amodei responded on X. He wrote that who resists an attack and who falls prey to one \"can involve a lot of luck\", and that the company's security needs to get much stronger. He did not say who was behind the attempts, how many there were, or how they were stopped.\n\nAnthropic now plans to make security its top priority in 2027, even if that slows down new models. Some of its best model builders have already moved to security work, and its public roadmap sets a July 1 target for a major security upgrade. Amodei also supports laws that would tie the computing power AI labs can use for research to how well they protect themselves.\n\nWhy it matters: a stolen AI model could be copied and used without the safety limits its maker put in place. That makes the labs themselves a target.\n\nShould AI companies slow down until their security catches up? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Anthropic",
+   "url": "https://www.anthropic.com/responsible-scaling-policy/roadmap"
+  },
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027"
+  },
+  {
+   "name": "Euronews",
+   "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft"
+  },
+  {
+   "name": "Invezz",
+   "url": "https://invezz.com/ng/news/2026/12/31/amodei-making-security-top-priority-after-anthropic-thwarts-hacking-attempts/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Anthropic",
+  "Claude",
+  "CyberSecurity",
+  "AINews"
+ ]
+}
