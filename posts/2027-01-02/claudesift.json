@@ -1,0 +1,17 @@
+{
+ "id": "claudesift",
+ "format": "reel",
+ "story_title": "Anthropic says it unintentionally sent Claude chat titles and some phone location data to fraud prevention company Sift for more than two years",
+ "slides": [
+  {"layout": "reel", "text": "Claude *sent people's chat titles* to an outside company for *more than two years*.",
+   "clip": {"src": "posts/2027-01-02/media/claudesift.mp4", "start": 0, "seconds": 33, "audio": false}}
+ ],
+ "caption": "Claude sent the titles of people's chats to an outside company for more than two years, and its maker Anthropic says that was a mistake.\n\nThe company is called Sift. Anthropic uses it to detect fake accounts and fraud. In a notice on its help site, Anthropic said Sift does not need all this data \"and we shouldn't have sent it.\"\n\nClaude usually writes a short title for each chat. Anthropic says those titles can also quote what you typed, word for word. They were sent from the Claude website and desktop app, on all plans, between June 2024 and December 2026.\n\nSome other data went too. If you let the Claude phone app see your location, Sift may have collected it in limited cases. Prompts already filled in inside some links may also have been included.\n\nAnthropic says full conversations were not shared. It also says Sift has given assurances that it does not train its models on the titles, and is working to delete the data. The notice does not say how many people were affected.\n\nWhat to do now: update the Claude phone app to version 1.260709 or later. On a computer, refresh any open Claude tabs and restart the desktop app.\n\nRahul Patil, who leads engineering at Anthropic, said the company has \"found some mistakes.\" It is now checking the data it shares with all its other vendors.\n\nWhy it matters: even a short title can reveal a health worry, a client's name or a private plan.\n\nDo you put private things in AI chats? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Anthropic help center", "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"},
+  {"name": "Anthropic on X", "url": "https://x.com/AnthropicAI/status/2138823724597948788"},
+  {"name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"},
+  {"name": "Sulat", "url": "https://news.sulat.com/2027/01/01/anthropic-sift-data-sharing/"}
+ ],
+ "hashtags": ["AI", "Claude", "Anthropic", "Privacy", "AINews"]
+}
