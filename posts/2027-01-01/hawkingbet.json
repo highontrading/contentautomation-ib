@@ -1,0 +1,16 @@
+{
+ "id": "hawkingbet",
+ "format": "reel",
+ "story_title": "OpenAI's AI claims to break Penrose's cosmic censorship rule on black holes, which could settle a 1997 bet with Stephen Hawking",
+ "slides": [{"layout": "reel", "text": "An AI may have just *lost Stephen Hawking a bet* about black holes.", "clip": {"src": "posts/2027-01-01/media/hawkingbet.mp4", "start": 0, "seconds": 29, "audio": false}}],
+ "caption": "An AI may have just settled a famous bet about black holes, and Stephen Hawking would be on the losing side.\n\nOn December 31, OpenAI published 55 new maths and physics papers written by an internal AI model. Six of them deal with what happens when gravity makes space collapse.\n\nAt the center of a black hole, our equations break down. That point is called a singularity. In 1969, Roger Penrose proposed that nature always hides such points inside a black hole, where nobody outside can see them. The idea is known as cosmic censorship.\n\nIn 1997, Hawking bet physicists John Preskill and Kip Thorne that a visible one, called a naked singularity, could never form under normal starting conditions. The loser had to buy the winner clothes, to cover the winner's nakedness.\n\nOpenAI's paper claims that ripples of gravity alone can create one, with no black hole around it. Preskill wrote that, if correct, the result \"seems to settle in our favor\" the bet. He added that he is not completely sure.\n\nThis is not confirmed. We found no completed independent review, and OpenAI calls these papers raw research data. It is also a result about Einstein's equations, not proof that such an object exists in space.\n\nWhy it matters: if it holds up, AI will have answered a question physicists have argued over for more than 50 years.\n\nThe video is a NASA simulation of an ordinary black hole, not of OpenAI's result.\n\nWould you have bet against Hawking? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "OpenAI paper on alphaXiv", "url": "https://www.alphaxiv.org/abs/2612.cosmic-censorship"},
+  {"name": "John Preskill on X", "url": "https://x.com/preskill/status/2138807056434188412"},
+  {"name": "The 1997 bet, Caltech", "url": "https://www.preskill.caltech.edu/new_naked_bet.html"},
+  {"name": "Interesting Engineering", "url": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics"},
+  {"name": "OfficeChai", "url": "https://officechai.com/ai/openai-model-proposes-a-counterexample-to-roger-penroses-57-year-old-cosmic-censorship-conjecture/"},
+  {"name": "Video: NASA's Goddard Space Flight Center, J. Schnittman and B. Powell", "url": "https://svs.gsfc.nasa.gov/14576"}
+ ],
+ "hashtags": ["AI", "OpenAI", "BlackHoles", "StephenHawking", "AINews"]
+}
