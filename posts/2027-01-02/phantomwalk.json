@@ -1,0 +1,43 @@
+{
+ "id": "phantomwalk",
+ "format": "reel",
+ "story_title": "Foundation's Phantom MKII humanoid robot walks San Francisco's waterfront for an hour, shaking hands with strangers",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "This *humanoid robot* walked around San Francisco for *an hour*, shaking hands with strangers.",
+   "clip": {
+    "src": "posts/2027-01-02/media/phantomwalk.mp4",
+    "start": 0,
+    "seconds": 44.2,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "A six foot humanoid robot just spent an hour walking through San Francisco, and strangers stopped to shake its hand.\n\nThe robot is Phantom MKII, built by the San Francisco company Foundation. It posted the video on January 1 and says the walk took place right before the holidays.\n\nPhantom started at Pier 28 and followed the waterfront to the Ferry Building. On the way it saluted a fire station, bumped fists and posed for photos. Someone even put a Santa hat on it.\n\nThe timer in the video stops at 1 hour and 17 seconds. The battery reading drops from 96 percent to about 80 percent in that time.\n\nFoundation says the robot weighs 195 pounds, runs for four to six hours and can carry 200 pounds. Those are the company's own numbers, and this walk did not test the heavy lifting.\n\nThere is a catch. Foundation does not say in its post whether the robot was walking by itself or being steered by a person. It calls the walk uncut, but the video it shared is a sped up edit of about three and a half minutes.\n\nThere is also a serious side. Phantom is built for factories, mines and the military. Its chief executive has said the company would consider arming its robots if the US military asked.\n\nYou cannot buy one in a shop. Foundation plans to scale up production in 2027.\n\nWhy it matters: a busy street is much harder than a lab floor, with crowds, uneven ground and surprises at every step.\n\nThe clip is Foundation's own video, shortened for this reel.\n\nWould you shake its hand? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Foundation on X",
+   "url": "https://x.com/foundation_robo/status/2139074224870560043"
+  },
+  {
+   "name": "Foundation, Phantom MKII",
+   "url": "https://foundation.bot/phantom"
+  },
+  {
+   "name": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/phantom-mkii-humanoid-robot-holiday-walk"
+  },
+  {
+   "name": "Humanoid Guide",
+   "url": "https://humanoid.guide/?p=21645"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "Robotics",
+  "HumanoidRobot",
+  "SanFrancisco",
+  "AINews"
+ ]
+}
