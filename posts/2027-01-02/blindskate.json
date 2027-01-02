@@ -1,0 +1,17 @@
+{
+ "id": "blindskate",
+ "format": "reel",
+ "story_title": "DFKI's Blind Skateboarder: a humanoid robot performs skateboard tricks without cameras, finding the board by feel",
+ "slides": [
+  {"layout": "reel", "text": "This robot does *skateboard tricks* without *ever seeing the board*.",
+   "clip": {"src": "posts/2027-01-02/media/blindskate.mp4", "start": 0, "seconds": 44.8, "audio": true}}
+ ],
+ "caption": "This robot can jump and spin a skateboard, and it never sees the board.\n\nIt was trained at DFKI, the German Research Center for Artificial Intelligence. The team says it is the first humanoid robot to perform skateboard tricks. The body is a Unitree G1, a robot that anyone can buy.\n\nThe robot has a camera in its head, but it is not used here. It has no touch sensors on its feet either. Instead, it taps the board with its feet. When a foot hits something, the leg stops slightly short of where it was told to go. AI has learned to read those tiny differences and work out where the board is.\n\nEach trick was learned in a computer simulation, then moved to the real robot.\n\nIn lab tests, it landed 10 of 12 ollies, where the robot jumps with the board. It also landed 11 of 12 shuvits, where the board spins under its feet, but lost its balance after four of them.\n\nThere is a catch. It cannot steer yet. In the kickflip recordings, both feet came back onto the board, but the robot then lost its balance.\n\nWhy it matters: a robot that can feel its way could work where cameras struggle, such as inside a half open drawer. Lead researcher Aditya Bhatt wants to try folding laundry and loading a dishwasher next.\n\nThe clip is from DFKI's own film, shot in a skate hall in Karlsruhe, with parts in slow motion.\n\nWhich trick should it learn next? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "The Blind Skateboarder project page", "url": "https://aditya.bhatts.org/TheBlindSkateboarder/"},
+  {"name": "DFKI", "url": "https://idw-online.de/en/news883162"},
+  {"name": "Research paper", "url": "https://arxiv.org/abs/2612.11084"},
+  {"name": "IEEE Spectrum", "url": "https://spectrum.ieee.org/video-friday-skateboarding-robot"}
+ ],
+ "hashtags": ["AI", "Robotics", "HumanoidRobot", "Skateboarding", "AINews"]
+}
