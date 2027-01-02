@@ -1,0 +1,18 @@
+{
+ "id": "optimussuits",
+ "format": "reel",
+ "story_title": "Thousands of viewers think Tesla's soccer playing Optimus Gen 3 robots are people in suits, and Tesla's AI chief takes it as praise",
+ "slides": [
+  {"layout": "reel", "text": "Thousands of people think these *Tesla robots* are really *humans in suits*.",
+   "clip": {"src": "posts/2027-01-02/media/optimussuits.mp4", "start": 0, "seconds": 30, "audio": true}}
+ ],
+ "caption": "Tesla's new robots move so naturally that thousands of people think there are humans inside.\n\nThe robots are called Optimus Gen 3. Tesla showed them for the first time on December 31, including a one on one soccer match that lasts about three minutes. Optimus A beat Optimus B 4 to 1.\n\nThen the doubts began. One joke on X said they were \"definitely not two dudes in Optimus suits.\" It has passed 5 million views.\n\nTesla's AI chief, Ashok Elluswamy, was delighted. \"We could not have hoped for better praise,\" he wrote.\n\nSo are there people inside? Nobody has shown any proof of that. The news site Humanoids Daily went through the match and found no visible cuts and no evidence of costumes.\n\nA better question is who is in control. Tesla says the robots play on their own, using only their cameras and the computer inside them. Nobody outside Tesla has checked that yet.\n\nPeople have a reason to ask. At a Tesla event in 2024, staff were controlling some of what the Optimus robots did from a distance, Bloomberg reported.\n\nTesla could settle the suit question easily. When people doubted XPeng's robot in 2025, the company cut open the covering on its leg to show the machine inside.\n\nYou cannot buy Optimus yet, and Tesla has not given a price. Elon Musk expects other companies to get the robots around the end of 2027.\n\nThe clip is 30 seconds from Tesla's own match video.\n\nRobot or human: what do you see? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Tesla on X", "url": "https://x.com/Tesla/status/2138683271575994818"},
+  {"name": "Ashok Elluswamy on X", "url": "https://x.com/aelluswamy/status/2138922253752602709"},
+  {"name": "Humanoids Daily", "url": "https://www.humanoidsdaily.com/news/tesla-optimus-gen-3-humans-in-suits-reactions"},
+  {"name": "The Next Web", "url": "https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video"},
+  {"name": "Trending Topics", "url": "https://www.trendingtopics.eu/tesla-optimus-3-robot-soccer-video/"}
+ ],
+ "hashtags": ["AI", "Tesla", "Optimus", "HumanoidRobot", "AINews"]
+}
