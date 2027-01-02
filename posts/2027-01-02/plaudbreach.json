@@ -1,0 +1,16 @@
+{
+ "id": "plaudbreach",
+ "format": "reel",
+ "story_title": "Plaud says an intruder accessed customers' recordings, transcripts and AI summaries from its AI note taking devices",
+ "slides": [
+  {"layout": "reel", "text": "A hacker got into *private recordings* made with these popular *AI note takers*.",
+   "clip": {"src": "posts/2027-01-02/media/plaudbreach.mp4", "start": 0, "seconds": 41.9, "audio": false}}
+ ],
+ "caption": "Plaud, the company behind popular AI note taking gadgets, says an intruder got into some of its customers' private recordings.\n\nPlaud's small devices record meetings and calls. Its app turns the sound into text, and AI writes a summary. The intruder accessed some of each: recordings, transcripts and AI summaries. What was hit varies from person to person.\n\nPlaud says it spotted strange activity on December 15 in part of the online storage it rents from Amazon. On December 31 it confirmed that customer files were affected and published a notice.\n\nThe company says the intruder has been shut out, the police have been told and outside experts are helping. It says the devices themselves are safe, and it has seen no evidence that the files have been misused.\n\nThere is a catch. Plaud has not said how many people were hit. It also cannot yet tell customers which of their files were opened. It says that will appear in the app in the near future.\n\nIf you use Plaud, look for an email from the company and check your spam folder. Emails are going out in stages, so silence does not mean you are safe. Turn on two step verification, and never share your password or a code with anyone who contacts you about this.\n\nAffected customers get 90 days of paid membership for free.\n\nWhy it matters: an AI note taker hears everyone in the room, including people who never signed up for it.\n\nThe opening clip is Plaud's own promo video.\n\nWould you let an AI record your meetings? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {"name": "Plaud", "url": "https://security.plaud.ai/notice"},
+  {"name": "Engadget", "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/"},
+  {"name": "9to5Google", "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/"}
+ ],
+ "hashtags": ["AI", "Plaud", "Privacy", "DataBreach", "AINews"]
+}
