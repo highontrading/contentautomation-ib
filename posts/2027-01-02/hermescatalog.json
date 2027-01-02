@@ -1,0 +1,47 @@
+{
+ "id": "hermescatalog",
+ "format": "reel",
+ "story_title": "Nous Research adds an Agent Catalog to the Hermes Marketplace, with 13 ready made AI agents that install in one click",
+ "slides": [
+  {
+   "layout": "reel",
+   "text": "You can now add a *ready made AI agent* to your computer in *one click*.",
+   "clip": {
+    "src": "posts/2027-01-02/media/hermescatalog.mp4",
+    "start": 0,
+    "seconds": 18.8,
+    "audio": true
+   }
+  }
+ ],
+ "caption": "You can now pick a ready made AI agent from a catalog and add it to your computer in one click.\n\nNous Research opened the Agent Catalog on January 1. It sits inside the marketplace for Hermes Agent, the company's free, open source AI assistant. An agent is an AI that can carry out tasks for you, not just chat.\n\nThe catalog starts with 13 agents. One sorts your inbox. One is a study coach. One checks code changes for developers, and another works like a small game studio.\n\nEach agent comes with its own instructions and skills, and keeps its own chats and memory. It runs on the AI model you have already set up, so you may still pay for that model. Any scheduled jobs stay paused until you turn them on.\n\nLabels show who made each agent: Official means the Hermes team, Verified means a partner company, and Community means a Hermes user.\n\nThere is a catch. Tech site Sulat added an agent that listed three tools, and found it could use 17, including files and the browser. You can switch tools off for each agent, so check the settings before you connect your email.\n\nNous reviews every agent before it is listed, but says a review is not a security audit.\n\nWhy it matters: setting up an AI agent used to take technical work. This makes it feel closer to installing an app.\n\nThe clip is the official launch film from Nous Research. It is an animation, not a recording of the product.\n\nWhich job would you hand to an agent first? Tell us in the comments and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "Nous Research on X",
+   "url": "https://x.com/NousResearch/status/2139091116498759937"
+  },
+  {
+   "name": "Hermes Marketplace",
+   "url": "https://hermesagent.com/marketplace?kind=agents"
+  },
+  {
+   "name": "Hermes Agent guide",
+   "url": "https://hermesagent.com/docs/developer-guide/agent-catalog-submission"
+  },
+  {
+   "name": "Sulat",
+   "url": "https://news.sulat.com/2027/01/02/hermes-agent-catalog/"
+  },
+  {
+   "name": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/nous-research-s-hermes-marketplace-lets-anyone-install-local-ai-agents-in-one"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "AIAgents",
+  "HermesAgent",
+  "OpenSource",
+  "AINews"
+ ]
+}
