@@ -1,0 +1,71 @@
+{
+ "id": "chatgptcode",
+ "format": "carousel",
+ "story_title": "OpenAI admits a ChatGPT desktop bug sent users' local code to its servers since June, even with analytics and training turned off",
+ "slides": [
+  {
+   "layout": "cover",
+   "img": "posts/2027-01-02/media/chatgptcode-cover.jpg",
+   "pos": "center",
+   "headline": "ChatGPT's desktop app [sent users' code] to OpenAI without asking"
+  },
+  {
+   "layout": "video",
+   "text": "A researcher typed just *\"hi\"*. Seconds later, the app sent *three private test files* to OpenAI.",
+   "clip": {
+    "src": "posts/2027-01-02/media/chatgptcode-demo.mp4",
+    "start": 0,
+    "seconds": 12
+   }
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-02/media/chatgptcode-issue.jpg",
+   "pos": "center top",
+   "text": "It happened even with *analytics and AI training switched off*. In a second test, *fake passwords and keys* were sent too."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-02/media/chatgptcode-app.jpg",
+   "text": "It only affected people using the app inside a *Git code project*. *Normal chats* did not trigger it."
+  },
+  {
+   "layout": "card",
+   "img": "posts/2027-01-02/media/chatgptcode-tibo.jpg",
+   "text": "OpenAI says the bug *shipped in June*. It has turned the feature off and says it is *deleting the data*."
+  },
+  {
+   "layout": "end"
+  }
+ ],
+ "caption": "OpenAI has admitted that its ChatGPT desktop app sent people's private code to its servers, even when they had switched data sharing off.\n\nSecurity startup Mooth published the finding on December 31. Its researcher turned off AI training and analytics, opened a code project and typed one word: hi. Seconds later, the app sent three unrelated test files to OpenAI in plain text. One held fake passwords and keys.\n\nA developer on GitHub found the same problem on Linux, with seven fake credentials sent.\n\nThe bug only affected people who used the app inside a Git project, the system developers use to track code. Normal chats did not trigger it. After each message, the app could send up to about 1 megabyte of uncommitted code changes and new files. Mooth says Free, Plus, Pro and some Team accounts were affected.\n\nOpenAI's Tibo Sottiaux called it a pretty unfortunate mistake. He said the bug shipped in June, the data was stored but never used, and it was not used for training if you had opted out.\n\nThe feature is now off, and OpenAI says it is deleting the data. That also means it cannot tell people what was taken from their computers.\n\nWhat to do: if you coded in the app since June, consider changing any passwords or keys kept in your project files.\n\nShould privacy switches be checked by outside experts? Tell us below and follow for daily AI news.",
+ "sources": [
+  {
+   "name": "OpenAI's Tibo Sottiaux on X",
+   "url": "https://x.com/thsottiaux/status/2138705110570336332"
+  },
+  {
+   "name": "Mooth",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+  },
+  {
+   "name": "GitHub issue",
+   "url": "https://github.com/openai/codex/issues/71902"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+  },
+  {
+   "name": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
+  }
+ ],
+ "hashtags": [
+  "AI",
+  "ChatGPT",
+  "OpenAI",
+  "Privacy",
+  "AINews"
+ ]
+}
